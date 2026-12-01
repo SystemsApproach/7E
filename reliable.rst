@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-12:
+
 Chapter |TCP|:  Reliable Byte Stream
 ====================================
 
@@ -13,7 +15,7 @@ amount of time. In addition to these failure modes, packets are
 limited to some finite size, typically on the order of a few thousand
 bytes.
 
-At the same time, applications like the ones we looked at in Chapter |Apps|
+At the same time, applications like the ones we looked at in :ref:`Chapter 2 <ch-2>`
 expect a higher level of service from the network. This often includes
 requirements like the following: at most one copy of each message is
 delivered; a sequence of messages should be delivered in the same
@@ -34,7 +36,7 @@ sender opens a pipe to the receiver, the sender writes a sequence of
 bytes to the pipe, and the receiver reads that exact sequence of bytes
 from the pipe. The decision to implement reliable delivery in the
 end-systems rather than inside the network is a notable application of
-the end-to-end argument described in Chapter |Intro|.
+the end-to-end argument described in :ref:`Chapter 1 <ch-1>`.
 
 Later chapters describe other approaches—offering different
 interprocess communication abstractions—but supporting a reliable

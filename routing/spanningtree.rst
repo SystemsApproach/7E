@@ -1,5 +1,7 @@
 .. index:: 802.1: IEEE Spanning Tree Protocol
 
+.. _sec-4-2:
+
 |Routing|.2 Spanning Tree Protocol
 ---------------------------------------
 

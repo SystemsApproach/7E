@@ -3,12 +3,14 @@
 
 .. include:: chapters.rst
 
+.. _ch-13:
+
 Chapter |CC|: Congestion Control
 ========================================
 
-As introduced in Chapter |Intro|, a packet-switched network based on
+As introduced in :ref:`Chapter 1 <ch-1>`, a packet-switched network based on
 statistical multiplexing risks congestion at various routers and
-switches throughout the network. Chapter |Capacity| looks at the
+switches throughout the network. :ref:`Chapter 8 <ch-8>` looks at the
 router side of the problem, where the immediate concern is that
 buffers fill up, and packets may eventually have to be dropped. We now
 turn our attention to the role played by the edge hosts, which are

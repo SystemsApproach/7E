@@ -9,6 +9,8 @@
 .. index:: NPU: Network Processing Unit
 .. index:: P4: Programming Protocol-Independent Packet Processors
 
+.. _sec-3-2:
+
 |Tech|.2 Packet Switches
 ---------------------------------
 
@@ -30,7 +32,7 @@ and software.\ [#]_
 .. [#] There is actually a third flavor of switch, called a *virtual
        switch*, that runs entirely in software, interconnecting virtual
        machines rather than physical machines. We explore this
-       possibility in Chapter |Virt|, when we cover virtual networks.
+       possibility in :ref:`Chapter 9 <ch-9>`, when we cover virtual networks.
        This chapter focuses on physical boxes (running software) that
        you can plug a physical cable into.
 
@@ -40,6 +42,8 @@ underlie both designs. Keep in mind that our goal is to understand
 switches in enough depth so we can use them as the primary building
 block for the best-effort message delivery system covered in Part II.
 
+.. _sec-3-2-1:
+
 |Tech|.2.1 Control and Data Planes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -48,7 +52,7 @@ table that maps addresses to output ports. For every packet received
 on one of its input ports, the switch extracts the destination address
 from the packet header, looks it up in the table, and then enqueues
 the packet for transmission on the specified output port. Looking back
-at the IP and ETH headers in Section |Intro|.1.3, for example, this would
+at the IP and ETH headers in :ref:`Section 1.3.3 <sec-1-3-3>`, for example, this would
 mean a switch configured to forward IP packets would use the 32-bit
 ``DestinationAddr`` found at an offset of 20 bytes from the beginning
 of the IP header as its lookup key, while a switch configured to
@@ -95,7 +99,7 @@ As shown in :numref:`Figure %s <fig-fib>`, the control plane runs a
 *routing algorithm* that collects the information about the network's
 topology so it can select the best route to each destination at a
 given point in time. This includes available paths, their respective
-costs, and any policy constraints. Chapter |Routing| looks at several widely
+costs, and any policy constraints. :ref:`Chapter 4 <ch-4>` looks at several widely
 used routing algorithms, and while the exact set of information it
 collects is algorithm-specific, it is commonly referred to as the
 *Routing Information Base (RIB)*.
@@ -141,17 +145,19 @@ are implemented in both software and hardware.
 
    *You can read the SDN book cited later in this section for a
    comprehensive look at SDN, but we cover several examples throughout
-   the book. Section 3.2.4 introduces the idea of programming the data
-   plane; Section 4.5 gives an example of how distributed routing
+   the book. :ref:`Section 3.2.4 <sec-3-2-4>` introduces the idea of programming the data
+   plane; :ref:`Section 4.5 <sec-4-5>` gives an example of how distributed routing
    algorithms can be replaced by a centralized SDN control plane;
-   Section 8.5 discusses the use of SDN in traffic engineering;
-   Chapter 9 gives several examples of how SDN is used to instantiate
-   virtual networks; and Chapter 10 shows how SDN provides the
+   :ref:`Section 8.5 <sec-8-5>` discusses the use of SDN in traffic engineering;
+   :ref:`Chapter 9 <ch-9>` gives several examples of how SDN is used to instantiate
+   virtual networks; and :ref:`Chapter 10 <ch-10>` shows how SDN provides the
    foundation for managing and operating networks. You'll notice all
    of these use cases for SDN are in Part II, because of SDN's impact
    on the network core. The edge of the network (Part III) has been
    software-defined since the earliest days of the Internet.*
 
+
+.. _sec-3-2-2:
 
 |Tech|.2.2 Software Switch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -231,6 +237,8 @@ data plane. As for the data plane, the most costly routine the CPU is
 likely to execute on a per-packet basis is a table lookup, for
 example, looking up an IP address in an L3 forwarding table, or an
 Ethernet address in an L2 forwarding table.
+
+.. _sec-3-2-3:
 
 |Tech|.2.3 Hardware Switch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -331,15 +339,17 @@ speeds. As of this writing, the state of the art is 102.4 Tbps.
 Finally, :numref:`Figure %s <fig-baremetal>` includes other commodity
 components that make this all practical. In particular, it is now
 possible to buy pluggable *transceiver* modules that take care of all
-the media access details described in Section |Tech|.1, be it Gigabit
+the media access details described in :ref:`Section 3.1 <sec-3-1>`, be it Gigabit
 Ethernet, 10-Gigabit Ethernet, or some non-Ethernet technology such as
-SONET (see Section |Tech|.3). These transceivers all conform to
+SONET (see :ref:`Section 3.3 <sec-3-3>`). These transceivers all conform to
 standardized form factors, such as SFP+ (small form-factor pluggable),
 that can in turn be connected to other components over a standardized
 bus (e.g., SFI, the Serial Framing Interface). Again, the key takeaway
 is that the networking industry is just now entering into the same
 commoditized world that the computing industry has enjoyed for
 decades.
+
+.. _sec-3-2-4:
 
 |Tech|.2.4 Flow Rules
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -396,7 +406,7 @@ visit along its route to the ultimate destination. The ETH source
 address would also need to be changed accordingly.
 
 There are two other noteworthy aspects of flow rules. First, as we saw
-in Section |Tech|.2.3, hardware switches employ a forwarding pipeline that
+in :ref:`Section 3.2.3 <sec-3-2-3>`, hardware switches employ a forwarding pipeline that
 makes it possible to do multiple lookups in parallel. :numref:`Figure
 %s <fig-pipeline>` takes a closer look at this pipeline, this time
 with the knowledge that it is being used to execute flow rules. The
@@ -461,6 +471,8 @@ that competes with the largest vendors in the networking industry.
    <https://github.com/p4lang/tutorials>`__. P4 Consortium, May 2019.
 
 
+.. _sec-3-2-5:
+
 |Tech|.2.5 Switch OS
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -469,7 +481,7 @@ with the control/data plane split being the most important takeaway.
 But there is one more switch component to highlight: the *Northbound
 Interface (NBI)* used by a network operations team to manage a switch
 once it has been deployed in a network. We address this operational
-challenge in Chapter |Ops|, but with respect to switch design,
+challenge in :ref:`Chapter 10 <ch-10>`, but with respect to switch design,
 :numref:`Figure %s <fig-nbi>` adds two important details.
 
 .. _fig-nbi:
@@ -503,11 +515,11 @@ the form of a *CLI (Command Line Interface)*. Operators would
 typically "log into" the switch via a console port, and issue whatever
 commands were needed to get the switch up and running, or to change
 some configuration parameter. SONiC does not mandate a particular NBI
-(we describe an example in Chapter |Ops|), but for now, the important
+(we describe an example in :ref:`Chapter 10 <ch-10>`), but for now, the important
 takeaway is that this NBI is programmatic. This enables a far richer
 collection of management tools, so much so that there has been a
 fundamental shift in how we think about the overall problem space.  In
 addition to the control and data planes, which are typically
 implemented within the switch chassis, we now also include a
 *management plane* running at a higher level. This management plane is
-the focus of Chapter |Ops|.
+the focus of :ref:`Chapter 10 <ch-10>`.

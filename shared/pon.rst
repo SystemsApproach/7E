@@ -3,6 +3,8 @@
 .. index:: ONU: Optical Network Unit
 .. index:: BNG: Broadband Network Gateway
 
+.. _sec-5-5:
+
 |Shared|.5 Passive Optical Network
 -----------------------------------------
 
@@ -31,7 +33,7 @@ subscribers as they connect to the network. This includes metering
 usage for billing purposes, and when necessary, throttling user
 traffic according to the level of service the subscriber is paying for
 (e.g., did they sign up for 1Gbps or some lesser tier). Exactly how
-"throttling" is implemented is a topic we cover in Chapter |Capacity|.
+"throttling" is implemented is a topic we cover in :ref:`Chapter 8 <ch-8>`.
 
 .. _fig-pon:
 .. figure:: shared/figures/pon.png

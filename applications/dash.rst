@@ -1,5 +1,7 @@
 .. index:: DASH: Dynamic Adaptive Streaming over HTTP
 
+.. _sec-2-4:
+
 2.4 Adaptive Streaming
 -------------------------------
 
@@ -17,7 +19,7 @@ make efficient use of bandwidth and storage, video is usually
 compressed, and organizations such as MPEG (the
 Moving Picture Experts Group) produce standards that allow for
 interoperability among devices that encode, store, and play video
-content. We cover this topic in detail in Chapter |Stream|.
+content. We cover this topic in detail in :ref:`Chapter 17 <ch-17>`.
 
 
 Video coding usually entails a trade-off between the bandwidth
@@ -170,7 +172,7 @@ is sent across the network to the available capacity. If congestion is
 detected, TCP reduces its sending rate; in the absence of congestion,
 it periodically tries to increase its sending rate to take advantage
 of the available capacity. We'll explore these mechanisms in much more
-detail in Chapter |CC|. For now, we can just accept that TCP is going to
+detail in :ref:`Chapter 13 <ch-13>`. For now, we can just accept that TCP is going to
 deliver packets at a rate that varies over time depending on the available
 network capacity.
 
@@ -270,7 +272,7 @@ milliseconds of it being sent or you will be unable to have a
 conversation. Even at 300ms the delay becomes noticeable and
 annoying. So this demands a different approach that doesn't rely on
 TCP for congestion control and reliable delivery. We will
-examine this problem space in Chapter |Stream|.
+examine this problem space in :ref:`Chapter 17 <ch-17>`.
 
 .. takeaway::
 

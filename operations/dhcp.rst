@@ -1,5 +1,7 @@
 .. index:: DHCP: Dynamic Host Configuration Protocol
 
+.. _sec-10-2:
+
 |Ops|.2 Host Configuration
 -----------------------------------
 
@@ -15,7 +17,7 @@ operator (system admin) has to do it manually, on a case-by-case
 basis.
 
 We have already seen one example of the network assigning IP addresses
-to connected devices, and that was in Section |Shared|.4.3, where we
+to connected devices, and that was in :ref:`Section 5.4.3 <sec-5-4-3>`, where we
 described how the Mobile Cellular network authenticates UEs. For the rest
 of the Internet, the Dynamic Host Configuration Protocol (DHCP) is
 the mechanism that implements address assignment. DHCP is actually

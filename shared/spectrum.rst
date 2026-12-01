@@ -1,6 +1,8 @@
 .. index:: OFDM: Orthogonal Frequency Division Multiplexing
 .. index:: OFDMA: Orthogonal Frequency Division Multiple Access
 
+.. _sec-5-2:
+
 |Shared|.2 Managing Spectrum
 ----------------------------------
 
@@ -44,6 +46,8 @@ of Wi-Fi, known as Wi-Fi 6 and Wi-Fi 7 (also called 802.11ax and
 802.11be respectively). The rest of this section introduces the
 inherent challenges of using wireless spectrum and describes the
 technology used to address them.
+
+.. _sec-5-2-1:
 
 |Shared|.2.1 Transmission Challenges
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -114,10 +118,12 @@ can be configured to match the environment (indoor, urban, suburban)
 and dynamically reconfigured to match changing conditions (noise,
 mobility).
 
+.. _sec-5-2-2:
+
 |Shared|.2.2  Multiplexing Technique
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-We saw an overview of multiplexing strategies in Chapter |Intro|, and both
+We saw an overview of multiplexing strategies in :ref:`Chapter 1 <ch-1>`, and both
 Wi-Fi and the Mobile Cellular Network have a long history using
 variants of those approaches. Wi-Fi originally used
 *spread spectrum*, a technique developed by the military to combat

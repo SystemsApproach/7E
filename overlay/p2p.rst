@@ -1,6 +1,8 @@
 .. index:: P2P: Peer-to-Peer
 .. index:: DHT: Distributed Hash Table
 
+.. _sec-16-4:
+
 |Overlay|.4 Peer-to-Peer Networks
 ----------------------------------------
 
@@ -151,7 +153,7 @@ potentially be a performance bottleneck. Also, providing a tracker can
 be a nuisance for someone who would like to make a file available via
 BitTorrent. Newer versions of BitTorrent additionally support
 “trackerless” swarms that use consistent hashing, as described in
-Section |Overlay|.2. BitTorrent client software that is
+:ref:`Section 16.2 <sec-16-2>`. BitTorrent client software that is
 trackerless-capable implements not just a BitTorrent peer but also
 what we’ll call a *peer finder* (the BitTorrent terminology is simply
 *node*), which the peer uses to find peers.

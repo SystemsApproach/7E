@@ -2,6 +2,8 @@
 .. index:: TCP: Transmission Control Protocol
 .. index:: RFC: Request for Comments
 
+.. _sec-1-3:
+
 |Intro|.3  Network Protocols
 ------------------------------------------
 
@@ -13,6 +15,8 @@ system. This is exactly what the two architectures introduced in the
 previous section try to do, but before we get into the merits and
 limitations of any particular architecture, let's first consider what
 these "network modules" actually look like.
+
+.. _sec-1-3-1:
 
 |Intro|.3.1 Layering
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -66,6 +70,8 @@ offer two different process-to-process communication services, one
 establishing a reliable byte-stream between two processes (TCP) and
 the other delivering unreliable datagrams between two processes (UDP).
 
+
+.. _sec-1-3-2:
 
 |Intro|.3.2 Interfaces
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -169,6 +175,8 @@ different implementations of the same specification can successfully
 exchange messages. Two or more protocol modules that do accurately
 implement a protocol specification are said to *interoperate* with
 each other.
+
+.. _sec-1-3-3:
 
 |Intro|.3.3 Encapsulation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -330,6 +338,8 @@ RFCs are a good place to start.
    J. Postel. `User Datagram Protocol
    <https://www.rfc-editor.org/info/rfc768>`__. RFC 768,
    August 1980.
+
+.. _sec-1-3-4:
 
 |Intro|.3.4 Multiplexing and Demultiplexing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

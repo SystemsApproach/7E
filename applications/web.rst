@@ -3,6 +3,8 @@
 .. index:: ISP: Internet Service Provider
 .. index:: CRUD: Create/Read/Update/Delete
 
+.. _sec-2-2:
+
 2.2 World Wide Web
 -----------------------------
 
@@ -16,6 +18,8 @@ protocol—HTTP—underpinning it. In this section we dig into the details
 of that protocol, and in doing so, tease out the reasons the Web has
 become such a ubiquitous framework for building new applications.
 
+
+.. _sec-2-2-1:
 
 2.2.1 Application Protocols
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -110,7 +114,7 @@ basis of a hypertext system.
 When you ask your browser to view a page, your browser (the client)
 fetches the page from the server using HTTP, which usually runs
 over TCP. (If you looked at the source for a web browser, you would
-find the client-side socket calls shown in Section |Apps|.1.1.)  At its
+find the client-side socket calls shown in :ref:`Section 2.1.1 <sec-2-1-1>`.)  At its
 core, HTTP is a text-based request/response protocol, where every
 message has the general form
 
@@ -272,7 +276,7 @@ is sometimes surprising how various response messages are used in
 practice. For example, request redirection (specifically code 302) turns
 out to be a powerful mechanism that plays a big role in Content
 Distribution Networks (CDNs) by redirecting requests to a nearby
-cache. We look more closely at CDNs in Section |Overlay|.2.
+cache. We look more closely at CDNs in :ref:`Section 16.2 <sec-16-2>`.
 
 
 Also similar to request messages, response messages can contain one or
@@ -291,8 +295,8 @@ server at the original address might respond with
 
 In the common case, the response message will also carry the requested
 page. This page is an HTML document, but since it may carry nontextual
-data (e.g., a GIF image), it is encoded using MIME (see Section
-|Apps|.3). Certain of the ``MESSAGE_HEADER`` lines give attributes of
+data (e.g., a GIF image), it is encoded using MIME (see :ref:`Section
+2.3 <sec-2-3>`). Certain of the ``MESSAGE_HEADER`` lines give attributes of
 the page contents, including ``Content-Length`` (number of bytes in
 the contents), ``Expires`` (time at which the contents are considered
 stale), and ``Last-Modified`` (time at which the contents were last
@@ -320,7 +324,7 @@ for fetching a page that has just a single embedded object.  Blue
 lines indicate TCP and TLS messages, while black lines indicate the
 HTTP requests and responses. The figure is purposely vague about the
 exact TCP/TLS messages being exchanged (we'll fill in the details in
-Chapters |TCP| and |TLS|), but the key takeaway is clear: multiple
+:ref:`Chapters 12 <ch-12>` and :ref:`14 <ch-14>`), but the key takeaway is clear: multiple
 round trips are required to download even the simplest web page.  This
 is a striking example of how passing off functionality to be
 implemented in another layer without looking at the details can have
@@ -348,7 +352,7 @@ delay perceived by the user. Second, because a client can send
 multiple request messages down a single TCP connection, TCP
 is able to operate more efficiently. (TCP includes a congestion
 control mechanism that paces traffic so as to not overload the
-network; that mechanism is described in Chapter |CC|.)
+network; that mechanism is described in :ref:`Chapter 13 <ch-13>`.)
 :numref:`Figure %s <fig-persist>` shows the transaction
 from :numref:`Figure %s <fig-oldhttp>` using a persistent connection
 in the case where the connection is already open (presumably due to
@@ -421,7 +425,7 @@ effort has resulted in a new version of HTTP (known as HTTP/3) and a
 new transport protocol to be used in place of TCP (that protocol is
 called QUIC). Since understanding QUIC requires a deeper look at
 transport layer issues—including how we secure end-to-end
-communication—we postpone it until Chapter |Message|. For the purposes of
+communication—we postpone it until :ref:`Chapter 15 <ch-15>`. For the purposes of
 this discussion, the big takeaway is that it is sometimes necessary to
 look across protocol layer boundaries, in this case, across the
 transport/application boundary.
@@ -435,13 +439,15 @@ transport/application boundary.
    performance. Running HTTP version 1 on top of TCP was a completely
    understandable decision, enabling the Web to get off the ground,
    and was an application of the "separation of concerns" principle we
-   introduced in Chapter |Intro|. That said, we have now gone through three
+   introduced in :ref:`Chapter 1 <ch-1>`. That said, we have now gone through three
    major revisions of this layered approach, culminating in a totally
    new design for the transport layer underpinning HTTP. This is
    partly a testament to the ability of the Internet to support
    incremental evolution, but also a reminder that we should consider
    interactions among the layers, not just the behavior of a
    single layer, when designing protocols.
+
+.. _sec-2-2-2:
 
 2.2.2 Uniform Resource Identifiers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -484,8 +490,10 @@ following URL: ``https://doi.org``. If you want to read RFC 791, you
 can type the following URL into your browser:
 ``https://doi.org/10.17487/RFC0791``. As this example illustrates,
 discussions about naming can easily become abstruse. We'll venture
-back into that discussion in Chapter |Naming| when we take a closer look
+back into that discussion in :ref:`Chapter 11 <ch-11>` when we take a closer look
 at naming systems.
+
+.. _sec-2-2-3:
 
 2.2.3 Caching
 ~~~~~~~~~~~~~~
@@ -529,7 +537,7 @@ Internet to serve popular content from caches that are widely
 distributed and closer to the users than the origin servers. They not
 only improve performance but also make it harder for a popular site to
 be brought down by a *denial-of-service* attack. We discuss CDNs in
-detail in Chapter |Overlay|.
+detail in :ref:`Chapter 16 <ch-16>`.
 
 No matter where pages are cached, the ability to cache web pages is
 important enough that HTTP has been designed to make the job easier. The
@@ -546,6 +554,8 @@ there is a set of *cache directives* that must be obeyed by all caching
 mechanisms along the request/response chain. These directives specify
 whether or not a document can be cached, how long it can be cached, how
 fresh a document must be, and so on.
+
+.. _sec-2-2-4:
 
 2.2.4 RESTful API
 ~~~~~~~~~~~~~~~~~~~~~

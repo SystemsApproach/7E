@@ -1,11 +1,13 @@
 .. index:: RTP: Real-time Transport Protocol
 .. index:: RTCP: Real-time Transport Control Protocol
 
+.. _sec-17-3:
+
 |Stream|.3 Transport Protocol
 ------------------------------
 
 We now turn our attention to the transport protocol used to deliver
-real-time media, which as we noted in Section |Stream|.1, needs to
+real-time media, which as we noted in :ref:`Section 17.1 <sec-17-1>`, needs to
 avoid the possibility of unbounded delay by retransmitting dropped
 packets. The protocol also needs to account for other application
 requirements, such as synchronizing separate audio
@@ -37,6 +39,8 @@ function to UDP.
    :align: center
 
    Protocol stack for multimedia applications using RTP.
+
+.. _sec-17-3-1:
 
 |Stream|.3.1 Common Functionality
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -142,6 +146,8 @@ abstractions and building blocks for their applications. For example, by
 putting a timestamping mechanism into RTP, we save every developer of a
 real-time application from inventing their own. We also increase the
 chances that two different real-time applications might interoperate.
+
+.. _sec-17-3-2:
 
 |Stream|.3.2 Protocol Definition
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -358,6 +364,8 @@ several concurrent speakers could be decoded and recoded as a single
 audio stream. In this case, the mixer lists itself as the
 synchronization source but also lists the contributing sources—the SSRC
 values of the speakers who contributed to the packet in question.
+
+.. _sec-17-3-3:
 
 |Stream|.3.3 Control Protocol
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -1,3 +1,5 @@
+.. _sec-8-1:
+
 |Capacity|.1  Design Issues
 -------------------------------
 
@@ -44,6 +46,8 @@ of congestion control), but responsibility doesn't fall solely to the
 edge hosts. Network nodes have a role to play, as well.  The rest of
 this section explores that part of the design space.
 
+.. _sec-8-1-1:
+
 |Capacity|.1.1 Centralized vs Distributed
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -69,7 +73,7 @@ think of them as cooperatively trying to achieve a globally optimal
 solution.  From this perspective, there is a shared objective
 function, and all the elements are implementing a distributed
 algorithm to optimize that function. The various mechanisms described
-in this chapter—and their edge counterparts in Chapter |CC| in Part
+in this chapter—and their edge counterparts in :ref:`Chapter 13 <ch-13>` in Part
 III—are simply defining some objective function. A persistent
 challenge has been how to judge competing objective functions when
 multiple mechanisms have been deployed.
@@ -87,10 +91,12 @@ to changes in the network. There are examples of centralized
 approaches being successfully applied at
 datacenter scale and in the longer timescale
 allocation decisions made by traffic engineering
-mechanisms, such as those described in Section |Capacity|.4. There
+mechanisms, such as those described in :ref:`Section 8.4 <sec-8-4>`. There
 have been enough challenges to the distributed model that dominated
 the first few decades of the Internet's history to suggest that this
 design decision is not yet entirely settled.
+
+.. _sec-8-1-2:
 
 |Capacity|.1.2 Router-Centric vs Host-Centric
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -111,7 +117,7 @@ accordingly. They might do this, for example, by accepting new flows
 only when there is sufficient capacity, and policing hosts to make
 sure their flows stay within their reservations. This would correspond
 to a reservation-based approach in which the network is able to make
-QoS guarantees. We postpone this possibility until Chapter |Stream|,
+QoS guarantees. We postpone this possibility until :ref:`Chapter 17 <ch-17>`,
 and keep our focus on the best-effort service model for now.
 
 At the other end of the spectrum is a host-centric approach. The
@@ -124,12 +130,12 @@ through the network) and adjust its behavior accordingly.
 In the middle, routers can take more proactive action to assist the
 end hosts in doing their job, but not by reserving buffer space.  This
 involves the router sending *feedback* to the end hosts when its
-buffers are full. Section |Capacity|.3 describes how such AQM
+buffers are full. :ref:`Section 8.3 <sec-8-3>` describes how such AQM
 mechanisms work.
 
 .. takeaway::
 
-   As we pointed out in Section |Intro|.2.3, decoupling the challenge
+   As we pointed out in :ref:`Section 1.2.3 <sec-1-2-3>`, decoupling the challenge
    of building a global, best-effort packet delivery service from the
    challenge of building applications on top of that service was a key
    design decision; it was central to the Internet's success. But
@@ -140,6 +146,8 @@ mechanisms work.
    everywhere, and not always in an obvious way. Recognizing and
    accounting for such interdependencies is part of what makes the
    design of complex systems so challenging.
+
+.. _sec-8-1-3:
 
 |Capacity|.1.3 Persistent Queues
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -191,6 +199,8 @@ referred to, unsurprisingly, as "bad queue", as shown in
    Internet Computing, April 2011.
 
 
+.. _sec-8-1-4:
+
 |Capacity|.1.4 Flows and Soft State
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -241,6 +251,8 @@ operation of the network does not depend on soft state being present
 but when a packet happens to belong to a flow for which the router is
 currently maintaining soft state, then the router is better able to
 handle the packet.
+
+.. _sec-8-1-5:
 
 |Capacity|.1.5 Service Differentiation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

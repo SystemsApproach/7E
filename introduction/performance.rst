@@ -1,3 +1,5 @@
+.. _sec-1-5:
+
 |Intro|.5 Performance
 --------------------------------
 
@@ -9,6 +11,8 @@ programming adage “first get it right and then make it fast” remains
 true, in networking it is often necessary to “design for performance.”
 It is therefore important to understand the various factors that
 impact network performance.
+
+.. _sec-1-5-1:
 
 |Intro|.5.1 Bandwidth and Latency
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -146,6 +150,8 @@ we use the term *propagation delay*.  Also, we make it clear in the
 context of the discussion whether we are referring to the one-way
 latency or the round-trip time.
 
+.. _sec-1-5-2:
+
 |Intro|.5.2 Delay × Bandwidth Product
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -217,6 +223,8 @@ some typical network links.
    +---------------------+-----------+------------------+---------+-----------------+
    | Cross-country fiber | 10 Gbps   | 4,000 km         | 40 ms   | 400 Mb          |
    +---------------------+-----------+------------------+---------+-----------------+
+
+.. _sec-1-5-3:
 
 |Intro|.5.3 Infinite Bandwidth
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -305,6 +313,8 @@ the network bandwidth. On the other hand, having to endure more than
 security properties for the connection at the start of the
 transfer—will hurt the effective throughput for any transfer of finite
 size and will be most noticeable for small transfers.
+
+.. _sec-1-5-4:
 
 |Intro|.5.4 Application Requirements
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

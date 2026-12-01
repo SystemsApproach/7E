@@ -1,6 +1,8 @@
 .. index:: NV: Network Video
 .. index:: SFU: Selective Forwarding Unit
 
+.. _sec-16-3:
+
 |Overlay|.3 Teleconferencing
 -----------------------------------------------
 
@@ -23,8 +25,8 @@ application-specific overlay.
     *We have mentioned IP Multicast and the MBone multiple times in
     this chapter. That they are primarily of historical interest makes
     for an interesting case study of how the Internet has evolved.
-    IP Multicast is the core feature, and as explained in Section
-    16.1, a block of the IPv4 address space was set aside for
+    IP Multicast is the core feature, and as explained in :ref:`Section
+    16.1 <sec-16-1>`, a block of the IPv4 address space was set aside for
     multicast addresses. The idea was that you could assign one of
     these addresses to a multicast group, users could request to join
     that group (technically, they added their host to the group), and
@@ -60,9 +62,9 @@ participants in the conference, no optimization is needed. Each
 participant can just send video and audio streams to the other
 participant directly. There are still some issues to be solved,
 including what to do if one or both participants is behind a firewall
-or NAT, as we discussed in Section |Virt|.3.3. The real-time
-challenges that multimedia applications face are the topic of Chapter
-|Stream|, but optimizing the delivery of media to *multiple*
+or NAT, as we discussed in :ref:`Section 9.3.3 <sec-9-3-3>`. The real-time
+challenges that multimedia applications face are the topic of :ref:`Chapter
+17 <ch-17>`, but optimizing the delivery of media to *multiple*
 conference participants—i.e., the multicast part of the solution—is
 usually performed by an overlay.
 

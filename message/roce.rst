@@ -3,6 +3,8 @@
 .. index:: DCQCN: Datacenter Quantized Congestion Notification
 .. index:: CNP: Congestion Notification Packet
 
+.. _sec-15-5:
+
 |Message|.5 Optimizing Ethernet for RDMA
 ------------------------------------------
 
@@ -59,7 +61,7 @@ QUIC is better suited to RPC traffic than TCP.
    server cycles available for paying customers (i.e., tenant
    workloads). Such infrastructure functions include virtual
    switching, so that the NIC can provide isolation among tenant networks
-   as described in Section 9.4. Today's multi-tenant cloud
+   as described in :ref:`Section 9.4 <sec-9-4>`. Today's multi-tenant cloud
    datacenters depend on virtual switches to support the networking
    needs of applications running in the cloud, making virtual
    switches, and IPUs, an important part of the
@@ -73,7 +75,7 @@ or a switch) is not allowed to transmit a packet to a downstream node
 (host or switch) unless the downstream node has issued a "credit"
 saying it has buffer space to hold that packet. Credits are logically
 equivalent to TCP advertising an open flow control window (see
-Section |TCP|.4.2), the main difference being TCP does flow
+:ref:`Section 12.4.2 <sec-12-4-2>`), the main difference being TCP does flow
 control on an end-to-end basis, whereas InfiniBand does it on a
 per-hop basis.
 
@@ -85,7 +87,7 @@ priority order.  InfiniBand defines 16 lanes, and hence, 16 priority
 queues. Each end-to-end connection is assigned to one of the lanes
 according to the QoS parameters associated with that connection.  This
 is an indirect way of making a per-connection reservation (the
-weighted fair queuing algorithm described in Chapter |Capacity| would
+weighted fair queuing algorithm described in :ref:`Chapter 8 <ch-8>` would
 be more direct), but it does provide more isolation between user flows
 than the single FIFO queue in a standard Ethernet switch.
 
@@ -131,7 +133,7 @@ has two main parts. The first is to replicate InfiniBand's flow
 control mechanism by adding support for Priority Flow Control to
 Ethernet switches. This has been standardized as IEEE 802.1Qbb.  The
 second is to take advantage of the existing Explicit Congestion
-Notification (ECN) mechanism described in Chapter |Capacity|. This is
+Notification (ECN) mechanism described in :ref:`Chapter 8 <ch-8>`. This is
 appealing for cloud providers because their datacenters already
 leverage ECN in support of TCP congestion control.  The two mechanisms
 work in concert, with ECN pacing the source host as a first response
@@ -142,8 +144,8 @@ following papers giving some insight into the issues being studied.
 We draw particular attention to the first paper, by Zhu and
 colleagues, which spells out an approach that is in wide use today.
 The algorithm, known as *DCQCN (Datacenter Quantized Congestion
-Notification)*, is similar to the DCTCP algorithm described in Section
-|CC|.4.1, but adapted to be rate-based rather than window-based.
+Notification)*, is similar to the DCTCP algorithm described in :ref:`Section
+13.4.1 <sec-13-4-1>`, but adapted to be rate-based rather than window-based.
 (Recall that TCP is window-based, so all congestion-induced
 adjustments are to the congestion window, which then indirectly
 impacts the sending rate.) DCQCN still uses the same

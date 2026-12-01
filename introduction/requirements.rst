@@ -1,3 +1,5 @@
+.. _sec-1-1:
+
 |Intro|.1  Requirements
 -------------------------------
 
@@ -92,7 +94,7 @@ challenge. This mechanism should be fair (for some definition of
 fairness), but also efficient. The latter requirement means that we
 want to maximize the amount of data the network delivers on behalf of its
 users, for a given set of resource capacities.  We expand on this
-requirement in Section |Intro|.4.
+requirement in :ref:`Section 1.4 <sec-1-4>`.
 
 The fourth requirement is that the network be *high-performance.*
 Everyone wants the network to be fast, but performance is
@@ -103,7 +105,7 @@ packet delivery is predictable, so that a video stream plays without
 jarring pauses. All of these metrics depend on physical limitations,
 such as the speed of light, but there is also significant work that a
 network has to do in order to deliver on this potential. We expand
-on this requirement in Section |Intro|.5.
+on this requirement in :ref:`Section 1.5 <sec-1-5>`.
 
 We highlight these four requirements because they dominate the design
 challenges discussed throughout the book. There are other
@@ -120,7 +122,7 @@ focus was on getting it to work in the first place. As the Internet
 became more successful, attracting more and more users and
 applications, security moved up in importance. Today it is one of the
 topmost concerns. We address security in multiple places throughout
-the book, with the most detailed discussion in Chapter |TLS|. For a more
+the book, with the most detailed discussion in :ref:`Chapter 14 <ch-14>`. For a more
 comprehensive look at network security, we recommend a companion book.
 
 .. admonition:: Further Reading

@@ -1,5 +1,7 @@
 .. index:: CI/CD: Continuous Integration / Continuous Deployment
 
+.. _sec-10-5:
+
 |Ops|.5 Feature Velocity
 --------------------------------------
 

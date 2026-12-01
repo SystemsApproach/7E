@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-11:
+
 Chapter |Naming|:  Naming
 ========================================
 

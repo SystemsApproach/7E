@@ -1,3 +1,5 @@
+.. _sec-13-2:
+
 |CC|.2  Loss-Based Algorithms
 -------------------------------------------
 
@@ -43,6 +45,8 @@ that follow.
    August 2023.
 
 
+.. _sec-13-2-1:
+
 |CC|.2.1 Additive Increase/Multiplicative Decrease
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -58,7 +62,7 @@ The congestion window is congestion control’s counterpart to flow
 control’s advertised window.  The TCP sender is modified such that the
 maximum number of bytes of unacknowledged data allowed is now the
 minimum of the congestion window and the advertised window. Thus,
-using the variables defined in Chapter |TCP|, TCP’s effective window
+using the variables defined in :ref:`Chapter 12 <ch-12>`, TCP’s effective window
 is revised as follows:
 
 .. math:: \mathsf{MaxWindow = MIN(CongestionWindow, AdvertisedWindow)}
@@ -103,7 +107,7 @@ timeout occurs, but as we see below, TCP has another mechanism to
 detect dropped packets.)  Additional losses cause ``CongestionWindow``
 to be reduced to 4, then 2, and finally to 1 packet.
 ``CongestionWindow`` is not allowed to fall below the size of a single
-packet, which we know from Chapter |TCP| to be the ``MSS``.
+packet, which we know from :ref:`Chapter 12 <ch-12>` to be the ``MSS``.
 
 .. _fig-linear:
 .. figure:: congestion/figures/f06-08.png
@@ -170,9 +174,11 @@ detected by a timeout.
 
 Finally, since a timeout is an indication of congestion that triggers
 multiplicative decrease, TCP needs the most accurate timeout mechanism
-it can afford. We already covered TCP’s timeout mechanism in Section
-|TCP|.6, but recall that timeouts are set as a function of both the
+it can afford. We already covered TCP’s timeout mechanism in :ref:`Section
+12.6 <sec-12-6>`, but recall that timeouts are set as a function of both the
 average RTT and the deviation in that average.
+
+.. _sec-13-2-2:
 
 |CC|.2.2 Slow Start
 ~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -387,6 +393,8 @@ could be a long time before these types of enhancements could make it
 into the Internet; for now, they are more likely to be used in
 controlled network environments (e.g., research networks).
 
+.. _sec-13-2-3:
+
 |CC|.2.3 Fast Retransmit and Fast Recovery
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -495,6 +503,8 @@ a connection and whenever a coarse-grained timeout occurs. At all
 other times, the congestion window is following a pure additive
 increase/multiplicative decrease pattern.
 
+.. _sec-13-2-4:
+
 |CC|.2.4 Incremental Enhancements
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -571,7 +581,7 @@ of TCP Reno by making more intelligent decisions about which packets to
 retransmit under certain packet loss conditions. NewReno is also
 noteworthy because it is the variant of TCP congestion control that
 has been specified as the default for QUIC (while other options are
-permitted). We return to QUIC in Chapter |Message|.
+permitted). We return to QUIC in :ref:`Chapter 15 <ch-15>`.
 
 .. _reading_newreno:
 .. admonition::  Further Reading
@@ -608,6 +618,8 @@ be to understand the fine detail of congestion control (especially
 with respect to the subtleties of TCP's retransmission mechanism),
 adding to the challenge of getting new algorithms into deployment.
 
+
+.. _sec-13-2-5:
 
 |CC|.2.5 TCP CUBIC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -713,8 +725,8 @@ so CUBIC includes a "TCP-friendly" mode where it aims to be just as
 aggressive as TCP Reno. But in other circumstances—notably high
 bandwidth-delay networks—CUBIC will be able to obtain a bigger share
 of the bottleneck bandwidth because CUBIC is increasing its window
-size more quickly. This brings us back to the discussion of Section
-|CC|.1.3 as to whether "fairness" to incumbent algorithms is the right
+size more quickly. This brings us back to the discussion of :ref:`Section
+13.1.3 <sec-13-1-3>` as to whether "fairness" to incumbent algorithms is the right
 design goal. Ultimately, CUBIC was extensively analyzed, showed good
 performance under many conditions without causing undue harm, and has
 been widely deployed.

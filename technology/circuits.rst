@@ -2,6 +2,8 @@
 .. index:: ROADM: Reconfigurable Optical Add/Drop Multiplexer
 .. index:: SONET: Synchronous Optical Network
 
+.. _sec-3-3:
+
 |Tech|.3 Circuit Switching
 ------------------------------------
 
@@ -38,9 +40,11 @@ switching technology, which would sound like science fiction to that
 1900 operator. This section briefly looks at two examples, both of
 which play a role in providing the cross-country links used to build
 wide-area networks. Note that the two examples illustrate the
-alternative multiplexing strategies mentioned in Section |Intro|.4:
+alternative multiplexing strategies mentioned in :ref:`Section 1.4 <sec-1-4>`:
 frequency-division multiplexing (FDM) and synchronous time-division
 multiplexing (STDM).
+
+.. _sec-3-3-1:
 
 |Tech|.3.1  All-Optical Networks
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -85,6 +89,8 @@ two packet switches. This scenario is shown in :numref:`Figure %s
 possible to change these underlying end-to-end paths, effectively
 creating a new topology when viewed from the perspective of the
 packet-switching layer.
+
+.. _sec-3-3-2:
 
 |Tech|.3.2 SONET
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -4,6 +4,8 @@
 .. index:: ToR: Top-of-Rack
 .. index:: VM: Virtual Machine
 
+.. _sec-2-1:
+
 2.1 Anatomy of an Application
 ---------------------------------------
 
@@ -19,6 +21,8 @@ available to developers, most notably those provided by the
 cloud. Before getting into specific examples, we first look at the
 basic structure that is common to nearly all applications, including a
 brief overview of how they are implemented in the cloud.
+
+.. _sec-2-1-1:
 
 2.1.1 Client-Server Computing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -180,6 +184,8 @@ instant messaging applications.
 
 
 
+.. _sec-2-1-2:
+
 2.1.2 Scalable Services
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -258,7 +264,7 @@ is simultaneously a platform for implementing network applications and
 a use case for the underlying network.  :numref:`Figure %s
 <fig-leaf-spine>` shows a simplified schematic of how a modern
 datacenter is structured, with a switching fabric built from the same
-commodity switches described in Chapter |Tech| arranged according to a
+commodity switches described in :ref:`Chapter 3 <ch-3>` arranged according to a
 *leaf-spine* topology. For the small 4-rack example in the figure, each
 rack has a Top-of-Rack (ToR) switch that interconnects the servers in
 that rack; these are referred to as the leaf switches of the
@@ -297,15 +303,17 @@ hops (server-leaf-spine-leaf-server in the inter-rack case).
    choices we end up making.
 
    We address each of those datacenter-specific challenges in the
-   context of the general networking problems. Section 4.5 describes
-   how to support routing in datacenter fabrics; Section 8.4 looks at
-   queue management in fabric switches; Section 9.4 explains how
-   virtual networks are deployed in datacenters; and Sections 15.4 and
-   15.5 show how datacenter networks are being optimized for AI
-   workloads. In addition, Chapter 10 describes how best practices in
+   context of the general networking problems. :ref:`Section 4.5 <sec-4-5>` describes
+   how to support routing in datacenter fabrics; :ref:`Section 8.4 <sec-8-4>` looks at
+   queue management in fabric switches; :ref:`Section 9.4 <sec-9-4>` explains how
+   virtual networks are deployed in datacenters; and :ref:`Sections 15.4 <sec-15-4>` and
+   :ref:`15.5 <sec-15-5>` show how datacenter networks are being optimized for AI
+   workloads. In addition, :ref:`Chapter 10 <ch-10>` describes how best practices in
    operating datacenter networks are now influencing how networks
    everywhere are being managed.
 
+
+.. _sec-2-1-3:
 
 2.1.3 Distributed Services
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -322,7 +330,7 @@ improving the average latency of all requests). Just as importantly,
 replicating an application across multiple sites improves its
 availability should a site fail.
 
-We’ll see concrete examples of how this is done in Chapter |Overlay|, but for
+We’ll see concrete examples of how this is done in :ref:`Chapter 16 <ch-16>`, but for
 now it is easy to understand the general idea. The key is to recognize
 that the clouds that host applications are themselves widely
 distributed. It is estimated that cloud datacenters are positioned at
@@ -381,6 +389,8 @@ Today, the Internet and the cloud have a symbiotic relationship. The
 Internet provides the communication substrate that the cloud runs on,
 while the cloud provides the computing substrate that enables ever more
 powerful applications to be distributed across the Internet.
+
+.. _sec-2-1-4:
 
 2.1.4  Distributed Computation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -459,4 +469,4 @@ think of email, web surfing, or video. The API is the demarcation
 point between these applications and the network, and while
 understanding the Socket API takes us a long way, there are other
 models. We return to the API that AI training and other highly
-parallel programs use in Chapter |Message|.
+parallel programs use in :ref:`Chapter 15 <ch-15>`.

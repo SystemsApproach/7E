@@ -1,6 +1,8 @@
 .. index:: NAT: Network Address Translation
 .. index:: IPv6: Internet Protocol version 6
 
+.. _sec-6-3:
+
 |Fed|.3 Scale
 -------------
 
@@ -12,6 +14,8 @@ pressure long before that many hosts were connected. In this section
 we examine the range of techniques that have been applied to enable
 the Internet to keep on scaling up.
 
+
+.. _sec-6-3-1:
 
 |Fed|.3.1 Subnetting and Classless Addressing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -314,13 +318,15 @@ address and the variable-length prefixes in a forwarding table has
 been a fruitful field of research for many years. The most well-known
 algorithm uses an approach known as a *PATRICIA tree*, which was
 actually developed well in advance of CIDR. High-end switches, as
-described in Chapter |Tech|, offer a hardware-based alternative, often by
+described in :ref:`Chapter 3 <ch-3>`, offer a hardware-based alternative, often by
 performing address lookups in Ternary Content Addressable Memory
 (TCAM). This supports constant-time lookups, but TCAM is often limited
 in size. This means it is often treated as a cache of the most
 frequently used forwarding entries; a fallback lookup algorithm is
 still needed.
 
+
+.. _sec-6-3-2:
 
 |Fed|.3.2 Network Address Translation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -370,7 +376,7 @@ addresses per campus to a single global address, and this is how much
 of the Internet is constructed today.  The vast majority of
 traffic running over IP is either TCP or UDP, both of which have a
 16-bit source port and 16-bit destination port (for reasons we will
-discuss in Chapter |TCP|). So it is possible for many different hosts in
+discuss in :ref:`Chapter 12 <ch-12>`). So it is possible for many different hosts in
 the private network to *simultaneously* use the same global address
 for external communication by using the TCP or UDP port field as a key
 to distinguish one host from another. This is probably best explained
@@ -442,6 +448,8 @@ adopted in 2015.
    P. Francis. `Network Address Translation (NAT)
    <https://dl.acm.org/doi/10.1145/2766330.2766340>`__. ACM SIGCOMM
    CCR, April 2015.
+
+.. _sec-6-3-3:
 
 |Fed|.3.3 IP Version 6
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -565,7 +573,7 @@ important form of address.
 The multicast address space is (obviously) for multicast, thereby
 serving the same role as class D addresses in IPv4. Note that
 multicast addresses are easy to distinguish—they start with a byte of
-all 1s. We postpone a discussion of multicast until Chapter |Overlay|,
+all 1s. We postpone a discussion of multicast until :ref:`Chapter 16 <ch-16>`,
 where we learn that multicast is more commonly provided above IP
 rather than by IP.
 

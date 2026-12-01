@@ -1,3 +1,5 @@
+.. _sec-13-3:
+
 |CC|.3 Delay-Based Algorithms
 ------------------------------------------
 
@@ -27,6 +29,8 @@ championed by Google today.
       `TCP Vegas: New Technique for Congestion Detection and Avoidance
       <https://dl.acm.org/doi/10.1145/190314.190317>`__.
       ACM SIGCOMM '94 Symposium, August 1994.
+
+.. _sec-13-3-1:
 
 |CC|.3.1 TCP Vegas
 ~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -178,6 +182,8 @@ decrease just described is an *early* decrease in the congestion window
 that should happen before congestion occurs and packets start being
 dropped.
 
+.. _sec-13-3-2:
+
 |CC|.3.2 Varied Assumptions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -189,7 +195,7 @@ real-world experience, but they have collectively refined and
 contributed to our understanding of avoidance-based algorithms. We
 summarize some of those insights here, but return to the general topic
 of customizing the congestion-control algorithm for specific use cases
-in Section |CC|.4.
+in :ref:`Section 13.4 <sec-13-4>`.
 
 FAST TCP
 +++++++++++++++
@@ -267,6 +273,8 @@ performance with ``CongestionWindow=12``, so we decrease
 than instantaneously, in case the new measurement is noisy. To filter
 out bad measurements, NV collects many measurements and then uses the
 best one before making a congestion determination.
+
+.. _sec-13-3-3:
 
 |CC|.3.3 TCP BBR
 ~~~~~~~~~~~~~~~~~~~~~~~~~~

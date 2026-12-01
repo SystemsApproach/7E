@@ -1,3 +1,5 @@
+.. _sec-10-1:
+
 |Ops|.1 Design Issues
 ------------------------------
 
@@ -61,7 +63,7 @@ network devices. We consider each, in turn.
 
    The schematic for a Network Management System shown in
    :numref:`Figure %s <fig-mgmt-system>` looks a lot like the
-   schematic for an SDN Controller presented in Section |Routing|.5.1.
+   schematic for an SDN Controller presented in :ref:`Section 4.5.1 <sec-4-5-1>`.
    This is no accident. At a high level, both involve a centralized
    program being used to "oversee" a distributed set of devices.  The
    only difference is whether the centralized component is *controlling*
@@ -80,8 +82,8 @@ network devices. We consider each, in turn.
    failure and provide a remedy (e.g., a new Match/Action flow rule)
    generally within milliseconds. In response, many switch and router
    vendors offered an "SDN Lite" solution, which involved support for
-   a centralized *Management Plane*. As described in Section
-   |Tech|.2.5, replacing a CLI with a programmatic interface was a key
+   a centralized *Management Plane*. As described in :ref:`Section
+   3.2.5 <sec-3-2-5>`, replacing a CLI with a programmatic interface was a key
    advancement. The centralized use of that interface has led to a
    clear win for SDN.
 
@@ -120,7 +122,7 @@ automated, requiring as few manual steps as possible. (Another way of
 saying this, is that the goal is for the person physically installing
 the hardware to require as little technical training as possible.)
 This goal is sometimes called *zero-touch provisioning* (a topic we
-discussed in the VPN context in Chapter |Virt|).
+discussed in the VPN context in :ref:`Chapter 9 <ch-9>`).
 
 .. [#] This discussion of provisioning implicitly assumes that
        hardware is being purchased and installed, but in general, an
@@ -128,11 +130,11 @@ discussed in the VPN context in Chapter |Virt|).
        done programmatically, for example, by invoking a "Create VM"
        operation on a cloud provider, or a "Create Circuit" operation
        on a broadband provider. We take up this broader perspective
-       in Section |Ops|.4.
+       in :ref:`Section 10.4 <sec-10-4>`.
 
 Managing networks via programmatic interfaces has proven to be one of
 the famously hard problems in networking. One effort to address that
-problem was covered in Section |Virt|.4: virtualize the network in
+problem was covered in :ref:`Section 9.4 <sec-9-4>`: virtualize the network in
 order to abstract away the large set of individual features across
 thousands of devices. While that solution has been popular in
 datacenter networks, it doesn't get around the fact that there are

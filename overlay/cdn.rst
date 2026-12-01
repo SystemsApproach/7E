@@ -1,6 +1,8 @@
 .. index:: CDN: Content Distribution Network
 .. index:: DDoS: Distributed Denial of Service
 
+.. _sec-16-2:
+
 |Overlay|.2 Content Distribution Networks
 -----------------------------------------------
 
@@ -109,6 +111,8 @@ requested in its cache. The exact combination of factors that should be
 employed by a CDN is open to debate. This section considers some of the
 possibilities.
 
+.. _sec-16-2-1:
+
 |Overlay|.2.1 Mechanisms
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -157,6 +161,8 @@ either the redirector would need to be on a choke point so that all
 requests leaving the site pass through it, or the client would have to
 cooperate by explicitly addressing the proxy (as with a classical,
 rather than transparent, proxy).
+
+.. _sec-16-2-2:
 
 |Overlay|.2.2 Policies
 ~~~~~~~~~~~~~~~~~~~~~~~

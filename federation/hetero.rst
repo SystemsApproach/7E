@@ -2,6 +2,8 @@
 .. index:: MTU: Maximum Transmission Unit
 .. index:: ARP: Address Resolution Protocol
 
+.. _sec-6-2:
+
 |Fed|.2 Heterogeneity
 ---------------------
 
@@ -13,6 +15,8 @@ internetwork will provide? It needs to be general enough to
 accommodate the diverse needs of applications. Once we have decided on
 the service, we can then define a set of protocols that enable that
 service to be delivered over heterogeneous networks.
+
+.. _sec-6-2-1:
 
 |Fed|.2.1 Service Model
 ~~~~~~~~~~~~~~~~~~~~~~~
@@ -106,7 +110,7 @@ A key part of the IP service model is the type of packets
 that can be carried. The IP packet consists of a
 header followed by a number of bytes of data. The format of the header
 (for IP version 4)
-is shown in :numref:`Figure %s <fig-iphead>`. As we saw in Chapter |Intro|,
+is shown in :numref:`Figure %s <fig-iphead>`. As we saw in :ref:`Chapter 1 <ch-1>`,
 packet headers at the
 internetworking layer and above are almost always designed to
 align on 32-bit boundaries to simplify the task of processing them in
@@ -140,7 +144,7 @@ the time, the header is 5 words (20 bytes) long. The 8-bit ``TOS`` (type
 of service) field has had a number of different definitions over the
 years, but its basic function is to allow packets to be treated
 differently based on application needs. We look at how the ``TOS`` field
-is interpreted today in Chapter |Capacity|.
+is interpreted today in :ref:`Chapter 8 <ch-8>`.
 
 The next 16 bits of the header contain the ``Length`` of the packet,
 including the header. Unlike the ``HLen`` field, the ``Length`` field
@@ -252,6 +256,8 @@ efficiently than normal "fast path" processing.
    the path, but eventually the host discovers an MTU that works.
 
 
+.. _sec-6-2-2:
+
 |Fed|.2.2 Global Addresses
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -344,18 +350,20 @@ packets, and it is those addresses that are used in IP routers to make
 forwarding decisions.
 
 
+.. _sec-6-2-3:
+
 |Fed|.2.3 Packet Forwarding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 We are now ready to look at the basic mechanism by which IP routers
 forward packets in an internetwork. Recall that *forwarding* is the
 process of taking a packet from an input and sending it out on the
-appropriate output (we looked at this in depth in Chapter |Tech|),
+appropriate output (we looked at this in depth in :ref:`Chapter 3 <ch-3>`),
 while *routing* is the process of building up the tables that allow
 the correct output for a packet to be determined. We saw several
-examples of *intra*\-network routing in Chapter |Routing|. The discussion
+examples of *intra*\-network routing in :ref:`Chapter 4 <ch-4>`. The discussion
 here focuses on forwarding, and we return to *inter*\-network
-route calculation in Chapter |BGP|.
+route calculation in :ref:`Chapter 7 <ch-7>`.
 
 The main points to bear in mind as we discuss the forwarding of IP
 packets are the following:
@@ -519,6 +527,8 @@ by no means the last) in achieving scalability.
    right network; the information that a router needs to deliver a
    packet to any node on a given network is represented by a single
    aggregated piece of information.
+
+.. _sec-6-2-4:
 
 |Fed|.2.4 Address Translation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

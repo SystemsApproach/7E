@@ -3,12 +3,14 @@
 .. index:: MPLS: Multiprotocol Label Switching
 
 
+.. _sec-4-5:
+
 |Routing|.5 Routing in Datacenters
 ------------------------------------
 
 We conclude our discussion of routing by looking at a different
 scenario: how routes are managed in datacenter networks. Recall from
-Chapter |Apps| that datacenters typically interconnect racks of servers
+:ref:`Chapter 2 <ch-2>` that datacenters typically interconnect racks of servers
 using a leaf-spine network topology. :numref:`Figure %s <fig-leaf-spine>`
 shows a simple four-rack example using a two-level switching fabric.
 Hyperscaler datacenters are much larger—and often use three-level
@@ -24,10 +26,12 @@ lends itself to other routing techniques, including an approach known as
 explains the role it plays in implementing segment routing.
 
 
+.. _sec-4-5-1:
+
 |Routing|.5.1 Software-Defined Networking
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-As discussed in Chapter |Tech|, switches and routers have a control plane
+As discussed in :ref:`Chapter 3 <ch-3>`, switches and routers have a control plane
 and a data plane, with some interface between them to allow forwarding
 rules to be installed in the data plane as the result of routing
 calculations made in the control plane. For most of the history of the
@@ -88,13 +92,15 @@ is hard to solve efficiently in a fully distributed manner;
 centralizing it makes the problem easier. Thus, one of the early
 successes of SDN was to solve these *traffic engineering* problems in
 the large backbones interconnecting hyperscale datacenters. We
-cover this idea more thoroughly in Section |Capacity|.5.
+cover this idea more thoroughly in :ref:`Section 8.5 <sec-8-5>`.
 
 In this section we look at a related example—how to route *within* a
 single datacenter—and the specific method we describe is called *segment
 routing*. In terms of :numref:`Figure %s <fig-sdn>`, you can think of
 segment routing as an example SDN control application. B4 and SWAN are
 examples of other possible control apps.
+
+.. _sec-4-5-2:
 
 |Routing|.5.2 Link Aggregation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -162,6 +168,8 @@ accordingly.  Each switch then applies these port groups to its
 forwarding pipeline, which then forwards packets across the set of
 ports in each group without additional control plane involvement.
 
+.. _sec-4-5-3:
+
 |Routing|.5.3 Segment Routing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -189,9 +197,9 @@ configuration that forwards traffic between a pair of hosts: 10.0.1.1
 and 10.0.2.1. In this example, the servers connected to Leaf 1 are on
 a network with the prefix 10.0.1/24 and the servers connected
 to Leaf 2 are on a network with the prefix
-10.0.2/24. (Recall from Section |Intro|.3.4 that the ``/24`` notation
+10.0.2/24. (Recall from :ref:`Section 1.3.4 <sec-1-3-4>` that the ``/24`` notation
 implies we care about matching just the 24-bit prefix of the IP
-address; we'll see why just the prefix matters in Chapter |Fed|.) We
+address; we'll see why just the prefix matters in :ref:`Chapter 6 <ch-6>`.) We
 also assign labels 101 and 102 to Leaf 1 and Leaf 2, respectively. You
 can think of these identifiers as labeling either the segment or the
 target pair of leaf switches, but it also works to think of each label
@@ -228,8 +236,8 @@ Finally, we answer the question about how labels are added to packets.
 There are two standardized approaches. One, called SR-MPLS, takes
 advantage of labels already being an integral part of *Multi-Protocol
 Label Switching (MPLS)*. MPLS labels can be used for all sorts of
-purposes, some of which we will see in Chapter |Capacity| (traffic
-engineering) and Chapter |Virt| (virtual private networks). MPLS
+purposes, some of which we will see in :ref:`Chapter 8 <ch-8>` (traffic
+engineering) and :ref:`Chapter 9 <ch-9>` (virtual private networks). MPLS
 labels are 20-bit tags that have a locally defined meaning, and it is
 up to the control plane to determine what that meaning is. Labels may
 be stacked one on top of the other and the forwarding operations
@@ -257,7 +265,7 @@ which works just like the equivalent field in IP for loop prevention.
 
 
 The second header encoding, called SRv6, is an SR-specific
-extension to IPv6. We discuss IPv6 in Chapter |Fed|, but for the
+extension to IPv6. We discuss IPv6 in :ref:`Chapter 6 <ch-6>`, but for the
 purposes of this discussion, SRv6 attaches a list of 128-bit *Segment
 IDs* to the end of the IPv6 header, plus a ``Segments Left`` field
 that points to (is an index for) the current active segment.

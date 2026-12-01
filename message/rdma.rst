@@ -4,6 +4,8 @@
 .. index:: GPI: Global Address Space Programming Interface
 .. index:: OFI: Open Fabrics Interface
 
+.. _sec-15-4:
+
 |Message|.4 Remote DMA
 ----------------------------
 
@@ -30,7 +32,7 @@ each others' memory. Functionally, RDMA can be viewed as a special
 case of an RPC, where only two "remote procedures" are supported:
 *Read( )* and *Write( )*. But that characterization doesn't do justice to
 how RDMA fundamentally changes the way applications interact with the
-network. Section |Apps|.1.4 introduced this alternative programming
+network. :ref:`Section 2.1.4 <sec-2-1-4>` introduced this alternative programming
 model; this section takes a closer look at the details.
 
 .. _fig-rdma:
@@ -78,6 +80,8 @@ meaning that the potential for congestion can lead to both queuing
 delays and packet loss. We take up the case for whether this remains a
 valid concern in the next section, but it does explain why InfiniBand
 exists and remains popular.
+
+.. _sec-15-4-1:
 
 |Message|.4.1 Components
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -139,6 +143,8 @@ workloads).
    RDMA is invoked using the Verbs API. This API sits under multiple
    higher-layer APIs and is implemented by multiple lower-level
    technologies.
+
+.. _sec-15-4-2:
 
 |Message|.4.2 Programming Interface
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -266,7 +272,7 @@ signals to the NIC that the message is ready to be sent.
    might be scattered across multiple non-continuous memory
    buffers. (Our particular "Hello World" message is located in a
    single continuous buffer.) This is similar to the scatter/gather
-   operations mentioned in Section |Apps|.1.4, but in that
+   operations mentioned in :ref:`Section 2.1.4 <sec-2-1-4>`, but in that
    case work is "scattered" across multiple nodes, and in this case a
    message is "scattered" across multiple buffers on a single node.
 
@@ -362,8 +368,8 @@ the sender.
 Finally, it is important to remember that the Verbs API provides a
 collection of low-level primitives, upon which MPI, NCCL, and the
 other libraries implement more powerful operations.  Support for the
-Scatter/Gather/Shuffle communication pattern mentioned in Section
-|Apps|.1.4 is one example. If your goal is to learn how to write
+Scatter/Gather/Shuffle communication pattern mentioned in :ref:`Section
+2.1.4 <sec-2-1-4>` is one example. If your goal is to learn how to write
 parallel programs, those libraries would be the right place to start,
 but our goal is to understanding the underlying message transactions
 upon which those libraries are built. So for example, every time you
@@ -373,6 +379,8 @@ message transactions is executed, one for each member of the group.
 
 
 
+
+.. _sec-15-4-3:
 
 |Message|.4.3 Protocol Details
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

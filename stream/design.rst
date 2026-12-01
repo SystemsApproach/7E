@@ -1,3 +1,5 @@
+.. _sec-17-1:
+
 |Stream|.1 Design Issues
 -----------------------------------------------
 
@@ -78,7 +80,7 @@ We conclude by drawing attention to what has turned out to be a
 non-issue.  For many years it seemed obvious that supporting
 latency-sensitive traffic for applications like VOIP and video
 conferences would require in-network mechanisms to avoid excessive
-queuing delays. Chapter |Capacity| described a number of approaches to
+queuing delays. :ref:`Chapter 8 <ch-8>` described a number of approaches to
 queuing that have been developed so that some traffic can receive
 lower delay even when the overall load is high. However, for much of
 today's Internet, those mechanisms are not deployed; the solution has

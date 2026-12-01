@@ -1,3 +1,5 @@
+.. _sec-14-4:
+
 |TLS|.4 Session Establishment
 -----------------------------
 So far we described how to encrypt messages, build message
@@ -31,7 +33,7 @@ however, one opportunity for replay attacks in TLS, when data is sent
 before the handshake is complete. This is known as 0-RTT data because
 it avoids the round-trip time associated with connection
 establishment before sending data. It is an optional performance
-enhancement that we cover in Section |TLS|.6.
+enhancement that we cover in :ref:`Section 14.6 <sec-14-6>`.
 
 When establishing a secure connection on the Web, it is typical to
 authenticate the server, while client authentication is
@@ -46,6 +48,8 @@ connected to the same client that established the connection.
 TLS defines a handshake protocol to handle the issues of
 authentication and session key establishment. We now turn our attention to
 the details of that protocol.
+
+.. _sec-14-4-1:
 
 |TLS|.4.1 Handshake Protocol
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -76,7 +80,7 @@ ephemeral Diffie-Hellman key exchange as described in the preceding
 section. Pre-shared keys are also supported and have a role in restarting a
 session quickly, as discussed below.
 
-When we described Diffie-Hellman in Section |TLS|.3.2, we explained the original
+When we described Diffie-Hellman in :ref:`Section 14.3.2 <sec-14-3-2>`, we explained the original
 algorithm that operates on groups of integers using modular
 arithmetic. This is now known as Finite Field Diffie-Hellman. It is
 also possible to use elliptic curves rather than modular arithmetic

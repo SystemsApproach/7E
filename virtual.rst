@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-9:
+
 Chapter |Virt|: Virtualizing Networks
 =======================================
 
