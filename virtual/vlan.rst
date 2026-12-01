@@ -1,5 +1,7 @@
 .. index:: 802.1Q: IEEE VLAN Standard
 
+.. _sec-9-2:
+
 |Virt|.2 Virtual LANs (VLANs)
 -----------------------------------------------
 
@@ -95,7 +97,7 @@ networks onto a single physical LAN.
    header.
 
 VLANs are, in a sense, the precursor to a more fully-fledged form of
-network virtualization that we return to in Section |Virt|.4. The use
+network virtualization that we return to in :ref:`Section 9.4 <sec-9-4>`. The use
 of a *tag* to identify the particular virtual network to which a packet
 belongs is a fundamental building block of a network virtualization
 solution, which we will see used in several different settings in the

@@ -3,6 +3,8 @@
 .. index:: SMTP: Simple Mail Transfer Protocol
 .. index:: POP3: Post Office Protocol version 3
 
+.. _sec-2-3:
+
 2.3 Electronic Mail
 ----------------------------------------
 
@@ -67,10 +69,12 @@ API for email, and use HTTPS to both write messages to a mailbox and
 read messages from a mailbox. In fact, the same could be said for many
 applications that predate the web—their protocols are just
 purpose-built Request/Reply protocols. This is a topic we address in
-Chapter |Message|.
+:ref:`Chapter 15 <ch-15>`.
 
 .. [#] IMAP is still supported to allow standard email clients to
        access Gmail mailboxes.
+
+.. _sec-2-3-1:
 
 2.3.1 Message Format
 ~~~~~~~~~~~~~~~~~~~~
@@ -195,6 +199,8 @@ In this example, the line in the message header says that this message
 contains various pieces, each denoted by a character string that does
 not appear in the data itself. Each piece then has its own
 ``Content-Type`` and ``Content-Transfer-Encoding`` lines.
+
+.. _sec-2-3-2:
 
 2.3.2 Message Transfer
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -332,6 +338,8 @@ email addresses look pretty tame (e.g., ``bob@princeton.edu``), this
 was not always the case. In the days before everyone was connected to
 the Internet, it was not uncommon to see email addresses of the form
 ``user%host@site!neighbor``.
+
+.. _sec-2-3-3:
 
 2.3.3 Mail Reader
 ~~~~~~~~~~~~~~~~~

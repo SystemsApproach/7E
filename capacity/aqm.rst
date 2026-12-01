@@ -8,6 +8,8 @@
 .. index:: CoDel (FQ_CoDel): Controlled Delay (Fair Queuing)
 
 
+.. _sec-8-3:
+
 |Capacity|.3  Active Queue Management
 -------------------------------------------
 
@@ -21,6 +23,8 @@ position to detect the onset of congestion—it's their queues that
 start to fill up—there has not been a consensus on exactly what the
 best algorithm is. The following describes two mechanisms, and
 concludes with a brief discussion of where things stand today.
+
+.. _sec-8-3-1:
 
 |Capacity|.3.1 Random Early Detection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -64,9 +68,9 @@ have to drop lots of packets later on.
        Every time a sender transmits a packet, it sets a timer, and
        should the timer expire before an acknowledgment is received,
        it assumes the packet was dropped. Timeouts are used to
-       implement reliable delivery (as described in Chapter 12) and as
-       a signal that the network is congested (as described in Chapter
-       13).
+       implement reliable delivery (as described in :ref:`Chapter 12 <ch-12>`) and as
+       a signal that the network is congested (as described in :ref:`Chapter
+       13 <ch-13>`).
 
 The main contribution of RED is how it decides when to drop a packet
 and what packet it decides to drop. To understand the basic idea,
@@ -265,7 +269,7 @@ times in the Internet. Thus, ``Weight`` should be chosen such that
 changes in queue length over timescales much less than 100 ms are
 filtered out. Of course this only applies to the larger Internet. When
 RED is applied to a datacenter network, for example, we can expect
-much shorter RTTs. We revisit this issue in Section |Capacity|.4.
+much shorter RTTs. We revisit this issue in :ref:`Section 8.4 <sec-8-4>`.
 
 Since RED works by sending signals to end-to-end flows to tell them to
 slow down, you might wonder what would happen if those signals are
@@ -299,6 +303,8 @@ in datacenters.
    F. Baker and G. Fairhurst. `IETF Recommendations Regarding Active
    Queue Management <https://www.rfc-editor.org/info/rfc7567>`__.
    RFC 7567, July 2015.
+
+.. _sec-8-3-2:
 
 |Capacity|.3.2 Controlled Delay
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -412,6 +418,8 @@ commonly experience bufferbloat.
    January 2018.
 
 
+.. _sec-8-3-3:
+
 |Capacity|.3.3 Explicit Congestion Notification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -449,7 +457,7 @@ from the receiver to the sender that it has received a packet with the
 ``CE`` bit set. The second, ``CWR`` (Congestion Window Reduced),
 communicates from the sender to the receiver that it has reduced the
 congestion window. The exact meaning of "congestion window reduced"
-will be clear when we get to TCP in Chapter |TCP|, but for now you can
+will be clear when we get to TCP in :ref:`Chapter 12 <ch-12>`, but for now you can
 think of this bit as indicating that the source is slowing its sending
 rate in response to a congestion notification.
 

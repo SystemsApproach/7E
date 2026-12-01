@@ -1,3 +1,5 @@
+.. _sec-4-1:
+
 |Routing|.1 Design Issues
 ----------------------------
 
@@ -44,11 +46,13 @@ routing within a domain, then work on routing among domains.
 The mechanisms described in this chapter target individual routing
 domains. They are collectively known as *intradomain* routing
 protocols, or alternatively, as *interior gateway protocols (IGPs)*.
-In Chapter |Fed| we take up the issue of *interdomain* routing,
+In :ref:`Chapter 6 <ch-6>` we take up the issue of *interdomain* routing,
 specifically, BGP. For now, the important thing to keep in mind is
 that we are considering the problem of routing in the context of small
 to mid-sized networks, not for a network the size of the entire
 Internet.
+
+.. _sec-4-1-1:
 
 |Routing|.1.1 Network as a Graph
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -1,3 +1,5 @@
+.. _sec-14-1:
+
 |TLS|.1 Design Issues
 -------------------------
 
@@ -119,4 +121,4 @@ eventually led to a rethinking of the layering of HTTP, TLS, and
 TCP. As a result, a new transport protocol, QUIC, was developed,
 drawing on the lessons learned from experience with TLS and
 HTTP. We return to this development later in this chapter and in
-Chapter |Message|.
+:ref:`Chapter 15 <ch-15>`.

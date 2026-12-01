@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-15:
+
 Chapter |Message|:  Message Transactions
 ========================================
 
@@ -50,7 +52,7 @@ request message.
 
 Certainly, there is nothing keeping a pair of application processes
 from implementing a message transaction on top of a TCP byte stream;
-we saw multiple examples in Chapter |Apps|. But we also saw inefficiencies
+we saw multiple examples in :ref:`Chapter 2 <ch-2>`. But we also saw inefficiencies
 in having to first establish a connection before being able to use it
 for even the most trivial request/reply message exchange. Even
 ignoring the RTT overhead, TCP is a complex protocol, and the time it

@@ -1,11 +1,13 @@
 .. index:: SIP: Session Initiation Protocol
 
+.. _sec-17-4:
+
 |Stream|.4 Session Control
 --------------------------
 
 Many applications, including most uses of the World Wide Web and
 video-on-demand applications, fit well into the client-server model
-that we discussed in Chapter |Apps|. However, applications for
+that we discussed in :ref:`Chapter 2 <ch-2>`. However, applications for
 human-to-human communication, such as VOIP or multi-party
 conferencing, don't conform so well to that model. There is no
 well-defined server for a client to connect to. Instead, we want to
@@ -16,6 +18,8 @@ typically use something called *session control*. This section
 explores the challenge of session control, using SIP (Session
 Initiation Protocol) as an example. SIP is typically paired with RTP
 to implement VOIP.
+
+.. _sec-17-4-1:
 
 |Stream|.4.1 Session Initiation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -180,7 +184,7 @@ been learned by DHCP. Then the ``systemsapproach.org`` proxy had to
 find the ``princeton.edu`` proxy. This could be done using a special
 sort of DNS lookup that would return the IP address of the SIP proxy
 for the domain. (This is similar to how email servers can be found as
-discussed in Chapter |Naming|.) Finally, the ``princeton.edu`` proxy
+discussed in :ref:`Chapter 11 <ch-11>`.) Finally, the ``princeton.edu`` proxy
 had to find a device on which Larry could be contacted. Typically, a
 proxy server has access to a location database that can be populated
 in several ways. Manual configuration is one option, but a more

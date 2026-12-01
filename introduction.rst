@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-1:
+
 Chapter |Intro|:  Introduction
 ==============================
 

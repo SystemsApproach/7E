@@ -2,6 +2,8 @@
 .. index:: gRPC: gRPC Remote Procedure Call
 .. index:: NFS: Network File System
 
+.. _sec-15-2:
+
 |Message|.2 Remote Procedure Call
 ---------------------------------
 
@@ -53,7 +55,7 @@ program.
 This section considers just the network-related aspects of an RPC
 mechanism, focusing on the protocol that transmits messages between
 client and server. The transformation of arguments into messages and
-*vice versa* is covered in Section |Message|.6. It is also important to keep
+*vice versa* is covered in :ref:`Section 15.6 <sec-15-6>`. It is also important to keep
 in mind that the client and server programs are written in some
 programming language, meaning that a given RPC mechanism might support
 Python stubs, Java stubs, GoLang stubs, and so on, each of which
@@ -89,7 +91,7 @@ ONC RPC.
 
 The emergence of the cloud led to another seismic shift in RPC design,
 in part corresponding to the widespread adoption of HTTP as discussed
-in Chapter |Apps|. This is where we pick up the story by turning our
+in :ref:`Chapter 2 <ch-2>`. This is where we pick up the story by turning our
 attention to gRPC, a popular open source RPC mechanism. gRPC is based
 on an RPC mechanism that Google had been using internally to implement
 cloud services in their datacenters.
@@ -97,7 +99,7 @@ cloud services in their datacenters.
 .. sidebar:: RPC vs REST
 
    *Recall that we introduced the idea of REST and RESTful APIs in
-   Chapter 2. Now that we're focused on RPC, you may be asking how
+   :ref:`Chapter 2 <ch-2>`. Now that we're focused on RPC, you may be asking how
    REST and RPC are related. You will sometimes hear people talk about
    RPC versus REST, as though it's an either-or choice, but that's a
    false dichotomy. Both are based on an underlying message
@@ -136,7 +138,7 @@ Before getting into the details, there is a major difference between
 gRPC and other RPC mechanisms—such as SunRPC—that came before it.
 The difference is that gRPC was explicitly designed for cloud services
 rather than the simpler client-server paradigm that preceded it. As we
-introduced in Chapter |Apps|, this results in an extra level of indirection.
+introduced in :ref:`Chapter 2 <ch-2>`, this results in an extra level of indirection.
 
 In the client-server world, the client invokes a method on a specific
 server process running on a specific server machine. One server
@@ -163,7 +165,7 @@ gRPC runs on top of TCP, unlike many other RPC protocols, so that it
 can outsource the problems of reliably transmitting request and reply
 messages of arbitrary size. Second, gRPC relies on *Transport Layer
 Security* (TLS), the layer that secures end-to-end TCP connections,
-described in Chapter |TLS|, which means it also outsources
+described in :ref:`Chapter 14 <ch-14>`, which means it also outsources
 responsibility for securing the communication channel so adversaries
 can’t eavesdrop on or modify the message exchange. Finally, gRPC
 runs on top of HTTP/2, meaning gRPC outsources two further problems: (1)
@@ -233,7 +235,7 @@ Internet’s universal request/reply transport protocol.
 
 There is also a possibility of a different set of layers
 replacing or at least coexisting with gRPC/HTTP/TCP. As we discuss
-in Section |Message|.3, QUIC has been developed to be a more suitable transport for
+in :ref:`Section 15.3 <sec-15-3>`, QUIC has been developed to be a more suitable transport for
 HTTP, and part of what it offers is a better match to the
 request/reply semantics of both HTTP and RPC.
 
@@ -338,14 +340,14 @@ to the server are encoded into a message, which is in turn used to
 generate the stubs that sit between the underlying RPC mechanism and
 the actual functions being called (see :numref:`Figure %s
 <fig-rpc>`). This is how gRPC tackles the *argument marshalling*
-problem, to which we return in Section |Message|.6.
+problem, to which we return in :ref:`Section 15.6 <sec-15-6>`.
 
 The bottom line is that complex mechanisms like RPC, once packaged as
 a monolithic bundle of software (as with SunRPC), are nowadays built by
 assembling an assortment of smaller pieces, each of which solves a
 narrow problem. gRPC is both an example of that approach, and a tool
 that enables further adoption of the approach.  The microservices
-architecture mentioned in Chapter |Apps| applies the “built from small parts”
+architecture mentioned in :ref:`Chapter 2 <ch-2>` applies the “built from small parts”
 strategy to entire cloud applications (e.g., the services provided by Uber, Lyft, Netflix,
 Yelp, Spotify, etc.), where gRPC is often the communication mechanism used
 by those small pieces to exchange messages with each other.

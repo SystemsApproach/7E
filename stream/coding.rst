@@ -5,6 +5,8 @@
 .. index:: H.261/H.263: ITU Video Coding Standards
 .. index:: JPEG: Joint Photographic Experts Group
 
+.. _sec-17-2:
+
 |Stream|.2 Coding and Compression
 ----------------------------------
 
@@ -64,6 +66,8 @@ is represented in the first place (independent of compression); (2)
 how still images are compressed, and (3) how video, which is
 conceptually a sequence of still images, is compressed. We use the
 familiar JPEG and MPEG standards to illustrate the ideas.
+
+.. _sec-17-2-1:
 
 |Stream|.2.1 Image Representation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -147,6 +151,8 @@ in this case would be zero. That is, a fully white pixel is
    :align: center
 
    Subsampling the U and V components of an image.
+
+.. _sec-17-2-2:
 
 |Stream|.2.2 Image Compression
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -406,6 +412,8 @@ impossible to say with any precision the compression ratios that can be
 achieved with JPEG. Ratios of 30:1 are common, and higher ratios are
 certainly possible, but *artifacts* (noticeable distortion due to
 compression) become more severe at higher ratios.
+
+.. _sec-17-2-3:
 
 |Stream|.2.3 Video Compression
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

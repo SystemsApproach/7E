@@ -5,6 +5,8 @@
 .. index:: HMAC: Hash-based Message Authentication Code
 .. index:: RSA: Rivest-Shamir-Adleman
 
+.. _sec-14-2:
+
 |TLS|.2 Cryptographic Building Blocks
 ---------------------------------------
 
@@ -19,6 +21,8 @@ a challenge that we tackle below. Once we have a set of cryptographic
 algorithms and a way to distribute keys, we are in a position to build
 protocols that enable secure communication between participants, such
 as TLS.
+
+.. _sec-14-2-1:
 
 |TLS|.2.1 Principles of Ciphers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -205,6 +209,8 @@ to be an issue are available at the "Sweet32" website.
    Sweet32. `Birthday attacks on 64-bit block ciphers in TLS and OpenVPN
    <https://sweet32.info>`__.
 
+.. _sec-14-2-2:
+
 |TLS|.2.2 Secret-Key Ciphers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -275,6 +281,8 @@ Bruce Schneier puts it this way:
   break, even after years of analysis. And the only way to prove that
   is to subject the algorithm to years of analysis by the best
   cryptographers around.
+
+.. _sec-14-2-3:
 
 |TLS|.2.3 Public-Key Ciphers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -394,6 +402,8 @@ slower than secret-key ciphers. Consequently, secret-key ciphers are
 used for the vast majority of encryption, while public-key ciphers are
 reserved for use in authentication and session key establishment.
 
+.. _sec-14-2-4:
+
 |TLS|.2.4  Message Authentication
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -412,7 +422,7 @@ integrity of a message. We will see later how such codes can be used in
 protocols. For now, we focus on the algorithms that can generate and verify
 authentication codes.
 
-In Chapter |Tech| we saw how error-detecting codes are used to detect
+In :ref:`Chapter 3 <ch-3>` we saw how error-detecting codes are used to detect
 errors in transmitted data. A similar concept applies to
 authentication codes, with the added challenge that the corruption of the
 message is likely to be deliberately performed by someone who wants

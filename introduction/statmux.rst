@@ -1,3 +1,5 @@
+.. _sec-1-4:
+
 |Intro|.4 Resource Sharing
 ----------------------------------------------
 
@@ -16,6 +18,8 @@ This section explores the options typically adopted by networks,
 settling on *statistical multiplexing* as the strategy we will employ
 going forward. It's the approach that has proven the most
 cost-effective for the general-purpose network we want to build.
+
+.. _sec-1-4-1:
 
 1.4.1 Multiplexing Challenge
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -75,6 +79,8 @@ ahead of time. It is not practical to resize the quantum or to add
 additional quanta in the case of STDM or to add new frequencies in the
 case of FDM.
 
+.. _sec-1-4-2:
+
 1.4.2 Statistical Multiplexing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -129,7 +135,7 @@ The decision as to which packet to send next on a shared link can be
 made in a number of different ways. For example, in a network consisting
 of switches interconnected by links such as the one in :numref:`Figure
 %s <fig-mux>`, the decision would be made by the switch that transmits
-packets onto the shared link. (As we will see in Chapter |Shared|, not all
+packets onto the shared link. (As we will see in :ref:`Chapter 5 <ch-5>`, not all
 packet-switched networks actually involve switches, and they may use
 other mechanisms to determine whose packet goes onto the link next.)
 Each switch in a packet-switched network makes this decision
@@ -168,9 +174,11 @@ coordination is required. This might not always result in a fair
 decision since packets that have already been forwarded around the
 globe intuitively have more "at risk" should they encounter
 congestion, but that's a problem for another day (as we'll see in
-Chapter |CC|). It turns out this issue is a consequence of our
+:ref:`Chapter 13 <ch-13>`). It turns out this issue is a consequence of our
 architectural decision to separate in-the-network versus
 edge-of-network concerns.
+
+.. _sec-1-4-3:
 
 1.4.3  Managing Capacity
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -207,7 +215,7 @@ but for now, we identify three specific resources:
   an input port to an output port. This requires an internal forwarding
   mechanism. This capacity is usually measured in packets-per-second
   (pps), with a given switch engineered to support some maximum
-  forwarding rate. (See Chapter |Tech| for more details.) A new switch has
+  forwarding rate. (See :ref:`Chapter 3 <ch-3>` for more details.) A new switch has
   to be deployed when additional forwarding capacity is needed.
 
 * **Buffer Capacity:** Switches store packets in a buffer, where they
@@ -231,12 +239,12 @@ exchange messages).
 
 Such theoretical analysis is beyond the scope of this book, but there
 are a few common topologies of note. One is a mesh topology, of which
-:numref:`Figure %s <fig-network>` in Section |Intro|.2 is an example.
+:numref:`Figure %s <fig-network>` in :ref:`Section 1.2 <sec-1-2>` is an example.
 Mesh topologies have no obvious structure, although in practice they
 often mirror geographical maps (as would be the case for a nationwide
 backbone network with switches in major cities). Another common
 example is a *leaf-spine* topology, similar to the one shown in
-Section |Apps|.1.2.  This particular structure is designed to support
+:ref:`Section 2.1.2 <sec-2-1-2>`.  This particular structure is designed to support
 low-latency communication between servers in a cloud datacenter.
 
 .. _fig-topology:

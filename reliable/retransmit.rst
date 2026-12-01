@@ -1,3 +1,5 @@
+.. _sec-12-6:
+
 |TCP|.6 Adaptive Retransmission
 --------------------------------
 
@@ -28,6 +30,8 @@ Given the importance of getting timeouts right, there has been a
 wealth of work to make them accurate. We now describe the timeout mechanism and
 how it has evolved over time as the Internet community has gained more
 experience using TCP.
+
+.. _sec-12-6-1:
 
 |TCP|.6.1 Original Algorithm
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -60,6 +64,8 @@ setting of ``alpha`` between 0.8 and 0.9. TCP then uses
 ::
 
    TimeOut = 2 x EstimatedRTT
+
+.. _sec-12-6-2:
 
 |TCP|.6.2 Karn/Partridge Algorithm
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -109,8 +115,10 @@ Note that the root cause of the issue here, the lack of distinction
 between the first and subsequent transmissions, is inherent to the
 design of TCP. The TCP Timestamp option, described below, provides one
 solution to that problem. In the newer protocol QUIC, which we cover
-in Chapter |Message|, the problem is solved by avoiding reuse of
+in :ref:`Chapter 15 <ch-15>`, the problem is solved by avoiding reuse of
 sequence numbers entirely.
+
+.. _sec-12-6-3:
 
 |TCP|.6.3 Jacobson/Karels Algorithm
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -164,6 +172,8 @@ set to 4.  Thus, when the variance is small, ``TimeOut`` is close to
 ``EstimatedRTT``; a large variance causes the ``Deviation`` term to
 dominate the calculation.
 
+.. _sec-12-6-4:
+
 |TCP|.6.4 Implementation
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -203,8 +213,8 @@ implementation of TCP only checked to see if a timeout should happen
 every time this 500-ms clock ticked and would only take a sample of
 the round-trip time once per RTT. The combination of these two factors
 could mean that a timeout would happen 1 second after the segment was
-transmitted.  A *timestamp* extension to TCP, described in Section
-|TCP|.8, makes this RTT calculation a bit more precise.  For
+transmitted.  A *timestamp* extension to TCP, described in :ref:`Section
+12.8 <sec-12-8>`, makes this RTT calculation a bit more precise.  For
 additional details about the implementation of timeouts in TCP, we
 refer the reader to the authoritative RFC.
 

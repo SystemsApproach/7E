@@ -6,6 +6,8 @@
 .. index:: gNOI: gRPC Network Operations Interface
 .. index:: YANG: Yet Another Next Generation
 
+.. _sec-10-3:
+
 |Ops|.3 Network Configuration
 -----------------------------------
 
@@ -23,10 +25,12 @@ the full landscape of operational practices, we conclude this section
 with a brief introduction to another example toolset.
 
 
+.. _sec-10-3-1:
+
 |Ops|.3.1 Configuration Interface
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-As outlined in Section |Ops|.1, the core problem is to define the set
+As outlined in :ref:`Section 10.1 <sec-10-1>`, the core problem is to define the set
 of variables available for operators to ``GET`` and ``SET`` on these
 devices, with the additional requirement that this dictionary of
 variables should be uniform across devices (i.e., be vendor-agnostic).
@@ -130,7 +134,7 @@ is officially agnostic as to the over-the-wire protocol used to access
 on-device configuration and status variables, but gNMI (gRPC Network
 Management Interface) is one approach it is actively pursuing. And as
 you might guess from its name, gNMI uses gRPC (a request/response
-protocol which runs on top of HTTP—see Chapter |Message|). Thus, gNMI
+protocol which runs on top of HTTP—see :ref:`Chapter 15 <ch-15>`). Thus, gNMI
 is intended as a standard management interface for network devices.\
 [#]_
 
@@ -184,7 +188,7 @@ Client`` stub runs as part of the Network Management System and an
 instance of the ``gNMI Server`` stub runs on each individual
 switch, specifically as part of the Switch OS system running on the
 switch's control processor. (See, for example, :numref:`Figure %s
-<fig-nbi>` in Section |Tech|.2.5, where the server stub in
+<fig-nbi>` in :ref:`Section 3.2.5 <sec-3-2-5>`, where the server stub in
 :numref:`Figure %s <fig-yang>` implements the switch's NBI.)
 
 .. _fig-yang:
@@ -208,7 +212,7 @@ in the following specification:
 
 This specification uses the Protocol Buffers (usually referred to as
 protobufs) specification language. We take a closer look at protobufs
-in Section |Message|.6, but understanding the essence of the spec is
+in :ref:`Section 15.6 <sec-15-6>`, but understanding the essence of the spec is
 straightforward.
 
 The ``Capabilities`` method is used to retrieve the set of model
@@ -224,7 +228,7 @@ in the data model tree.
 The third point is that a given switch does not necessarily care about
 the full range of OpenConfig models. This is because a given device
 might support control plane protocols like BGP, or it might support an
-SDN control plane like the one described in Section |Routing|.5.  For
+SDN control plane like the one described in :ref:`Section 4.5 <sec-4-5>`.  For
 example, the Switch OS on a datacenter switch might track the
 following OpenConfig models: Interfaces, VLANs, QoS, and LACP (link
 aggregation), in addition to a set of system and platform variables
@@ -253,6 +257,8 @@ upgrade the device, for example, by installing the latest version of BGP.
 
 .. literalinclude:: operations/code/system.proto
 
+
+.. _sec-10-3-2:
 
 |Ops|.3.2 Configuration-as-Code
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -325,7 +331,7 @@ repo holds the latest executable images for the software stack running
 on each device (e.g., the latest release of OSPF or BGP). For now, we
 assume an upstream provider, for example a vendor, populates the image
 repo.  We'll look at how the pipeline extends to the left to account
-for networks that also build their own software in Section |Ops|.5.
+for networks that also build their own software in :ref:`Section 10.5 <sec-10-5>`.
 
 .. _fig-config-pipeline:
 .. figure:: operations/figures/config-pipeline.png
@@ -336,6 +342,8 @@ for networks that also build their own software in Section |Ops|.5.
    and inventory specifications stored in their respective repositories,
    and executable images supplied by an upstream vendor.
 
+
+.. _sec-10-3-3:
 
 |Ops|.3.3 Other Tools
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -363,7 +371,7 @@ Ansible executes them in an attempt to bring the actual state of the
 device into alignment with the specified state for the device.
 
 Ansible is one piece of the puzzle, but not the whole solution. The
-full set of issues introduced in Section |Ops|.1 still has to be
+full set of issues introduced in :ref:`Section 10.1 <sec-10-1>` still has to be
 resolved. For example, we need to identify the authoritative source of
 all variable settings. Ansible value files typically provide software
 configuration parameters, but many operators already use an inventory

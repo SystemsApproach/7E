@@ -1,5 +1,7 @@
 .. index:: RIP: Routing Information Protocol
 
+.. _sec-4-4:
+
 |Routing|.4 Distance Vector Routing
 ---------------------------------------------
 
@@ -223,6 +225,8 @@ really had a route to E. Unfortunately, this approach delays the
 convergence of the protocol; speed of convergence is one of the key
 advantages of link-state routing.
 
+.. _sec-4-4-1:
+
 |Routing|.4.1 Implementation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -237,7 +241,7 @@ is kept in the table before it is discarded.\ [#]_
        structured to support discovering routes, and not for doing
        fast lookup operations. Once we have decided on a route,
        information from the routing table is installed in the
-       forwarding table, as outlined in Chapter |Tech|.
+       forwarding table, as outlined in :ref:`Chapter 3 <ch-3>`.
 
 .. code-block:: c
 
@@ -320,6 +324,8 @@ routing update that is received from a neighboring node.
            mergeRoute(&newRoute[i]);
        }
    }
+
+.. _sec-4-4-2:
 
 |Routing|.4.2 Routing Information Protocol
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -1,6 +1,8 @@
 .. index:: QUIC: Not an acronym. A modern transport protocol
 
 
+.. _sec-15-3:
+
 |Message|.3 Optimizing RPC
 --------------------------
 
@@ -31,7 +33,7 @@ TCP.  These issues have become more noticeable over time, due to
 factors such as the rise of high-latency wireless networks, the
 availability of multiple networks for a single device (e.g., Wi-Fi and
 cellular), and the increasing use of encrypted, authenticated
-connections on the Web (as discussed in Chapter |TLS|).
+connections on the Web (as discussed in :ref:`Chapter 14 <ch-14>`).
 
 If network latency is high—say 100 milliseconds or more—then a few
 RTTs can quickly add up to a visible annoyance for an end user. It's
@@ -88,7 +90,7 @@ avoidance properties of TCP.
 
 HTTP went through a number of versions in an effort to map its
 requirements more cleanly onto the capabilities of TCP as we noted in
-Chapter |Apps|. With the arrival of QUIC, HTTP/3 is now able to
+:ref:`Chapter 2 <ch-2>`. With the arrival of QUIC, HTTP/3 is now able to
 leverage a transport layer that was explicitly designed to meet the
 application requirements of the Web. And in meeting the requirements
 for web traffic, QUIC provides a better match for RPC as well.
@@ -101,6 +103,8 @@ inspired by experience with HTTP and the Web—which arose long after
 TCP was well established in the Internet—it presents a fascinating
 case study in the unforeseen consequences of layered designs and in
 the evolution of the Internet.
+
+.. _sec-15-3-1:
 
 |Message|.3.1 Rethinking Layering
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -154,6 +158,8 @@ request takes place in parallel with the
 establishment of a secure connection, enabling requests to be sent in
 the first round trip. This is quite an improvement over the old approach of
 TCP connection setup followed by TLS establishment followed by request.
+
+.. _sec-15-3-2:
 
 |Message|.3.2 QUIC Packets and Frames
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -297,13 +303,15 @@ There are many other types of frames and you can refer to the QUIC RFC
 acknowledgement of received packets. We discuss its role in the next
 section.
 
+.. _sec-15-3-3:
+
 |Message|.3.3 Loss Detection, Recovery, and Congestion Control
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In many respects, QUIC builds on the best practices learned over
 decades of development of TCP congestion control. The default
 congestion-control algorithm is based on TCP NewReno, which we covered
-in Chapter |CC|. The QUIC specifications allow the use of other
+in :ref:`Chapter 13 <ch-13>`. The QUIC specifications allow the use of other
 algorithms such as CUBIC. Whichever algorithm is used, there are some
 important differences in the details of how loss is detected and how
 the congestion control algorithm responds, which provide some
@@ -395,7 +403,9 @@ similar to those in TCP. A QUIC connection begins in slow start, moves
 into recovery phase upon a packet loss, then moves into congestion
 avoidance when a packet sent in the recovery period is
 acknowledged. The details of the default QUIC behavior are similar to
-the description of NewReno in Chapter |CC|.
+the description of NewReno in :ref:`Chapter 13 <ch-13>`.
+
+.. _sec-15-3-4:
 
 |Message|.3.4 Connection Migration
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

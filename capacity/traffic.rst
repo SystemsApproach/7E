@@ -1,6 +1,8 @@
 .. index:: TE: Traffic Engineering
 
 
+.. _sec-8-5:
+
 |Capacity|.5  Traffic Engineering
 -----------------------------------------
 
@@ -17,9 +19,9 @@ paths) to your overall network topology.
 Where definitions get murky is when those kinds of activities can be
 carried out in a matter of seconds or minutes due to automation, for
 example, by activating a new circuit or optical wavelength, as
-described in Section |Tech|.3. As another example, techniques that
+described in :ref:`Section 3.3 <sec-3-3>`. As another example, techniques that
 balance load across two or more equally viable paths—as we saw in
-Section |Routing|.5, with the use of ECMP—are sometimes described as a
+:ref:`Section 4.5 <sec-4-5>`, with the use of ECMP—are sometimes described as a
 kind of traffic engineering. Routing algorithms are viewed as distinct
 from traffic engineering, although deciding how to set the link
 metrics used by the algorithm is usually considered an aspect of TE.
@@ -91,7 +93,7 @@ labels. The short answer is that some control plane protocol handles
 the task. There have actually been a few different protocols used,
 including RSVP (the Resource Reservation Protocol) and extensions to
 existing routing protocols. MPLS-SR (segment routing), which we saw in
-the datacenter context in Chapter |Routing|, provides another set of
+the datacenter context in :ref:`Chapter 4 <ch-4>`, provides another set of
 control plane options. For our purposes here it suffices to say that
 label mappings are distributed to nodes on an explicitly specified
 path (e.g., R1-R3-R6-R7) and thus set up label forwarding table
@@ -106,7 +108,7 @@ account. For example, if it was required to find a path from R1 to R7
 that could carry an offered load of 100 Mbps, we could say that the
 constraint is that each link must have at least 100 Mbps of available
 capacity. CSPF addresses this sort of problem. It works like the
-SPF algorithm described in Section |Routing|.3 except that links which
+SPF algorithm described in :ref:`Section 4.3 <sec-4-3>` except that links which
 don't meet the constraints, e.g., because they lack sufficient
 capacity for the demand, are excluded from the calculation.
 

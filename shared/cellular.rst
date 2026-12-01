@@ -9,6 +9,8 @@
 .. index:: PLMN: Public Land Mobile Network
 .. index:: GBR: Guaranteed Bit Rate
 
+.. _sec-5-4:
+
 |Shared|.4 Mobile Cellular Network
 --------------------------------------------
 
@@ -51,8 +53,10 @@ occupies a different frequency band. The high-level summary is that
 traditional cellular technologies range from 700-2400 MHz, with new
 mid-spectrum allocations now happening at 6 GHz, and millimeter-wave
 (mmWave) allocations opening above 24 GHz. We'll see how these new
-bands are being exploited for different purposes in Section |Shared|.4.4.
+bands are being exploited for different purposes in :ref:`Section 5.4.4 <sec-5-4-4>`.
 
+
+.. _sec-5-4-1:
 
 |Shared|.4.1 Overview
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -105,7 +109,7 @@ There are two more architectural concepts to introduce. First,
 %s <fig-cellular>` to highlight the fact that a base station has an
 analog component (depicted by an antenna) and a digital component
 (depicted by a processor pair). This section primarily focuses on the
-latter, and assumes the building blocks outlined in Section |Shared|.2 for
+latter, and assumes the building blocks outlined in :ref:`Section 5.2 <sec-5-2>` for
 the over-the-air radio transmissions.
 
 .. _fig-cups:
@@ -120,10 +124,12 @@ the over-the-air radio transmissions.
 The second concept, also depicted in :numref:`Figure %s <fig-cups>`,
 is to partition the Mobile Core into a *Control Plane* and *User
 Plane*. This is similar to the control/data plane split described in
-Chapter |Tech|. 3GPP has introduced a corresponding acronym—\ *CUPS,
+:ref:`Chapter 3 <ch-3>`. 3GPP has introduced a corresponding acronym—\ *CUPS,
 Control and User Plane Separation*—to denote this idea. One motivation
 for CUPS is to enable control plane resources and data plane resources
 to be scaled independently of each other.
+
+.. _sec-5-4-2:
 
 |Shared|.4.2 Radio Access Network
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -206,8 +212,8 @@ base stations, using direct station-to-station communication. Exactly
 like the station-to-core connectivity shown in the previous figure,
 this communication uses the same control plane (SCTP over IP) and user
 plane (GTP over UDP/IP) packets. The decision as to when to do a
-handover is part of the scheduling decision described in Section
-|Shared|.4.4.
+handover is part of the scheduling decision described in :ref:`Section
+5.4.4 <sec-5-4-4>`.
 
 .. _fig-handover:
 .. figure:: shared/figures/handover.png
@@ -250,6 +256,8 @@ functions imply a global decision-making process, whereby it's
 possible to forward traffic to a different base station (or to
 multiple base stations) in an effort to make efficient use of the
 radio spectrum over a larger geographic area.
+
+.. _sec-5-4-3:
 
 |Shared|.4.3 Mobile Core
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -380,6 +388,8 @@ discussion, any UE that becomes inactive for a period of time also
 loses its session, with a new session established and a new IP address
 assigned when the UE becomes active again.
 
+.. _sec-5-4-4:
+
 |Shared|.4.4  Scheduling Transmission
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -458,7 +468,7 @@ queues. This makes it possible for the scheduler to preferentially
 send high-priority traffic from one queue before lower-priority traffic
 from another queue, so as to meet its QoS promises. The exact
 algorithm used in 5G is proprietary, but we describe a generic QoS
-scheduler in Chapter |Capacity|.
+scheduler in :ref:`Chapter 8 <ch-8>`.
 
 Another difference between Wi-Fi and 5G is that the scheduler shown in
 :numref:`Figure %s <fig-scheduler>` does not necessarily transmit full
@@ -469,7 +479,7 @@ are reassembled back into complete packets at the receiver, before
 being passed up to the device (for downstream traffic) or on to the
 Mobile Core (for upstream traffic). Finally, note that one possible
 decision the scheduler might make is to "hand off" the user to another
-base station, as outlined in Section |Shared|.4.2. In this way, a collection
+base station, as outlined in :ref:`Section 5.4.2 <sec-5-4-2>`. In this way, a collection
 of base stations effectively collaborates to allocate spectrum across a
 set of radio cells.
 

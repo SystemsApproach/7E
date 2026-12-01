@@ -1,5 +1,7 @@
 .. index:: AS: Autonomous System
 
+.. _sec-7-1:
+
 |BGP|.1 Design Issues
 ------------------------------------
 
@@ -28,7 +30,7 @@ while providing a global service, and (b) to support aggregation of
 routing information in a large internet, thus improving
 scalability. We can divide the global routing problem into two parts:
 routing within a single autonomous system (which we covered in
-Chapter |Routing|) and routing between autonomous systems. Autonomous systems
+:ref:`Chapter 4 <ch-4>`) and routing between autonomous systems. Autonomous systems
 are also known as routing *domains*, so we refer to the two parts of
 the routing problem as interdomain routing and intradomain
 routing. The AS model decouples the intradomain routing that takes

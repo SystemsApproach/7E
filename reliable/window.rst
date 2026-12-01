@@ -1,3 +1,5 @@
+.. _sec-12-4:
+
 |TCP|.4 Sliding Window
 ------------------------------
 
@@ -6,7 +8,7 @@ algorithm, which serves several purposes: (1) it guarantees the reliable
 delivery of data, (2) it ensures that data is delivered in order, and
 (3) it enforces flow control between the sender and the
 receiver. TCP’s use of the sliding window algorithm is similar to the
-simple example in Section |TCP|.1 in the case of the first two of these
+simple example in :ref:`Section 12.1 <sec-12-1>` in the case of the first two of these
 three functions.  Where TCP differs from the simple example is that it
 folds the flow-control function in as well. In particular, rather than
 having a fixed-size sliding window, the receiver *advertises* a window
@@ -18,6 +20,8 @@ based on the amount of memory allocated to the connection for the
 purpose of buffering data. The idea is to keep the sender from
 over-running the receiver’s buffer. We discuss this at greater length
 below.
+
+.. _sec-12-4-1:
 
 |TCP|.4.1 Reliable and Ordered Delivery
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -94,6 +98,8 @@ data, as in :numref:`Figure %s <fig-tcp-fc>`. Note that bytes to the left of
 ``LastByteRead`` need not be buffered because they have already been
 read by the local application process, and bytes to the right of
 ``LastByteRcvd`` need not be buffered because they have not yet arrived.
+
+.. _sec-12-4-2:
 
 |TCP|.4.2 Flow Control
 ~~~~~~~~~~~~~~~~~~~~~~~~
@@ -224,6 +230,8 @@ rule, which, for lack of a better name, we call the *smart sender/
 dumb receiver* rule.
 
 
+.. _sec-12-4-3:
+
 |TCP|.4.3 Protecting Against Wraparound
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -287,6 +295,8 @@ Ethernet (or 10 Gbps) interfaces, we’re now well-past the point where
 extension to TCP that effectively extends the sequence number space to
 protect against the sequence number wrapping around. This and related
 extensions are described in a later section.
+
+.. _sec-12-4-4:
 
 |TCP|.4.4 Keeping the Pipe Full
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -1,6 +1,8 @@
 .. index:: VPN: Virtual Private Network
 .. index:: MPLS/BGP VPNs
 
+.. _sec-9-3:
+
 |Virt|.3 Virtual Private Networks (VPNs)
 -----------------------------------------------
 
@@ -25,6 +27,8 @@ deliver VPN services. We return to MPLS later in this section, but
 using some sort of tunnel over IP is most common today, so we start
 our discussion there.
 
+
+.. _sec-9-3-1:
 
 |Virt|.3.1 Tunnels
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -111,6 +115,8 @@ are addressed to networks that it knows how to reach, and it would
 forward them in the normal way. With tunneling as a building block, we
 can start to build virtual private networks.
 
+.. _sec-9-3-2:
+
 |Virt|.3.2 Encrypted Tunnels
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -173,16 +179,16 @@ of proprietary options as well.
 An encrypted tunnel is just like the tunnels described above, with the
 additional twist that everything that is sent as a payload in the
 outer header is encrypted using some cryptographic algorithm. We
-discuss encryption in more detail in Chapter |TLS|, but for now, it's
+discuss encryption in more detail in :ref:`Chapter 14 <ch-14>`, but for now, it's
 sufficient to know that for traffic to be *decrypted* at the far end
 of the tunnel, the two ends of the tunnel have to share some secret.
 Distributing those secrets is part of the process of establishing a
 VPN, and the details are closely related to the choice of encryption
 technique.
 
-OpenVPN leverages TLS (described in Chapter |TLS|) to build the
+OpenVPN leverages TLS (described in :ref:`Chapter 14 <ch-14>`) to build the
 encrypted tunnels from client to server. While this mostly follows the
-same protocol as described in Chapter |TLS|, the additional step of
+same protocol as described in :ref:`Chapter 14 <ch-14>`, the additional step of
 authenticating the client is almost always required in VPN use cases,
 unlike most web usages of TLS. Client certificates may be used, but
 this raises the issue of how certificates can be reliably distributed
@@ -220,7 +226,7 @@ the corporate firewall. There is a significant weakness to this
 approach: once inside the firewall, there are few internal controls on
 what the VPN user can access. So the VPN represents a weak point that
 is often exploited by attackers. Some ways to address this issue are
-discussed in Section |Virt|.5.
+discussed in :ref:`Section 9.5 <sec-9-5>`.
 
 Site-to-site VPNs differ from remote access VPNs in that they aim to connect
 entire networks together, not just the devices of single remote
@@ -242,6 +248,8 @@ tunnels becomes significant. MPLS/BGP VPNs, discussed below, arose as one
 solution to the challenges of building site-to-site VPNs.
 
 
+
+.. _sec-9-3-3:
 
 |Virt|.3.3 Mesh VPNs
 ~~~~~~~~~~~~~~~~~~~~
@@ -269,7 +277,7 @@ generate and distribute those keys.
 One notable aspect of Tailscale is that it assumes that client devices
 are likely to be sitting in networks that use private addresses and
 are connected to the Internet through a NAT (network address
-translation) device. (See Section |Fed|.3 for a discussion of NAT.)
+translation) device. (See :ref:`Section 6.3 <sec-6-3>` for a discussion of NAT.)
 This problem doesn't exist when building a tunnel to a VPN
 concentrator with a public IP address, or between a pair of edge
 routers, but it has to be solved if you want to build client-to-client
@@ -288,13 +296,15 @@ firewall to which a remote access or site-to-site VPN would give
 access. In this respect, they embrace the idea of *zero trust
 networking*, in that there is no "trusted" zone; only explicitly
 allowed connections among specific devices are possible. We return to
-the issue of zero trust in Section |Virt|.5.
+the issue of zero trust in :ref:`Section 9.5 <sec-9-5>`.
 
 .. admonition:: Further Reading
 
    A. Pennarun. `How Tailscale Works
    <https://tailscale.com/blog/how-tailscale-works>`__.  Tailscale
    blog, 2020.
+
+.. _sec-9-3-4:
 
 |Virt|.3.4 MPLS/BGP VPNs
 ~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -347,7 +357,7 @@ there are at least two VRFs on that edge router.
 
 All the provider edge routers exchange routing information using a
 version of BGP that supports VPN routes. These BGP routes look much
-like the ones we discussed in Chapter |BGP|, but they contain
+like the ones we discussed in :ref:`Chapter 7 <ch-7>`, but they contain
 additional information to disambiguate between the routing information
 of different customers. This means that even if two customers happened
 to use the same internal IP addresses (which happens often enough when
@@ -412,7 +422,7 @@ or tunnels proved to be operationally complex. MPLS/BGP VPNs managed
 to reduce the configuration complexity substantially, which led to
 widespread adoption. We will see another example of how virtual
 networks can reduce operational complexity in the next section. We
-also tackle operational issues more thoroughly in Chapter |Ops|.
+also tackle operational issues more thoroughly in :ref:`Chapter 10 <ch-10>`.
 
 To learn more about MPLS/BGP VPNs, you can refer to the main RFC or the
 book on MPLS listed below.
@@ -426,6 +436,8 @@ book on MPLS listed below.
    B. Davie and Y. Rekhter. MPLS: Technology and Applications. Morgan
    Kaufmann Publishers, 2000.
 
+
+.. _sec-9-3-5:
 
 |Virt|.3.5 Software-Defined WANs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

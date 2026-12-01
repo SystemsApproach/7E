@@ -1,6 +1,8 @@
 .. index:: IGP: Interior Gateway Protocol
 .. index:: EGP: Exterior Gateway Protocol
 
+.. _sec-7-2:
+
 |BGP|.2 Sharing Routes and Routing Policy
 ------------------------------------------
 
@@ -103,7 +105,7 @@ message, the format of which is shown in :numref:`Figure %s
 
    BGP-4 update packet format.
 
-Unlike the routing protocols described in Chapter |Routing|, BGP is
+Unlike the routing protocols described in :ref:`Chapter 4 <ch-4>`, BGP is
 defined to run on top of TCP, the reliable transport protocol. Because
 BGP speakers can count on TCP to be reliable, any
 information that has been sent from one speaker to another does not need
@@ -113,6 +115,8 @@ can simply send an occasional *keepalive* message that says, in effect,
 or become disconnected from its peer, it would stop sending the
 keepalives, and the other routers that had learned routes from it would
 assume that those routes were no longer valid.
+
+.. _sec-7-2-1:
 
 |BGP|.2.1 AS Relationships and Policies
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -204,6 +208,8 @@ Internet.
    ACM SIGCOMM CCR, January 2007.
 
    CAIDA. `Center for Applied Internet Data Analysis <https://www.caida.org>`__.
+
+.. _sec-7-2-2:
 
 |BGP|.2.2 Integrating Interdomain and Intradomain Routing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

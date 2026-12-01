@@ -1,5 +1,7 @@
 .. index:: VOIP: Voice Over IP
 
+.. _sec-8-4:
+
 |Capacity|.4 Service Differentiation
 --------------------------------------
 
@@ -9,6 +11,8 @@ queuing discipline, the mechanisms described in the previous two
 sections have proven useful in several specific settings. This section
 describes two examples, both of which use a different combination of
 those mechanisms to differentiate the service they offer to their users.
+
+.. _sec-8-4-1:
 
 |Capacity|.4.1 Voice Over IP (VOIP)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -22,8 +26,8 @@ control the latency experienced by a subset of the traffic passing
 through routers and across networks. This interest in controlling the
 latency of selected traffic led to a flurry of related research, and
 to a set of activities at the IETF to standardize quality of service
-mechanisms. Some of those mechanisms are described in Chapter
-|Stream|, where we focus on end hosts (where VOIP calls originate). As
+mechanisms. Some of those mechanisms are described in :ref:`Chapter
+17 <ch-17>`, where we focus on end hosts (where VOIP calls originate). As
 for managing resources inside the network, the most successful of
 these was the Differentiated Services architecture, also known as
 DiffServ.
@@ -33,8 +37,8 @@ of the IP header to allow common behaviors, such as low-latency
 queuing, to be requested by setting the *Differentiated Services Code
 Point (DSCP)* to a well-known value. In addition, it standardized a
 handful of *per-hop behaviors (PHBs)* that could be implemented using
-common queuing mechanisms such as those described in Section
-|Capacity|.2. With these two features in place, it became reasonably
+common queuing mechanisms such as those described in :ref:`Section
+8.2 <sec-8-2>`. With these two features in place, it became reasonably
 straightforward to configure networks to support applications such as
 VOIP. A device sending VOIP traffic marks the voice packets with the
 well-known DSCP value; routers are configured to recognize that value
@@ -86,7 +90,7 @@ since an excessive amount of traffic in a priority queue still won't
 receive low latency. There may be certain trusted endpoints, such as
 the dedicated IP phones that started appearing in the early days of
 VOIP. (These phones are trusted to implement the transport protocol
-defined in Chapter |Stream|.) There are also ways to "police" traffic
+defined in :ref:`Chapter 17 <ch-17>`.) There are also ways to "police" traffic
 so that packets marked with certain DSCP values are either limited in
 total bandwidth or completely disallowed on some interfaces. These
 challenges are manageable, especially in the enterprise networks where
@@ -94,6 +98,8 @@ this technology was particularly popular. While ever-increasing
 backbone speeds limited the utility of DiffServ in the core of the
 Internet, the capabilities remain available for managing bottleneck
 links in enterprises and in the last mile of residential networks.
+
+.. _sec-8-4-2:
 
 |Capacity|.4.2 Datacenter Networks
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -137,7 +143,7 @@ more or less aggressively selects certain traffic for ECN marking, but
 all within the same queue. A second option is to segregate different
 DSCP classes into different queues, each of which is serviced in a
 weighted round-robin fashion, that is, using the FQ scheduler
-described in Section |Capacity|.2.3. Each of these queues then applies
+described in :ref:`Section 8.2.3 <sec-8-2-3>`. Each of these queues then applies
 ECN markings with independently selected thresholds.
 
 While in principle the RED algorithm for calculating the average queue
@@ -164,6 +170,6 @@ fabric; and/or in the Top-of-Rack switch that is the first switch on that
 fabric. The other general approach is to trust senders to behave
 correctly; this is more likely to happen when you are paying for
 resource usage. As for exactly what constitutes good sender behavior,
-we describe two examples in Part III: Chapter |CC| looks at TCP
-congestion control, and Chapter |Message| looks at RDMA.
+we describe two examples in Part III: :ref:`Chapter 13 <ch-13>` looks at TCP
+congestion control, and :ref:`Chapter 15 <ch-15>` looks at RDMA.
 

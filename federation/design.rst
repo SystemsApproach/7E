@@ -1,3 +1,5 @@
+.. _sec-6-1:
+
 |Fed|.1 Design Issues
 ---------------------
 
@@ -76,7 +78,7 @@ networks are called *routers*.  They historically were also sometimes
 called *gateways*, but since this term has several other connotations,
 we restrict our usage to router.\ [#]_
 
-.. [#] As we saw in Chapter |Tech|, whether a switch forwards L2 frames or
+.. [#] As we saw in :ref:`Chapter 3 <ch-3>`, whether a switch forwards L2 frames or
        L3 packets is often a matter of configuration. This means our
        other option is to call them L3 switches, but we reserve that
        name for when we use IP *within* a packet-switched network—as
@@ -132,7 +134,7 @@ overview of the issues that need to be tackled in an internetwork:
 .. [#] In the original paper, the word "gateways" is used here.
 
 Some of these will look familiar from our discussion of requirements
-in Chapter |Intro|. The idea that the Internet keeps working in the face of
+in :ref:`Chapter 1 <ch-1>`. The idea that the Internet keeps working in the face of
 failure of any network or router is widely understood—although the
 claim that it was meant to survive nuclear war seems to be a
 conflation of ideas from other research, according to the authoritative
@@ -146,7 +148,7 @@ history by Leiner *et al*.
    ACM SIGCOMM CCR, October 2009.
 
 The second and third requirements are captured by the hourglass shape
-we saw in Chapter |Intro|. Many types of communications
+we saw in :ref:`Chapter 1 <ch-1>`. Many types of communications
 service (or applications) can run over the Internet, and many
 different types of networks (including those not yet invented at the
 time) can be accommodated within the Internet's architecture. We refer
@@ -160,7 +162,7 @@ operators of the autonomous networks to set policies about how the
 resources that they control are used by other networks to which they
 connect.
 
-We discussed cost-effective resource usage in Chapter |Intro|, and this is
+We discussed cost-effective resource usage in :ref:`Chapter 1 <ch-1>`, and this is
 one of the main reasons that packet switching emerged as the
 technology used in Internet routers. Being general
 purpose and being cost-effective were somewhat in tension, with
@@ -171,8 +173,8 @@ lacks generality.
 The low level of effort to attach hosts ultimately came down to the fact
 that, as long as your host could attach to *some* physical network,
 you could connect it to the Internet. All that was required was a
-TCP/IP implementation running on the host. As we discussed in Chapter
-|Apps|, such implementations with a well-defined API for applications
+TCP/IP implementation running on the host. As we discussed in :ref:`Chapter
+2 <ch-2>`, such implementations with a well-defined API for applications
 became ubiquitous and enabled the rapid growth of Internet
 applications.
 

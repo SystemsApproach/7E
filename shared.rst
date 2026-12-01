@@ -3,10 +3,12 @@
 
 .. include:: chapters.rst
 
+.. _ch-5:
+
 Chapter |Shared|:  Mediating Access
 ==============================================
 
-Chapter |Intro| highlights the challenge of multiplexing multiple users on a
+:ref:`Chapter 1 <ch-1>` highlights the challenge of multiplexing multiple users on a
 shared network, but focuses on how that problem manifests on switches.
 They buffer packets that need to be sent on a given output port, and
 decide which of those packets to send next (typically the one at the

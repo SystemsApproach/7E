@@ -1,5 +1,7 @@
 .. index:: DNS: Domain Name System
 
+.. _sec-11-2:
+
 |Naming|.2 Domain Naming System
 -------------------------------------------
 
@@ -33,6 +35,8 @@ namespace is partitioned into disjoint pieces and distributed throughout
 the Internet. These subtables are made available in *name servers*,
 which are application processes that can be queried over the network.
 The rest of this section outlines the details.
+
+.. _sec-11-2-1:
 
 |Naming|.2.1 Domain Names
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -87,6 +91,8 @@ the last several years, the number of top-level domains (TLDs) has
 been greatly expanded, partly to deal with the demand for ``.com``
 domain names. The newer top-level domains include ``.biz``, ``.coop``,
 and ``.systems``. There are around 1500 TSDs at the time of writing.
+
+.. _sec-11-2-2:
 
 |Naming|.2.2 Name Servers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -250,6 +256,8 @@ and sites. It is not used to name individual people or other objects
 like files or directories; other naming systems are typically used to
 identify such objects. We'll see some examples in the next section.
 
+
+.. _sec-11-2-3:
 
 |Naming|.2.3 Name Resolution
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
