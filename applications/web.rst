@@ -71,6 +71,8 @@ information from the website where we publish this book.
 .. _fig-netscape:
 .. figure:: applications/figures/firefox.png
    :width: 600px
+   :alt: A screenshot of a web browser displaying the home page of
+         Computer Networks: A Systems Approach including its table of contents.
    :align: center
 
    A web browser displays a page.
@@ -327,6 +329,10 @@ negative consequences.
 .. _fig-oldhttp:
 .. figure:: applications/figures/rtt-overhead.png
    :width: 450px
+   :alt: Two vertical lines represent a client and a server. Arrows
+         running between the two lines show the many message exchanges
+         to set up and tear down a TCP connection for a single HTTP
+         request.
    :align: center
 
    HTTP 1.0 results in multiple round trips for a single
@@ -351,6 +357,9 @@ some prior access of the same server).
 .. _fig-persist:
 .. figure:: applications/figures/f09-05.png
    :width: 500px
+   :alt: Two vertical lines represent a client and a server. Arrows
+         running between the two lines show two HTTP requests and
+         responses with no intervening connection setup or teardown.
    :align: center
 
    HTTP 1.1 behavior with persistent connections.

@@ -193,6 +193,10 @@ streaming as described below.
 .. _fig-buffer:
 .. figure:: applications/figures/buffer.png
    :width: 550px
+   :alt: Boxes representing packets arrive with uneven spacing to a
+         playback buffer, where several packets are stored. A video
+         player pulls packets from the buffer to display frames at a
+         constant rate.
    :align: center
 
    Playback buffer smooths out packet arrivals and provides

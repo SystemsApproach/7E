@@ -224,6 +224,9 @@ being two widely used open source examples.
 .. _fig-mail:
 .. figure:: applications/figures/smtp.png
    :width: 600px
+   :alt: Three boxes represent a sending host, a receiving host, and a
+         mail gateway between them. Arrows indicate SMTP messages
+         being sent among MTAs that are present inside each box.
    :align: center
 
    Sequence of MTAs store and forward email messages. Each MTA writes
@@ -368,6 +371,9 @@ formed).
 .. _fig-imap:
 .. figure:: applications/figures/f09-02.png
    :width: 400px
+   :alt: A set of boxes representing the states of an IMAP
+         connection. There are seven possible state transitions and
+         seven states including "connection established" and "logout".
    :align: center
 
    IMAP state transition diagram.
