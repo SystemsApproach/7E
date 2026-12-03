@@ -182,6 +182,13 @@ decrease just described is an *early* decrease in the congestion window
 that should happen before congestion occurs and packets start being
 dropped.
 
+.. admonition:: Hands-On Exercise
+
+   To compare a delay-based algorithm with a loss-based algorithm,
+   try *Experiment 2: Reno vs. Vegas* in the
+   :ref:`Congestion Control <mininet-congestion>` exercise of the
+   :ref:`Mininet Tutorial <mininet>`.
+
 .. _sec-13-3-2:
 
 |CC|.3.2 Varied Assumptions

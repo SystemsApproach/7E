@@ -339,6 +339,12 @@ RFCs are a good place to start.
    <https://www.rfc-editor.org/info/rfc768>`__. RFC 768,
    August 1980.
 
+.. admonition:: Hands-On Exercise
+
+   To see an example packet decoded into layers, try *Wireshark Display*
+   in the :ref:`Analysis Tools <traces-tools>` exercise of the
+   :ref:`Packet Capture and Analysis Tutorial <packet-traces>`.
+
 .. _sec-1-3-4:
 
 |Intro|.3.4 Multiplexing and Demultiplexing

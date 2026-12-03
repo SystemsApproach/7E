@@ -260,6 +260,13 @@ connection).
 
     `Measurement Lab <https://www.measurementlab.net/>`__.
 
+.. admonition:: Hands-On Exercise
+
+   To try your hand at traffic analysis, see the :ref:`Packet Capture and
+   Analysis Tutorial <packet-traces>`. You can also try active
+   monitoring with the :ref:`Reachability and Paths <utils-traceroute>`
+   exercise of the :ref:`Unix Tools Tutorial <unix-utils>`.
+
 .. _sec-10-4-4:
 
 |Ops|.4.4 In-Band Network Telemetry

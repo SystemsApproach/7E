@@ -121,3 +121,9 @@ rethinking the choice of TCP as the underlying transport. We return to
 this topic in :ref:`Chapter 15 <ch-15>`, in which QUIC is discussed as an
 alternative to TCP.
 
+.. admonition:: Hands-On Exercise
+
+   To measure how much time the TLS handshake adds to fetching a web
+   page, try *Time Breakdown* in the :ref:`Fetching a Web Page
+   <utils-curl>` exercise of the :ref:`Unix Tools Tutorial
+   <unix-utils>`.

@@ -1,0 +1,3 @@
+[submodule "tutorials"]
+	path = tutorials
+	url = https://gitlab.com/open-networking/tutorials.git

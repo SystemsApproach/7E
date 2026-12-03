@@ -207,3 +207,13 @@ incarnation of that connection. Because there is a resource cost to
 staying in the TIME_WAIT state, and it would be exceptional for a
 packet to circulate in the modern Internet for 120 seconds, 60 seconds
 is a more common value for the timeout in modern systems.
+
+.. admonition:: Hands-On Exercise
+
+   To carry out the three-way handshake with programs of your own, try
+   *Three-Way Handshake* in the :ref:`Host-to-Host Connections
+   <mininet-sockets>` exercise of the :ref:`Mininet Tutorial
+   <mininet>`. You can also try *Watch a Connection Open and Close* in
+   the :ref:`Connections and Sockets <utils-netstat>` exercise of the
+   :ref:`Unix Tools Tutorial <unix-utils>` to follow a connection
+   as it transitions from state to state.
