@@ -438,6 +438,12 @@ transport/application boundary.
    interactions among the layers, not just the behavior of a
    single layer, when designing protocols.
 
+.. admonition:: Hands-On Exercise
+
+   To see an HTTP request and response, along with every step that
+   leads up to them, try the :ref:`Fetching a Web Page <utils-curl>`
+   exercise of the :ref:`Unix Tools Tutorial <unix-utils>`.
+
 .. _sec-2-2-2:
 
 2.2.2 Uniform Resource Identifiers

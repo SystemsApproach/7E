@@ -224,6 +224,15 @@ some typical network links.
    | Cross-country fiber | 10 Gbps   | 4,000 km         | 40 ms   | 400 Mb          |
    +---------------------+-----------+------------------+---------+-----------------+
 
+.. admonition:: Hands-On Exercise
+
+   To see the delay × bandwidth product at work, try *Fill the Pipe* in
+   the :ref:`Connections and Sockets <utils-netstat>` exercise of the
+   :ref:`Unix Tools Tutorial <unix-utils>`, where a busy connection's
+   window settles at the amount of data that fills the path. In contrast,
+   try *Time Breakdown* in the :ref:`Fetching a Web Page <utils-curl>`
+   exercise, where you'll see a small fetch take multiple round trips.
+
 .. _sec-1-5-3:
 
 |Intro|.5.3 Infinite Bandwidth

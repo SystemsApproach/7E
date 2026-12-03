@@ -19,6 +19,18 @@ div.admonition.admonition-further-reading > .admonition-title::after {
   content: var(--pst-icon-admonition-seealso);
 }
 
+/* tutorials.css sets section links in italics; keep the textbook's
+ * own pages upright. */
+body.textbook a.reference.internal span.std-ref {
+  font-style: normal;
+}
+
+/* Hands-On Exercise admonitions (links into the tutorials) show a
+ * gear in place of the default bell. */
+div.admonition.admonition-hands-on-exercise > .admonition-title::after {
+  content: "\f013";
+}
+
 div.takeaway {
     position: relative;
     background-color: var(--pst-color-info-bg);

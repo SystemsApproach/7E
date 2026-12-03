@@ -115,3 +115,13 @@ time. Once the lease expires, the server is free to return that
 address to its pool. A host with a leased address needs to renew the
 lease periodically if in fact it is still connected to the network and
 functioning correctly.
+
+.. admonition:: Hands-On Exercise
+
+   To see your own machine's address, try *Where the
+   Address Came From* in the :ref:`Interfaces and Routes
+   <utils-ifconfig>` exercise of the :ref:`Unix Tools Tutorial
+   <unix-utils>`. You can also try *Getting an Address* in the
+   :ref:`Example Trace Files <traces-pcap>` exercise of the
+   :ref:`Packet Capture and Analysis Tutorial <packet-traces>` to
+   see the full DHCP exchange.

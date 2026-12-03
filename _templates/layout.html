@@ -1,4 +1,9 @@
 {% extends "!layout.html" %}
+{# Mark the textbook's own pages, so styles meant only for the tutorials
+   (tutorials.css) can be switched off there. #}
+{% block body_tag %}
+  <body data-default-mode="{{ default_mode }}"{% if not pagename.startswith('tutorials/') %} class="textbook"{% endif %}>
+{%- endblock %}
 {% block navigation %}
 {{ super() }}
 <div class="wy-menu wy-menu-vertical" role="navigation">

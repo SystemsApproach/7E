@@ -199,6 +199,13 @@ referred to, unsurprisingly, as "bad queue", as shown in
    Internet Computing, April 2011.
 
 
+.. admonition:: Hands-On Exercise
+
+   To watch a persistent queue build up and inflate delay, try
+   *Experiment 1: Bufferbloat* in the :ref:`Congestion Control
+   <mininet-congestion>` exercise of the :ref:`Mininet Tutorial
+   <mininet>`.
+
 .. _sec-8-1-4:
 
 |Capacity|.1.4 Flows and Soft State

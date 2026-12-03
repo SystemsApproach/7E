@@ -116,6 +116,12 @@ or become disconnected from its peer, it would stop sending the
 keepalives, and the other routers that had learned routes from it would
 assume that those routes were no longer valid.
 
+.. admonition:: Hands-On Exercise
+
+   To see the routers and autonomous systems a real path traverses, try
+   the :ref:`Reachability and Paths <utils-traceroute>` exercise of
+   the :ref:`Unix Tools Tutorial <unix-utils>`.
+
 .. _sec-7-2-1:
 
 |BGP|.2.1 AS Relationships and Policies

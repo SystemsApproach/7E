@@ -19,6 +19,9 @@
 import os
 import sys
 sys.path.insert(0, os.path.abspath('_ext'))
+# The tutorials submodule's own extensions (e.g., its command directive).
+# 7E's _ext comes first, so its takeaway wins over the tutorials' copy.
+sys.path.append(os.path.abspath('tutorials/_ext'))
 
 from subprocess import check_output, CalledProcessError
 
@@ -57,7 +60,6 @@ warning_is_error = False
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones. ***Replace "mathjax" with "imgmath" for epub output.***
 extensions = [
-    'sphinx.ext.autosectionlabel',
     'sphinx.ext.coverage',
     'sphinx.ext.ifconfig',
     'sphinx.ext.mathjax',
@@ -65,7 +67,15 @@ extensions = [
     'sphinxcontrib.spelling',
     "sphinx_multiversion",
     'takeaway',
+    'command',
+    'sphinx_copybutton',
 ]
+
+# Copy buttons go only on the tutorials' ".. command::" blocks, with the
+# same settings as the tutorials' own conf.py.
+copybutton_selector = 'div.command pre'
+copybutton_prompt_text = r'\$ |mininet> |[a-z][a-z0-9]*# '
+copybutton_prompt_is_regexp = True
 
 # Text files with lists of words that shouldn't fail the spellchecker:
 spelling_word_list_filename=['dict.txt', ]
@@ -92,7 +102,18 @@ language = 'en'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html_static_path and html_extra_path.
-exclude_patterns = [u'_build', '_ext', 'venv-docs', 'requirements.txt', 'Thumbs.db', 'private', '.DS_Store', '*/README.rst', 'CONTRIBUTING.rst', 'software/*rst', '*/*rst']
+exclude_patterns = [u'_build', '_ext', 'venv-docs', 'requirements.txt', 'Thumbs.db', 'private', '.DS_Store', '*/README.rst', 'CONTRIBUTING.rst']
+
+# Section files are pulled in by their chapter's .. include::, so they
+# aren't documents in their own right. For the book, that's every .rst
+# one level down. The tutorials submodule is one level deeper: its
+# chapter files (tutorials/*.rst) are documents, but its index, README,
+# and everything in its chapter directories are not.
+_confdir = os.path.dirname(os.path.abspath(__file__))
+exclude_patterns += [d + '/*rst' for d in sorted(os.listdir(_confdir))
+                     if os.path.isdir(os.path.join(_confdir, d)) and d != 'tutorials']
+exclude_patterns += ['tutorials/index.rst', 'tutorials/README.rst',
+                     'tutorials/_build', 'tutorials/venv-docs', 'tutorials/*/**']
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = None
@@ -132,11 +153,14 @@ html_theme_options = {
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
-html_static_path = ['_static']
+# The tutorials' own styles live in the submodule, so they stay in one
+# place. Naming the file here copies it to _static/tutorials.css.
+html_static_path = ['_static', 'tutorials/_static/css/tutorials.css']
 
 
 html_css_files = [
     'css/sb_theme_mods.css',
+    'tutorials.css',
     ]
 
 # HTML Favicon
