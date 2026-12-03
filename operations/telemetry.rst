@@ -1,13 +1,15 @@
 .. index:: INT: Inband Network Telemetry
 .. index:: NDT: Network Diagnostic Tool
 
+.. _sec-10-4:
+
 |Ops|.4 Monitoring and Telemetry
 --------------------------------------
 
 There are many potential sources of telemetry data. This section looks
 at some representative examples, with the caveat that we focus on
 metrics and traces, but not logs (the second of the three pillars of
-observability cited in Section |Ops|.1). This is because we are
+observability cited in :ref:`Section 10.1 <sec-10-1>`). This is because we are
 primarily focused on operating a network that is relatively static
 with respect to functionality: it forwards packets, with infrequent
 changes to the protocol stack. Router and switch vendors make use of
@@ -15,8 +17,10 @@ logs to ensure that their implementations of OSPF, BGP, and so on, are
 correct, but once in the hands of a network operator, metrics and
 traces are the most common way to monitor whether or not the network
 is operating properly and to diagnose problems. We revisit this
-assumption in Section |Ops|.5, when we look at more rapidly evolving
+assumption in :ref:`Section 10.5 <sec-10-5>`, when we look at more rapidly evolving
 network functionality.
+
+.. _sec-10-4-1:
 
 |Ops|.4.1 OpenConfig Metrics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -27,7 +31,7 @@ variables (those with ``rw`` permissions) and variables that devices
 use to report local metrics back to the central management system
 (those with ``ro`` permissions). For example, the following code
 snippet expands on the ``counter`` variable for Ethernet interfaces
-shown in Section |Ops|.3.2:
+shown in :ref:`Section 10.3.2 <sec-10-3-2>`:
 
 .. literalinclude:: operations/code/counters.yang
 
@@ -74,6 +78,8 @@ with the protocols and devices you are responsible for managing tells
 you (a) what information is worth collecting, and (b) what values or
 changes in values are worth acting on.
 
+
+.. _sec-10-4-2:
 
 |Ops|.4.2 Traffic Analysis
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -203,9 +209,11 @@ displays of the collected data.
    should only be activated to troubleshoot a problem) and the volume it
    captures (it may be sufficient to only sample traffic). Packet
    tracing also has serious implications for privacy, providing a
-   motive for end-to-end encryption, which we discuss in Chapter
-   |TLS|.
+   motive for end-to-end encryption, which we discuss in :ref:`Chapter
+   14 <ch-14>`.
 
+
+.. _sec-10-4-3:
 
 |Ops|.4.3 Active Monitoring
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -223,7 +231,7 @@ useful information, especially when you are trying to figure out why
 some website is unreachable. Despite their simplicity, they are also
 an important part of any network operator's toolkit. Another, less
 familiar tool is ``iperf``, which measures the achievable TCP
-throughput rate to some remote server. As we'll see in Chapter |TCP|,
+throughput rate to some remote server. As we'll see in :ref:`Chapter 12 <ch-12>`,
 packet loss impacts the measured throughput rate, so ``iperf`` does
 not necessarily reflect the maximum achievable rate—a fact your ISP
 will remind you of should you report you are not seeing the bandwidth
@@ -252,6 +260,8 @@ connection).
 
     `Measurement Lab <https://www.measurementlab.net/>`__.
 
+.. _sec-10-4-4:
+
 |Ops|.4.4 In-Band Network Telemetry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -263,7 +273,7 @@ Should we need to add a new counter to the data plane, we are likely
 to need to wait until the next release of the switching chip. The
 exception is when the forwarding pipeline is programmable, as is the
 case with the Protocol Independent Switching Architecture (PISA)
-mentioned in Section |Tech|.2. It turns out that one of the most
+mentioned in :ref:`Section 3.2 <sec-3-2>`. It turns out that one of the most
 compelling aspects of programming the data plane in a language like P4
 is the ability to add instrumentation to the data plane, a technique
 known as *In-band Network Telemetry (INT)*.

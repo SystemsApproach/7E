@@ -1,3 +1,5 @@
+.. _sec-16-1:
+
 |Overlay|.1 Design Issues
 -----------------------------------------------
 
@@ -59,7 +61,7 @@ In other cases, an overlay is where certain functionality is best
 provided. This raises a second question overlays force us to address:
 what is the optimal *function placement?* That is, does a particular
 function (capability) belong inside the network or is it best
-delivered over the top? In Chapter |Virt| we saw an example of VPNs
+delivered over the top? In :ref:`Chapter 9 <ch-9>` we saw an example of VPNs
 (which you can think of as providing a "nesting" function) which are,
 in some cases, implemented on the same routers that provide the base
 Internet service. In other cases, VPNs are implemented as an overlay
@@ -67,14 +69,14 @@ using encrypted tunnels as the logical links. This chapter looks at
 other examples where experience has led us to conclude that the
 function they support belongs on hosts connected to the edge of the
 network. This outcome is predicted by the end-to-end argument we
-discussed in Chapter |Intro|.
+discussed in :ref:`Chapter 1 <ch-1>`.
 
 At the time the National Academies report was written, overlays were
 the only viable way to introduce new capabilities into the Internet,
 but starting in the late 2000s, various activities under the umbrella
 of Software-Defined Networking (SDN)—including programmable forwarding
-pipelines (Section |Tech|.2) and programmable control planes (Section
-|Routing|.5)—made it easier to inject new features into the network
+pipelines (:ref:`Section 3.2 <sec-3-2>`) and programmable control planes (:ref:`Section
+4.5 <sec-4-5>`)—made it easier to inject new features into the network
 itself. That capability has not led to a wholesale reinvention of the
 network's internals, but instead, has served to emphasize the
 importance of this second question: deciding where functionality
@@ -88,7 +90,7 @@ obvious function to implement as an overlay. This doesn't make CDNs
 any less part of the Internet's "critical infrastructure"—it's proven
 to be an absolute requirement for scaling content delivery—but there
 is little appetite for augmenting routers with storage. As we will see
-in Section |Overlay|.2, however, CDNs do include a "request routing"
+in :ref:`Section 16.2 <sec-16-2>`, however, CDNs do include a "request routing"
 function, which has been proposed as a "content-based addressing"
 extension to the Internet's forwarding mechanism. But the success of
 CDNs in providing the same service as an overlay has made this a tough

@@ -1,3 +1,5 @@
+.. _sec-15-1:
+
 |Message|.1 Design Issues
 -------------------------
 
@@ -99,7 +101,7 @@ data in the reply message.) But if a program is multi-threaded, then
 it is possible that more than one thread will initiate its own message
 transaction, meaning that multiple request/response transactions may
 happen in parallel. The protocol would need to accommodate such
-parallelism. The *stream id* in HTTP/2 (as described in Chapter |Apps|)
+parallelism. The *stream id* in HTTP/2 (as described in :ref:`Chapter 2 <ch-2>`)
 supports exactly this situation. Another design option is that
 request messages do not block waiting for a reply, but instead, the
 caller is allowed to proceed and will be notified when the reply

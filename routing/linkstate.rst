@@ -1,5 +1,7 @@
 .. index:: OSPF: Open Shortest Path First
 
+.. _sec-4-3:
+
 |Routing|.3 Link-State Routing
 -------------------------------------
 
@@ -36,6 +38,8 @@ reliable dissemination of link-state information, and the calculation
 of routes from the sum of all the accumulated link-state knowledge.
 When all the nodes have reached a common view of the network, routing
 is said to have *converged*.
+
+.. _sec-4-3-1:
 
 |Routing|.3.1 Reliable Flooding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -159,6 +163,8 @@ its neighbors. It also “ages” the LSP over time while it is stored in the no
 When the TTL reaches 0, the node refloods the LSP (with the TTL of 0), which
 is interpreted by all the nodes in the network as a signal to delete
 that LSP.
+
+.. _sec-4-3-2:
 
 |Routing|.3.2 Route Calculation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -327,7 +333,7 @@ node in the network) can be quite large. This is one of the fundamental
 problems of routing and is an instance of the more general problem of
 scalability. Some solutions to both the specific problem (the amount of
 storage potentially required at each node) and the general problem
-(scalability) are discussed in Chapter |Fed|.
+(scalability) are discussed in :ref:`Chapter 6 <ch-6>`.
 
 .. sidebar:: The History Of Metrics
 
@@ -376,6 +382,8 @@ storage potentially required at each node) and the general problem
    parts, as the Internet most certainly does, keeping each part as
    simple as possible is usually the best approach.
 
+
+.. _sec-4-3-3:
 
 |Routing|.3.3 Open Shortest Path First Protocol
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -3,6 +3,8 @@
 .. index:: PKI: Public Key Infrastructure
 .. index:: CA: Certificate Authority
 
+.. _sec-14-3:
+
 |TLS|.3 Key Distribution
 -------------------------
 
@@ -25,6 +27,8 @@ tend to refer to participants in anthropomorphic terms, we are more
 frequently concerned with the communication between software or
 hardware entities such as clients and servers that often have no
 direct relationship with any particular person.
+
+.. _sec-14-3-1:
 
 |TLS|.3.1 Predistribution of Public Keys
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -228,6 +232,8 @@ development of the Online Certificate Status Protocol (OCSP) to
 enable real-time checks on a certificate's status. At the time of
 writing, there are some best practices for handling certificate
 revocation but no comprehensive solution.
+
+.. _sec-14-3-2:
 
 |TLS|.3.2 Distribution of Secret Keys
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

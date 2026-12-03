@@ -1,5 +1,7 @@
 .. index:: 802.11: IEEE Wireless LAN Standard
 
+.. _sec-5-3:
+
 |Shared|.3 Wi-Fi
 ------------------------------
 
@@ -20,7 +22,7 @@ and achieving per-device data rates of 150 Mbps to 450 Mbps.  As of
 this writing, 802.11ax (this is the variant that corresponds to Wi-Fi
 6) is becoming mainstream. It provides yet another substantial improvement in
 throughput, in part by adopting the OFDMA framework described in
-Section |Shared|.2, and in part by adding spectrum in the 6-GHz band.
+:ref:`Section 5.2 <sec-5-2>`, and in part by adding spectrum in the 6-GHz band.
 802.11be (Wi-Fi 7) incrementally improves on 802.11ax and is also becoming
 available.
 
@@ -30,6 +32,8 @@ priority, so any deployment that supports 802.11ax also supports
 section primarily focuses on 802.11ax, but as we will see, the
 starting point for any legacy technology often colors the solution you
 see today.
+
+.. _sec-5-3-1:
 
 |Shared|.3.1 Collision Avoidance
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -134,9 +138,11 @@ well.
 Finally, the CA mechanism just described is the basic process that has
 been used across multiple generations of 802.11. The latest versions
 augment this RTS-CTS exchange with additional information that is used
-by the scheduler to improve throughput. We highlight these in Section
-|Shared|.3.5, but note that 802.11 is designed to be backward compatible, so
+by the scheduler to improve throughput. We highlight these in :ref:`Section
+5.3.5 <sec-5-3-5>`, but note that 802.11 is designed to be backward compatible, so
 devices with older technology still work side-by-side with enhanced APs.
+
+.. _sec-5-3-2:
 
 |Shared|.3.2 Distribution System
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -150,7 +156,7 @@ to each other by a so-called *distribution system*. :numref:`Figure %s
 <fig-wireless2>` illustrates a distribution system that connects three
 access points, each of which services the nodes in some region. Each
 access point operates on some channel in the appropriate frequency
-range (e.g., a 20-MHz frequency band as introduced in Section |Shared|.2),
+range (e.g., a 20-MHz frequency band as introduced in :ref:`Section 5.2 <sec-5-2>`),
 with each AP typically on a different channel from its neighbors.
 
 .. _fig-wireless2:
@@ -165,7 +171,7 @@ being that it operates at the link layer (L2); i.e., the same as the
 wireless component. This makes it possible to forward packets across
 the distribution network without depending on any higher-level
 protocols, such as IP. The learning bridge mechanism described in
-Section |Routing|.2 is sufficient, and in fact, the access points run the same
+:ref:`Section 4.2 <sec-4-2>` is sufficient, and in fact, the access points run the same
 learning algorithm as Ethernet switches.
 
 Although two nodes can directly communicate if they are within range
@@ -220,6 +226,8 @@ is called *passive scanning*, and a node can change to this AP based
 on the ``Beacon`` frame simply by sending an ``Association Request``
 frame back to the access point.
 
+.. _sec-5-3-3:
+
 |Shared|.3.3 Frame Format
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -263,6 +271,8 @@ example given in :numref:`Figure %s <fig-wireless2>`, ``Addr1``
 corresponds to E, ``Addr2`` identifies AP-3, ``Addr3`` corresponds to
 AP-1, and ``Addr4`` identifies
 A.
+
+.. _sec-5-3-4:
 
 |Shared|.3.4 Security of Wireless Links
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -364,10 +374,12 @@ is subsequently encrypted along with the plaintext in order to prevent
 birthday attacks, which depend on finding different messages with the
 same authenticator.
 
+.. _sec-5-3-5:
+
 |Shared|.3.5 Scheduling Transmission
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-We indicated in Section |Shared|.2 that Wi-Fi and 5G use different strategies
+We indicated in :ref:`Section 5.2 <sec-5-2>` that Wi-Fi and 5G use different strategies
 for (a) deciding how to allocate transmission resources to different
 users, and (b) determining how to adapt transmission parameters based
 on feedback. In both cases, the Wi-Fi approach is minimal (especially
@@ -387,8 +399,8 @@ packets are acknowledged.
 Wi-Fi does not make quality-of-service guarantees; like the Internet
 as a whole, Wi-Fi is a best-effort solution. This means packets
 enqueued at the MAC layer are transmitted in FIFO order. Initiating a
-transmission first involves the CA mechanism described in Section
-|Shared|.3.1. The main difference from earlier versions is that in Wi-Fi 6,
+transmission first involves the CA mechanism described in :ref:`Section
+5.3.1 <sec-5-3-1>`. The main difference from earlier versions is that in Wi-Fi 6,
 the APs take on additional responsibility of coordinating with other
 devices as to when transmissions should happen. They do this by
 piggybacking RU assignments on RTS messages sent to devices, notifying

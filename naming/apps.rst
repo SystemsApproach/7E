@@ -5,6 +5,8 @@
 .. index:: IANA: Internet Assigned Numbers Authority
 .. index:: LDAP: Lightweight Directory Access Protocol
 
+.. _sec-11-3:
+
 |Naming|.3 Application Naming Schemes
 --------------------------------------------
 
@@ -13,8 +15,10 @@ typed values. In principle, it could be used to name any Internet
 resource, including those that application programs define and
 manage. But applications have adopted their own naming schemes, the
 most notable of which is the Uniform Resource Identifiers (URIs)
-introduced in Chapter |Apps|.  This section describes three such
+introduced in :ref:`Chapter 2 <ch-2>`.  This section describes three such
 naming systems, with a focus on what value they provide beyond DNS.
+
+.. _sec-11-3-1:
 
 |Naming|.3.1 Federated Names
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -155,7 +159,9 @@ to the appropriate server. DNS plays a role selecting this part of the
 route. Moreover, that server might "reroute" the request to another
 server by returning a 302 code. This sort of application-level routing,
 involving both DNS and HTTP, plays an important role in distributed
-services, such as CDNs. We return to this topic in Chapter |Overlay|.
+services, such as CDNs. We return to this topic in :ref:`Chapter 16 <ch-16>`.
+
+.. _sec-11-3-2:
 
 |Naming|.3.2 Persistent Names
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -255,6 +261,8 @@ an object that adheres to strict immutability does imply a persistent
 identity, although it could be implemented by a one-way hash. Doing so
 moves the problem into the security domain, and the challenges of
 ensuring data integrity.
+
+.. _sec-11-3-3:
 
 |Naming|.3.3 Attribute-Based Names
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

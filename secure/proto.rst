@@ -1,4 +1,6 @@
 
+.. _sec-14-5:
+
 |TLS|.5  Record Protocol
 --------------------------------
 
@@ -38,7 +40,7 @@ There is some fairly serious mathematics underlying HKDF, but the
 basic idea is called "extract and expand". The first step is to
 "extract" the randomness from the shared secret. This is done by
 calculating a HMAC (hash-based message authentication code, as described
-in Section |TLS|.2.4) over the shared secret. The resulting pseudorandom key
+in :ref:`Section 14.2.4 <sec-14-2-4>`) over the shared secret. The resulting pseudorandom key
 is input to the next stage, along with an additional source of
 randomness: the hash of everything contained in the initial
 handshake. Note that the handshake messages include two random
@@ -61,7 +63,7 @@ handshake data) and its length. The nonce is calculated by computing
 the XOR of the IV and a sequence number that increments with every
 block.  The inclusion of the sequence number as input to the
 encryption algorithm is a form of *counter mode* as discussed in
-Section |TLS|.2.1. Because every block uses a different nonce, an
+:ref:`Section 14.2.1 <sec-14-2-1>`. Because every block uses a different nonce, an
 attacker who sends a previously seen record in an attempted replay
 attack will fail; it will be detected as a duplicate rather than
 appearing as the same data sent twice. The AEAD cipher computes the

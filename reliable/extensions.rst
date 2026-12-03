@@ -1,3 +1,5 @@
+.. _sec-12-8:
+
 |TCP|.8 TCP Extensions
 ---------------------------------
 
@@ -39,7 +41,7 @@ the high-order 32 bits.  Since the timestamp is always increasing, it
 serves to distinguish between two different incarnations of the same
 sequence number.  This also addresses the issue of distinguishing the
 ACK for a first transmission from one acknowledging a retransmission,
-raised in Section |TCP|.6.2. Note that the timestamp is being
+raised in :ref:`Section 12.6.2 <sec-12-6-2>`. Note that the timestamp is being
 used in this setting only to protect against wraparound and sequence
 number reuse; it is not treated as part of the sequence number for the
 purpose of ordering or acknowledging data.

@@ -1,3 +1,5 @@
+.. _sec-9-1:
+
 |Virt|.1 Design Issues
 -----------------------------------------------
 
@@ -12,7 +14,7 @@ a virtual network on shared infrastructure, the term "network
 virtualization" is sometimes conflated with "network slicing". The
 latter term applies to an allocation of resources to some subset of
 network traffic—implemented, for example, by one of the packet
-schedulers described in Section |Capacity|.2—but does not necessarily
+schedulers described in :ref:`Section 8.2 <sec-8-2>`—but does not necessarily
 imply that the network is virtualized.
 
 The following are some examples of virtual network abstractions that
@@ -70,7 +72,7 @@ but also to the operational cost of configuring virtual networks. VLAN
 configuration, for example, is a time-consuming manual process that
 has stood in the way of rapid deployment of new services in
 datacenters. This is, in part, what motivated the new approaches we
-discuss in Section |Virt|.4. Automating configuration tasks to reduce
+discuss in :ref:`Section 9.4 <sec-9-4>`. Automating configuration tasks to reduce
 or remove operational complexity is a recurring theme in the evolution
 of network virtualization.
 
@@ -78,7 +80,7 @@ Finally, because one of the motivations for virtual networks of
 various types is to isolate traffic, there are often security
 implications.  Those implications come up throughout the chapter,
 often in contrast to another common security mechanism—firewalls.
-Section |Virt|.5 addresses the issue of isolation in full, and
+:ref:`Section 9.5 <sec-9-5>` addresses the issue of isolation in full, and
 describes how network virtualization is now being used to provide
 fine-grained isolation among network segments, a technique known as
 microsegmentation.

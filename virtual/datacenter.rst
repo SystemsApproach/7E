@@ -2,6 +2,8 @@
 .. index:: VXLAN: Virtual Extensible LAN
 .. index:: GENEVE: Generic Network Virtualization Encapsulation
 
+.. _sec-9-4:
+
 |Virt|.4 Virtual Networks for Datacenters
 -----------------------------------------------
 
@@ -19,7 +21,7 @@ traffic; that is, server-to-server traffic, as distinct from
 “north-south” traffic entering or leaving the datacenter. To
 efficiently support high volumes of traffic between any pair of
 servers in the datacenter, leaf-spine fabrics of the sort described
-in Chapter |Routing| became popular due to their high cross-sectional
+in :ref:`Chapter 4 <ch-4>` became popular due to their high cross-sectional
 bandwidth and scalable layer-3 forwarding.
 
 At the same time, server virtualization became mainstream, which had
@@ -100,6 +102,8 @@ digs deeper into how this works.
 
 
 
+.. _sec-9-4-1:
+
 |Virt|.4.1 Architecture
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -139,7 +143,7 @@ address space of the virtual network from that of the physical
 network. However, it is worth noting that it is just a building
 block, and not a complete network virtualization solution. We look
 more closely at network virtualization overlay encapsulations in
-Section |Virt|.4.2.
+:ref:`Section 9.4.2 <sec-9-4-2>`.
 
 .. _fig-encaps-nv:
 .. figure:: virtual/figures/vxlan.png
@@ -274,7 +278,7 @@ state with desired state, is a common one in distributed systems.
 
 The mapping between this architecture (:numref:`Figure %s
 <fig-three-planes>`) and the one depicted in :numref:`Figure %s
-<fig-sdn>` in Chapter |Routing| is
+<fig-sdn>` in :ref:`Chapter 4 <ch-4>` is
 straightforward. At the base is a distributed data plane, be it
 assembled from bare-metal switches or software switches, on top of
 which a centralized controller collects operational state and issues
@@ -284,7 +288,7 @@ a management layer that serves API requests, and understands the abstraction of
 a virtual network. This management layer can be thought of as an
 application that runs on the network OS. In short, the
 architecture presented in this chapter is purpose-built to support
-virtual networks, whereas the one outlined in Chapter |Routing| is intended to
+virtual networks, whereas the one outlined in :ref:`Chapter 4 <ch-4>` is intended to
 be general-purpose.
 
 Consider a simple example. We want to create a virtual network that
@@ -390,6 +394,8 @@ implement them in a distributed manner with the efficiency and
 performance benefits outlined here.
 
 
+.. _sec-9-4-2:
+
 |Virt|.4.2 Building Blocks
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -458,7 +464,7 @@ sophisticated features implemented in software, it is important not to
 constrain the information that can be passed around inside a virtual
 network with an overly restrictive packet encapsulation. Similar
 lessons about extensibility have been learned for IP and TCP, with
-QUIC (discussed in Chapter |Message|) being another example of a
+QUIC (discussed in :ref:`Chapter 15 <ch-15>`) being another example of a
 protocol with highly extensible and flexible headers.
 
 Virtual Switches
@@ -543,7 +549,7 @@ possible.
 
   *Simply stated, Network Virtualization adheres to the core
   architectural principles laid out by SDN's inventors (and summarized
-  in Section |Routing|.5). There is a clear separation between control and
+  in :ref:`Section 4.5 <sec-4-5>`). There is a clear separation between control and
   data planes, with a centralized controller responsible for a
   distributed set of forwarding elements. It even uses OpenFlow as one
   possible control interface—admittedly an
@@ -565,6 +571,8 @@ possible.
   separating the two domains begin to blur, if an overlay-aware
   underlay or underlay-aware overlay is shown to provide value.*
 
+
+.. _sec-9-4-3:
 
 |Virt|.4.3 Example System
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -595,7 +603,7 @@ management planes. The high level architecture of OVN is shown in
 An important aspect of OVN is its use of two databases (referred to as
 Northbound and Southbound) to store state. These databases are
 implemented using OVSDB, which was originally created to store
-configuration state for OVS, as discussed in Section |Virt|.4.2. In OVN,
+configuration state for OVS, as discussed in :ref:`Section 9.4.2 <sec-9-4-2>`. In OVN,
 OVSDB has a larger role, being used for both configuration state and
 control state.
 
@@ -613,7 +621,7 @@ compared to the generic architecture of :numref:`Figure %s
 <fig-three-planes>`. Importantly, it is divided into a centralized
 component, known as *ovn-northd*, and a distributed component that
 runs on every hypervisor, called the *OVN controller*. Recall that in
-Section |Routing|.5.1 we discussed the trade-off between centralized and
+:ref:`Section 4.5.1 <sec-4-5-1>` we discussed the trade-off between centralized and
 distributed control for SDN; in OVN, a hybrid model is used. The
 decision to make this split followed the experience of the OVN team in
 working on earlier systems where the centralized controller had a full

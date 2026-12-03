@@ -6,6 +6,8 @@
 .. index:: TLS: Transport Layer Security
 .. index:: SSL: Secure Sockets Layer
 
+.. _ch-14:
+
 Chapter |TLS|:  Secure Channels
 ====================================
 

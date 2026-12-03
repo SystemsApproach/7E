@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-6:
+
 Chapter |Fed|: Federating Networks
 ========================================
 

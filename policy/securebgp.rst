@@ -5,6 +5,8 @@
 .. index:: RPKI: Resource Public Key Infrastructure
 .. index:: NIST: National Institute of Standards and Technology
 
+.. _sec-7-3:
+
 |BGP|.3 Securing Route Information
 --------------------------------------
 
@@ -32,7 +34,7 @@ There are multiple levels to the problem of securing interdomain
 routing.  When you make a secure, encrypted connection to your bank,
 you rely on Transport Layer Security (TLS) to keep your data private
 (using encryption) and to authenticate the connection to the bank. We
-cover the details of TLS in Chapter |TLS|. And if you are confident that you
+cover the details of TLS in :ref:`Chapter 14 <ch-14>`. And if you are confident that you
 are really connected to your bank, you probably trust them to show you
 accurate information about your account (mostly—banks do make mistakes
 on occasions). But a secure connection to a BGP speaker (a router
@@ -40,6 +42,8 @@ running BGP) doesn't imply that every route advertisement provided by
 that speaker is reliable. In fact, both honest mistakes and deliberate
 configuration decisions can and have resulted in false advertisements
 being made in BGP.
+
+.. _sec-7-3-1:
 
 |BGP|.3.1 Authentication and Integrity
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -95,6 +99,8 @@ advertisements.
    J. Durand, I. Pepelnjak and G. Doering. `BGP Operations and
    Security <https://www.rfc-editor.org/info/rfc7454>`__. RFC 7454,
    February 2015.
+
+.. _sec-7-3-2:
 
 |BGP|.3.2 Correctness of Routing Information
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -200,6 +206,8 @@ describe three different uses of the RPKI in the following sections.
    <https://faculty.cc.gatech.edu/~ctestart8/publications/RoutingSecTPRC.pdf>`__. TPRC
    48, February 2021.
 
+.. _sec-7-3-3:
+
 |BGP|.3.3 Route Origin Validation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -225,7 +233,7 @@ hierarchy of address allocation makes them a logical place to
 establish "roots of trust", known as trust anchors. There are five
 RIRs globally (ARIN, RIPE, APNIC, AFRINIC and LACNIC) and each has a
 root certificate in the RPKI. We will see how certificates work in
-more detail in Chapter |TLS|. For our purposes in this chapter, it is
+more detail in :ref:`Chapter 14 <ch-14>`. For our purposes in this chapter, it is
 sufficient to understand that if I know the public key of some entity
 such as an ISP or an RIR, then I can check the validity of something
 signed by that entity. And a certificate is just a cryptographically
@@ -389,6 +397,8 @@ distributed using the same mechanisms as certificates.
 
 
 
+.. _sec-7-3-4:
+
 |BGP|.3.4 Path Validation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -516,6 +526,8 @@ in the following section.
    in Partial Deployment: Is the Juice Worth the Squeeze?
    <https://dl.acm.org/doi/10.1145/2534169.2486010>`__.
    ACM SIGCOMM '13 Symposium, August 2013.
+
+.. _sec-7-3-5:
 
 |BGP|.3.5 Provider Authorization
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

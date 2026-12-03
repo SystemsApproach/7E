@@ -3,10 +3,12 @@
 
 .. include:: chapters.rst
 
+.. _ch-3:
+
 Chapter |Tech|:  Network Technology
 =======================================
 
-We started Chapter |Intro| by asking one of the first questions any
+We started :ref:`Chapter 1 <ch-1>` by asking one of the first questions any
 system architect must ask:
 
   *What available technologies will serve as the underlying building blocks?*
@@ -45,7 +47,7 @@ which then serve as the basis for Part II. While this chapter focuses
 on Ethernet, we caution that other technologies do exist. We discuss
 some of them in the last section, and of course, today most of us
 connect to the Internet via wireless technology (which we discuss in
-depth in Chapter |Shared|). We choose to start with Ethernet for two
+depth in :ref:`Chapter 5 <ch-5>`). We choose to start with Ethernet for two
 reasons. The first is that if you understand Ethernet in detail, then
 you can more easily digest any other technology you encounter.  The
 second is that Ethernet is a switched technology, and packet switches

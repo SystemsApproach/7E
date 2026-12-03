@@ -1,3 +1,5 @@
+.. _sec-9-5:
+
 |Virt|.5 Microsegmentation
 ---------------------------------
 
@@ -71,7 +73,7 @@ machines or containers, and the SDN system implements that policy. A
 microsegment can be isolated from all other microsegments, and the
 rules for communication among machines connected to that microsegment
 can be precisely defined and implemented using distributed
-firewalling, described in Section |Virt|.4.
+firewalling, described in :ref:`Section 9.4 <sec-9-4>`.
 
 For example, a three-tier application is a common structure in which
 one tier of VMs faces the Internet, a second tier implements some

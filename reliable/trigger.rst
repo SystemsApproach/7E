@@ -1,5 +1,7 @@
 .. index:: MSS: Maximum Segment Size
 
+.. _sec-12-5:
+
 |TCP|.5 Triggering Transmission
 --------------------------------
 
@@ -26,6 +28,8 @@ bytes. The final trigger for transmitting a segment is that a timer
 fires; the resulting segment contains as many bytes as are currently
 buffered for transmission. However, as we will soon see, this “timer”
 isn't exactly what you expect.
+
+.. _sec-12-5-1:
 
 |TCP|.5.1 Silly Window Syndrome
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -95,6 +99,8 @@ waiting either for another segment to arrive or for the application to
 read more data (thus opening the window). The ultimate solution falls to
 the sender, which brings us back to our original issue: When does the
 TCP sender decide to transmit a segment?
+
+.. _sec-12-5-2:
 
 |TCP|.5.2 Nagle’s Algorithm
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~

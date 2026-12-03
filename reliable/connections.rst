@@ -1,10 +1,12 @@
+.. _sec-12-3:
+
 |TCP|.3 Connection Establishment
 -------------------------------------
 
 A TCP connection begins with a client (caller) doing an active open to a
 server (callee). Assuming that the server had earlier done a passive
 open, the two sides engage in an exchange of messages to establish the
-connection. (Recall from Chapter |Apps| that a party wanting to initiate a
+connection. (Recall from :ref:`Chapter 2 <ch-2>` that a party wanting to initiate a
 connection performs an active open, while a party willing to accept a
 connection does a passive open.\ [#]_) Only after this connection
 establishment phase is over do the two sides begin sending data.
@@ -22,6 +24,8 @@ connection open and to continue sending data.
        sides trying to open the connection at the same time, but the
        common case is for one side to do an active open and the other
        side to do a passive open.
+
+.. _sec-12-3-1:
 
 |TCP|.3.1 Three-Way Handshake
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -70,6 +74,8 @@ while there is still a chance that a segment from an earlier incarnation
 of a connection might interfere with a later incarnation of the
 connection.
 
+.. _sec-12-3-2:
+
 |TCP|.3.2 State-Transition Diagram
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -107,7 +113,7 @@ and its service interface. The *syntax* of the peer interface is given
 by the segment format (as illustrated in :numref:`Figure %s
 <fig-tcp-format>`), while the service interface is defined by an
 application programming interface, such as the socket API described in
-Chapter |Apps|.
+:ref:`Chapter 2 <ch-2>`.
 
 Now let’s trace the typical transitions taken through the diagram in
 :numref:`Figure %s <fig-tcp-std>`. Keep in mind that TCP makes

@@ -6,6 +6,8 @@
 .. index:: QoS: Quality of Service
 .. index:: RSVP: Resource Reservation Protocol
 
+.. _ch-17:
+
 Chapter |Stream|: Real-Time Streaming
 =====================================
 
@@ -25,7 +27,7 @@ stream started. This meant that video streaming services like Netflix
 and YouTube, as well as music streaming services like Pandora and
 Spotify, could use substantial buffering at the client to hide any
 delays in packet delivery. This led to the development of adaptive
-mechanisms, with the DASH protocol described in Chapter |Apps|
+mechanisms, with the DASH protocol described in :ref:`Chapter 2 <ch-2>`
 being a prime example.
 
 But DASH doesn't work for every scenario. For use cases with tighter
@@ -62,7 +64,7 @@ fewer resources, is necessarily part of the story.
    *The idea of supporting Quality-of-Service (QoS) guarantees has come
    up multiple times throughout this book, but with the exception of
    QoS support being a proclaimed feature of the Mobile Cellular
-   Network in Section 5.4, we are yet to describe how one goes about
+   Network in :ref:`Section 5.4 <sec-5-4>`, we are yet to describe how one goes about
    reserving network bandwidth. Now that we're finally focused on
    real-time streaming, you would think the answer is imminent, but as
    the introduction to this chapter indicates, that is not the case.*
@@ -74,7 +76,7 @@ fewer resources, is necessarily part of the story.
    *architecture, so called because it supported both best-effort
    traffic and reservations (see RFC 1633). As an architecture,
    Int-Serv included several moving parts. Fair Queuing packet
-   schedulers (see Section 8.2) was one necessary component. A way to
+   schedulers (see :ref:`Section 8.2 <sec-8-2>`) was one necessary component. A way to
    specify the reservation you wanted—codified in RSVP, the Resource
    ReSerVation Protocol—was another component.*
 

@@ -3,6 +3,8 @@
 .. index:: FQ/WFQ: Fair Queuing / Weighted Fair Queuing
 .. index:: DRR: Deficit Round Robin
 
+.. _sec-8-2:
+
 |Capacity|.2 Packet Schedulers
 --------------------------------
 
@@ -14,6 +16,8 @@ case for the three examples given in this section). Whichever name we
 choose, the mechanism is primarily concerned with deciding which
 packet to transmit next on each link; the next section looks at other
 queue-related issues.
+
+.. _sec-8-2-1:
 
 |Capacity|.2.1 FIFO Queuing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -48,6 +52,8 @@ drop*. The next section provides an example of other drop policies,
 which uses a more complex algorithm than “Is there a free buffer?” to
 decide when to drop packets. Such a drop policy may be used with FIFO,
 or with one of the following more sophisticated schedulers.
+
+.. _sec-8-2-2:
 
 |Capacity|.2.2 Priority Queuing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -87,6 +93,8 @@ introduced in the previous section. We'll see an example of how
 policing is managed in a later section, but for now, the key is to
 recognize the potential value of priority queues, and the
 complications in using them.
+
+.. _sec-8-2-3:
 
 |Capacity|.2.3 Fair Queuing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -150,7 +158,7 @@ Point (DSCP), a field in the IP header. Another valid definition of a
 flow would be all the packets flowing between a pair of endpoints for
 a single application. In another common use case, flows
 correspond to subscribers, as in users connecting to an access network
-like the ones described in Chapter |Shared|. WFQ is then used
+like the ones described in :ref:`Chapter 5 <ch-5>`. WFQ is then used
 to pace the rate at which each subscriber can send data into the
 network, matching the level of service they are paying for. All we
 need to know for the purpose of this section is that there are some

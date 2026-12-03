@@ -1,15 +1,17 @@
+.. _sec-13-1:
+
 |CC|.1 Design Issues
 ------------------------------
 
-Chapter |Capacity| outlines part of the design space for congestion
+:ref:`Chapter 8 <ch-8>` outlines part of the design space for congestion
 control, focusing on what routers may (or may not) do to help manage
 congestion; e.g., isolate flows, perform active queue management, send
 explicit congestion notifications.  There are other questions that
 only the sources of those packets can answer. We start by identifying
 what those questions are, and exploring the options available to
 transport protocols running on edge hosts to address
-them. Until we get to domain-specific use cases in Section
-|CC|.4, you can assume the routers implement FIFO queues with
+them. Until we get to domain-specific use cases in :ref:`Section
+13.4 <sec-13-4>`, you can assume the routers implement FIFO queues with
 tail-drop.
 
 Note while the concepts underlying congestion-control algorithms are
@@ -17,7 +19,7 @@ protocol-independent, the history of congestion control in the
 Internet is strongly tied to TCP.\ [#]_ This includes several
 implementation details that leverage existing TCP header fields. This
 chapter uses this TCP-centric terminology, but as we will see in
-Chapter |Message|, other transport protocols—most notably QUIC—adapt
+:ref:`Chapter 15 <ch-15>`, other transport protocols—most notably QUIC—adapt
 these algorithms to their particular circumstances.
 
 .. [#] Not only is congestion control historically tied to TCP, it's
@@ -28,6 +30,8 @@ these algorithms to their particular circumstances.
    Karels was a noteworthy feature of the Tahoe release of BSD 4.3
    in 1988.  Today, Linux has replaced BSD as the *de facto*
    reference implementation of TCP.
+
+.. _sec-13-1-1:
 
 |CC|.1.1 Load Control
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -113,6 +117,8 @@ sometimes share low-level mechanisms (e.g., an ACK may trigger both a
 flow control response and a congestion-control response).
 
 
+.. _sec-13-1-2:
+
 |CC|.1.2 Signals from the Network
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -144,6 +150,8 @@ that while we sometimes differentiate between the two approaches as
 control-based versus avoidance-based, we always refer to the general
 concept as "congestion control". The following two sections
 describe various loss-based and delay-based algorithms, respectively.
+
+.. _sec-13-1-3:
 
 |CC|.1.3 Fairness and Stability
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

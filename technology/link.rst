@@ -11,6 +11,8 @@
 .. index:: PPP: Point-to-Point Protocol
 
 
+.. _sec-3-1:
+
 |Tech|.1 Communication Links
 -------------------------------------------
 
@@ -54,12 +56,12 @@ that task can be performed. We consider both Information Theory and
 the details of modulation techniques out of scope for this book, and
 refer the reader to authoritative sources on the topic. We will,
 however, come back to modulation when we look at transmitting wireless
-signals in Chapter |Shared|.
+signals in :ref:`Chapter 5 <ch-5>`.
 
 That still leaves us with plenty of work to do, corresponding to what
 is usually referred to as the link layer, or sometimes *Layer 2 (L2)*\
 —terms originally coined by the OSI reference model presented in
-Chapter |Intro|.  Another term you will often see is *Medium Access Control
+:ref:`Chapter 1 <ch-1>`.  Another term you will often see is *Medium Access Control
 (MAC)*, indicating that the focus is on controlling how the sending
 and receiving nodes access a physical medium. The MAC layer is usually
 implemented in a *network adaptor*, otherwise known as a *Network
@@ -73,7 +75,7 @@ transmit Ethernet packets over fiber optic links at bandwidths
 approaching 1-Tbps, many orders of magnitude greater than the original
 2.94-Mbps rate over coaxial cable. We focus on the modern version of
 Ethernet in the next three subsections, and then fill in some of the
-historical background in Section |Tech|.1.4.
+historical background in :ref:`Section 3.1.4 <sec-3-1-4>`.
 
 .. sidebar:: Ethernet Standards
 
@@ -102,6 +104,8 @@ historical background in Section |Tech|.1.4.
    incorporated into packet-switched networks, although we primarily
    focus on point-to-point links rather than their multi-access
    predecessors.
+
+.. _sec-3-1-1:
 
 |Tech|.1.1 Encoding
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -208,7 +212,7 @@ amplitude—for a fixed frequency band—making it possible to encode 16,
 interval. If we have 64 different symbols, we can encode 6 bits per
 symbol. *QAM (Quadrature Amplitude Modulation)* is a widely used example
 of such a modulation scheme, which we will see again in
-Chapter |Shared|.
+:ref:`Chapter 5 <ch-5>`.
 
 A more efficient alternative to Manchester encoding, called *4B/5B*,
 avoids doubling the baud rate while also ensuring there are no
@@ -285,6 +289,8 @@ Ethernet (also called 1GE or 1GigE) was coupled with a change to
 recently, 10GE and above uses a 64B/66B encoding.
 
 
+.. _sec-3-1-2:
+
 |Tech|.1.2 Framing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -292,7 +298,7 @@ Once we're able to transmit a sequence of bits over a physical link,
 the next challenge is to subdivide that bit-stream into a sequence of
 *frames*, each of which is a self-contained block of data being sent
 through a packet-switched network to some destination host. As
-described in Section |Intro|.4, the goal of efficiently sharing
+described in :ref:`Section 1.4 <sec-1-4>`, the goal of efficiently sharing
 network infrastructure is best met through statistical
 multiplexing. Packets define the unit of data that allows statistical
 multiplexing. A frame is just a name for a packet at the link layer,
@@ -330,8 +336,8 @@ might be pixel values in an image; or they could be instructions and
 operands from an executable file. Specifically, it appends a special
 bit pattern to demarcate the beginning of a frame: a 64-bit preamble
 consisting of a sequence of alternating 0s and 1s.  Other than that
-preamble, the rest of the frame format is exactly as shown in Section
-|Intro|.3.3; it includes a 48-bit source address, a 48-bit destination
+preamble, the rest of the frame format is exactly as shown in :ref:`Section
+1.3.3 <sec-1-3-3>`; it includes a 48-bit source address, a 48-bit destination
 address, and a 16-bit type field; followed by the payload; followed by
 a 32-bit CRC (error detection) code; and finally the end-of-frame code. The sending and
 receiving host do not see the preamble, CRC code, or any of the
@@ -342,6 +348,8 @@ Note that Ethernet does not need to "escape" the preamble in the
 middle of a frame because the encoding scheme (see the previous
 subsection) ensures that the sequence of bits does not occur in the
 message itself.
+
+.. _sec-3-1-3:
 
 |Tech|.1.3 Error Detection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -497,6 +505,8 @@ front of positions 0 and 2 for the generator :math:`x^3 + x^2 + x^0`.
    CRC calculation using shift register.
 
 
+.. _sec-3-1-4:
+
 |Tech|.1.4 Historical Background
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -516,7 +526,7 @@ wireless networks than today's wired networks. In fact, Ethernet's
 media access control algorithm was inspired by an earlier wireless
 network, called ALOHA, which interconnected computers on the Hawaiian
 Islands. And that Ethernet algorithm, in turn, inspired the approach
-used by today's Wi-Fi. We describe that algorithm in Chapter |Shared|.
+used by today's Wi-Fi. We describe that algorithm in :ref:`Chapter 5 <ch-5>`.
 
 One consequence of multiple nodes having access to a shared medium is
 that all the nodes have to be in relatively close proximity to each

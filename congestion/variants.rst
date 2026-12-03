@@ -1,5 +1,7 @@
 .. index:: DCTCP: Data Center TCP
 
+.. _sec-13-4:
+
 |CC|.4  Domain-Specific Variants
 -------------------------------------------
 
@@ -20,6 +22,8 @@ described in a companion book.
    L. Peterson, L. Brakmo, B. Davie. `TCP Congestion Control: A
    Systems Approach <https://tcpcc.systemsapproach.org>`__.
    May 2022.
+
+.. _sec-13-4-1:
 
 |CC|.4.1 Datacenter Networks
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -210,6 +214,8 @@ hardware, making On-Ramp easy to deploy.
    <https://www.usenix.org/system/files/conference/nsdi18/nsdi18-geng.pdf>`__.
    Usenix NSDI '18 Symposium, April 2018.
 
+.. _sec-13-4-2:
+
 |CC|.4.2 Mobile Cellular Networks
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -253,7 +259,7 @@ colleagues in their 2012 CellNet workshop paper, this large buffer is
 problematic for TCP congestion control because it causes the sender to
 overshoot the actual bandwidth available on the radio link, and in the
 process, introduces significant delay and jitter. This is another
-example of the bufferbloat problem identified in Section |Capacity|.1.3.
+example of the bufferbloat problem identified in :ref:`Section 8.1.3 <sec-8-1-3>`.
 
 The Jiang paper suggests possible solutions, and generally observes
 that delay-based approaches like Vegas outperform loss-based

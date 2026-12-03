@@ -1,3 +1,5 @@
+.. _sec-14-6:
+
 |TLS|.6  Performance Issues
 --------------------------------
 
@@ -15,7 +17,7 @@ web page might take four RTTs.
 
 The solution to these multiple RTTs can partly be addressed by
 improvements to TLS. The extra RTT due to TCP can be tackled by
-replacing TCP with QUIC, a topic we return to in Chapter |Message|.
+replacing TCP with QUIC, a topic we return to in :ref:`Chapter 15 <ch-15>`.
 
 In our initial description of the TLS handshake, we described how
 Diffie-Hellman is used to established a shared secret, but noted
@@ -116,6 +118,6 @@ page. While this was addressed with persistent TCP connections, the
 addition of TLS brought its own latency impact. The next step in the process
 of reducing the latency of TLS session establishment involves
 rethinking the choice of TCP as the underlying transport. We return to
-this topic in Chapter |Message|, in which QUIC is discussed as an
+this topic in :ref:`Chapter 15 <ch-15>`, in which QUIC is discussed as an
 alternative to TCP.
 

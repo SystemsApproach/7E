@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-2:
+
 Chapter |Apps|: Network Applications
 ==============================================
 
@@ -14,7 +16,7 @@ video—the Internet was designed to be application agnostic. It’s able
 to deliver packets carrying keystrokes, voice, video, images,
 financial transactions, and any other kind of information that can be
 digitized. That generality is one of the driving motivations for the
-design described in Chapter |Intro|, and as we now know, that generality is
+design described in :ref:`Chapter 1 <ch-1>`, and as we now know, that generality is
 what allowed the Internet to grow to subsume those earlier
 purpose-built networks.
 

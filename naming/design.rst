@@ -1,3 +1,5 @@
+.. _sec-11-1:
+
 |Naming|.1 Design Issues
 ---------------------------------
 
@@ -53,8 +55,8 @@ hosts they manage. The IP address space is also hierarchical, with
 IANA assigning prefixes to regional registrars (e.g.,
 ``128.0.0.0/8``), which in turn assign prefixes to other registrars or
 organizations.  At the lowest level, organizations assign individual
-addresses to hosts from their assigned prefixes. As we saw in Chapters
-|Routing| and |BGP|, this hierarchy usually encodes topology information into
+addresses to hosts from their assigned prefixes. As we saw in :ref:`Chapters
+4 <ch-4>` and :ref:`7 <ch-7>`, this hierarchy usually encodes topology information into
 the address, and that information is then used to determine the route.
 
 
@@ -75,8 +77,8 @@ This is true for domain names and Ethernet addresses—for which global
 uniqueness is a requirement—but not for IP addresses. This is because
 IP has long had a concept of "private" IP addresses that need not be
 globally unique, and specific prefixes are set aside for this
-purpose. NAT (described in Section |Fed|.3) and
-virtual networks like the ones described in Chapter |Virt| create a
+purpose. NAT (described in :ref:`Section 6.3 <sec-6-3>`) and
+virtual networks like the ones described in :ref:`Chapter 9 <ch-9>` create a
 situation in which IP addresses are interpreted in the context of a
 private network rather than the public Internet. By looking at private
 networks through the lens of naming, IP addresses sometimes
@@ -147,9 +149,9 @@ this section is an example of such a name.
 Finally, we have been referring to name resolution as an abstract
 process, but it is implemented by a program. The resolver that maps IP
 addresses into Ethernet addresses is implemented by ARP, as we saw in
-Section |Fed|.2.5. The resolution process for domain names is
+:ref:`Section 6.2.4 <sec-6-2-4>`. The resolution process for domain names is
 described in the next section, where, as we'll see, the name resolver
-is a network application, just like those described in Chapter |Apps|.
+is a network application, just like those described in :ref:`Chapter 2 <ch-2>`.
 The domain name resolver is used by all other applications, and those
 applications in turn have their own naming systems. For example, URLs
 and Email addresses listed at the beginning of this section are

@@ -3,10 +3,12 @@
 
 .. include:: chapters.rst
 
+.. _ch-8:
+
 Chapter |Capacity|: Allocating Capacity
 ========================================
 
-We know from Chapter |Intro| that statistical multiplexing is the
+We know from :ref:`Chapter 1 <ch-1>` that statistical multiplexing is the
 foundation for sharing network resources in a best-effort network, but
 it isn't the full story about how network resources are allocated.
 This chapter fills in the remaining details, looking at how networks
@@ -14,8 +16,8 @@ deal with varying traffic loads at both per-node and network-wide
 levels.
 
 Each node has two resources that need attention: link bandwidth and
-buffer capacity. (The third resource described in Section
-|Intro|.4.3—internal forwarding capacity—could in principle be managed
+buffer capacity. (The third resource described in :ref:`Section
+1.4.3 <sec-1-4-3>`—internal forwarding capacity—could in principle be managed
 dynamically, but in practice is not.) With respect to link bandwidth,
 statistical multiplexing is the starting point, with packets scheduled
 for transmission based on demand. But there are ways to augment

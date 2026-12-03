@@ -1,5 +1,7 @@
 .. index:: RTT: Round-Trip Time
 
+.. _sec-12-1:
+
 |TCP|.1  Design Issues
 ------------------------------
 
@@ -125,7 +127,7 @@ the number of packets we hope to have in flight at any given time
 (i.e., a 4-bit field supporting 16 sequence numbers in this example).
 We leave it as an exercise for the reader to figure out why this is
 the case, and do a deeper dive into the specific approach TCP uses in
-Section |TCP|.4.
+:ref:`Section 12.4 <sec-12-4>`.
 
 .. Not sure how to deal with additional detail from 6E. (Are there
    other examples?)

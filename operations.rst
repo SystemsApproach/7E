@@ -4,6 +4,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-10:
+
 Chapter |Ops|:  Operating Networks
 ========================================
 

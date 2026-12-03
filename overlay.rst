@@ -3,6 +3,8 @@
 
 .. include:: chapters.rst
 
+.. _ch-16:
+
 Chapter |Overlay|: Overlay Networks
 =====================================
 

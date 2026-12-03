@@ -1,10 +1,12 @@
 
 .. index:: MoQ: Media over QUIC
 
+.. _sec-17-5:
+
 |Stream|.5 Scaling Real-time Applications
 -----------------------------------------
 
-In Chapter |Apps| we observed that the success of DASH to deliver
+In :ref:`Chapter 2 <ch-2>` we observed that the success of DASH to deliver
 steaming media at scale had a lot to do with its effective use of HTTP
 as the delivery mechanism. The web has developed over the decades to
 make HTTP delivery very efficient, particularly through the use of
@@ -22,7 +24,7 @@ interactive session.
 
 The traditional approach to real-time applications is to run them over
 UDP rather than TCP and deal with packet losses in the application
-rather than by retransmission. As we saw in Section |Stream|.3, this
+rather than by retransmission. As we saw in :ref:`Section 17.3 <sec-17-3>`, this
 is how RTP typically operates. However, this doesn't tackle the
 question of scale. How can a video stream be distributed out to
 hundreds of thousands of viewers, as might be required for a live
@@ -69,14 +71,14 @@ Tracks are made up of *groups*, which in turn are made up of
 a group can decode it without having received any prior groups from
 the track. A group would likely correspond to a group of pictures
 (GOP) in a video stream, which includes an I frame and some number of
-B and P frames as described in Section |Stream|.2. The fact that the
+B and P frames as described in :ref:`Section 17.2 <sec-17-2>`. The fact that the
 group can be decoded independently means a subscriber can join a
 channel and immediately decode the media once a group is received.
 Objects are the individual units of data transmitted by MoQ.
 
 As its name implies, MoQ uses QUIC as the underlying transport. This
 might seem at odds with the desire to minimize latency, since QUIC, as
-we discussed in Section |Message|.3, uses retransmission of lost
+we discussed in :ref:`Section 15.3 <sec-15-3>`, uses retransmission of lost
 packets to ensure reliable delivery. MoQ takes advantage of some of
 the features of QUIC to get around this. In particular, recall that
 the lightweight streams of QUIC allow for independent components of a
@@ -100,8 +102,8 @@ sacrificed to ensure that latency remains within bounds and more important
 packets are not stuck waiting for less important ones to arrive.
 
 The key to scalability in MoQ is the use of *relays*, a form of
-overlay that handles replication of media. Just as we saw in Chapter
-|Overlay| how CDNs can scale the delivery of HTTP traffic, MoQ relays
+overlay that handles replication of media. Just as we saw in :ref:`Chapter
+16 <ch-16>` how CDNs can scale the delivery of HTTP traffic, MoQ relays
 are designed to scale the delivery of MoQ traffic. They are central to
 the establishment of the pub/sub model so that subscribers don't need
 to know about publishers and *vice versa*.
@@ -140,7 +142,7 @@ without any additional flow of messages or content across the
 backbone.
 
 MoQ also embodies the idea of Application Layer Framing (ALF) that we
-noted in Section |Stream|.3. Only the application knows what data it
+noted in :ref:`Section 17.3 <sec-17-3>`. Only the application knows what data it
 needs to do its job, but it can frame the data in such a way that the
 network can help the application function. MoQ lets the application
 define objects that represent units of video that can be independently
@@ -150,7 +152,7 @@ nodes don’t have to understand the application at all—they just use
 the metadata to relay objects in a way that benefits the
 application. This makes MoQ relays more useful to the application than
 a simple packet replication service such as IP multicast or the SFU
-overlays we saw in Section |Overlay|.3.
+overlays we saw in :ref:`Section 16.3 <sec-16-3>`.
 
 
 The preceding discussion captures MoQ at a particular point in time,
