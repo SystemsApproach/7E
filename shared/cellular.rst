@@ -334,16 +334,14 @@ initially in the clear since the base station to UE link is not yet
 secure.
 
 Once the UE and Core-CP are satisfied with each other's identity, the
-Core-CP informs the other 5G components of the parameters they will need
-to service the UE (Step 3). This includes: (a) instructing the Core-UP
-to initialize the user plane (e.g., assign an IP address to the UE and
-set the appropriate QoS parameters); (b) instructing the base station to
-establish an encrypted channel to the UE; and (c) giving the UE the
-symmetric key it will need to use the encrypted channel with the base
-station. The symmetric key is encrypted using the public key of the
-UE (so only the UE can decrypt it, using its secret key). Once
-complete, the UE can use the end-to-end user plane channel through the
-Core-UP (Step 4).
+Core-CP informs the other 5G components of the parameters they will
+need to service the UE (Step 3). This includes: (a) instructing the
+Core-UP to initialize the user plane (e.g., assign an IP address to
+the UE and set the appropriate QoS parameters); (b) instructing the
+base station to establish an encrypted channel to the UE; and (c)
+generating a session key for the encrypted channel between the
+UE and base station. Once complete, the UE can use the end-to-end
+user plane channel through the Core-UP (Step 4).
 
 There are three additional details of note about this process. First,
 the secure control channel between the UE and the Core-CP set up
@@ -360,7 +358,7 @@ application-by-application basis, for example, based on policies
 present in the Core-CP for packets that require special/different
 treatment.
 
-Support for mobility can now be understood as the process of
+Third, support for mobility can now be understood as the process of
 re-executing one or more of the steps shown in :numref:`Figure %s
 <fig-secure>` as the UE moves throughout the RAN. The unauthenticated
 link indicated by (1) allows the UE to be known to all base stations
