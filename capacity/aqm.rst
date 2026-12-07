@@ -418,6 +418,12 @@ commonly experience bufferbloat.
    January 2018.
 
 
+.. admonition:: Hands-On Exercise
+
+   To see CoDel keep a bottleneck queue short, try *Experiment 3: AQM*
+   in the :ref:`Congestion Control <mininet-congestion>` exercise of
+   the :ref:`Mininet Tutorial <mininet>`.
+
 .. _sec-8-3-3:
 
 |Capacity|.3.3 Explicit Congestion Notification

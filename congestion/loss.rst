@@ -178,6 +178,15 @@ it can afford. We already covered TCP’s timeout mechanism in :ref:`Section
 12.6 <sec-12-6>`, but recall that timeouts are set as a function of both the
 average RTT and the deviation in that average.
 
+.. admonition:: Hands-On Exercise
+
+   To see the sawtooth behavior of TCP congestion control, try the
+   :ref:`Plot Graphs <traces-graph>` exercise of the
+   :ref:`Packet Capture and Analysis Tutorial <packet-traces>`.
+   You can also produce it yourself by running *Experiment 2:
+   Reno vs. Vegas* in the :ref:`Congestion Control
+   <mininet-congestion>` exercise of the :ref:`Mininet Tutorial <mininet>`.
+
 .. _sec-13-2-2:
 
 |CC|.2.2 Slow Start

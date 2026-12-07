@@ -105,3 +105,9 @@ be attached after the mandatory fields), a ``HdrLen`` field is
 included that gives the length of the header in 32-bit words. This
 field is also known as the ``Offset`` field, since it measures the
 offset from the start of the packet to the start of the data.
+
+.. admonition:: Hands-On Exercise
+
+   To read the header fields of real TCP segments, try *Read a Line* in
+   the :ref:`Capturing Packets <traces-tcpdump>` exercise of the
+   :ref:`Packet Capture and Analysis Tutorial <packet-traces>`.

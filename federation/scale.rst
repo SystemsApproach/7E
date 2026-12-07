@@ -326,6 +326,12 @@ frequently used forwarding entries; a fallback lookup algorithm is
 still needed.
 
 
+.. admonition:: Hands-On Exercise
+
+   To see the IP addresses (and prefixes) used on your own
+   machine, try the :ref:`Interfaces and Routes <utils-ifconfig>`
+   exercise of the :ref:`Unix Tools Tutorial <unix-utils>`.
+
 .. _sec-6-3-2:
 
 |Fed|.3.2 Network Address Translation

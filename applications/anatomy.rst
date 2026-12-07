@@ -182,7 +182,12 @@ instant messaging applications.
    `Supplemental Resources for Computer Networks: A Systems Approach
    <https://github.com/SystemsApproach/7E/tree/main/resources/>`__.
 
+.. admonition:: Hands-On Exercise
 
+   To run this simple application, try
+   *Client-Server* in the :ref:`Host-to-Host Connections
+   <mininet-sockets>` exercise of the :ref:`Mininet Tutorial
+   <mininet>`.
 
 .. _sec-2-1-2:
 

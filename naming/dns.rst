@@ -376,3 +376,13 @@ introduce other defenses, in a companion book.
 
    L. Peterson and B. Davie. `Network Security: A Systems Approach
    <https://security.systemsapproach.org>`__. 2025.
+
+.. admonition:: Hands-On Exercise
+
+   To follow name resolution from the root servers down (plus see
+   caching at work), try the :ref:`Names and Addresses <utils-dig>`
+   exercise of the :ref:`Unix Tools Tutorial <unix-utils>`. You can
+   also try *DNS Lookups* in the :ref:`Example Trace Files
+   <traces-pcap>` exercise of the :ref:`Packet Capture and Analysis
+   Tutorial <packet-traces>` to see the actual queries and responses
+   on the wire.

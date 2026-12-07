@@ -50,3 +50,13 @@ Larry Peterson and Bruce Davie
    README.rst
    authors.rst
    print.rst
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+   :caption: Hands-On Tutorials
+
+   tutorials/overview.rst
+   tutorials/unix-utils.rst
+   tutorials/packet-traces.rst
+   tutorials/mininet.rst

@@ -173,4 +173,8 @@ encryption after the first two messages, the record protocol actually
 comes into play at step 3 above, even before we get to sending any
 application data. We discuss the details of the record protocol below.
 
+.. admonition:: Hands-On Exercise
 
+   To see the TLS handshake messages of a real connection, try *Fetch
+   Page* in the :ref:`Fetching a Web Page <utils-curl>` exercise of the
+   :ref:`Unix Tools Tutorial <unix-utils>`.

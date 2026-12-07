@@ -162,6 +162,12 @@ requests leaving the site pass through it, or the client would have to
 cooperate by explicitly addressing the proxy (as with a classical,
 rather than transparent, proxy).
 
+.. admonition:: Hands-On Exercise
+
+   To see a website redirect clients to a CDN using DNS,
+   try *Aliases* in the :ref:`Names and Addresses <utils-dig>`
+   exercise of the :ref:`Unix Tools Tutorial <unix-utils>`.
+
 .. _sec-16-2-2:
 
 |Overlay|.2.2 Policies

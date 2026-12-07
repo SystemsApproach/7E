@@ -104,6 +104,12 @@ TCP was well established in the Internet—it presents a fascinating
 case study in the unforeseen consequences of layered designs and in
 the evolution of the Internet.
 
+.. admonition:: Hands-On Exercise
+
+   To find QUIC running on your own machine, try *UDP Sockets* in the
+   :ref:`Connections and Sockets <utils-netstat>` exercise of the
+   :ref:`Unix Tools Tutorial <unix-utils>`.
+
 .. _sec-15-3-1:
 
 |Message|.3.1 Rethinking Layering

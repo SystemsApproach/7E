@@ -625,3 +625,10 @@ in a forwarding table like the one in :numref:`Table %s <tab-ipfwdtab>`.
 Thus, for example, when R2 needs to forward a packet to network 3, it
 not only finds that the next hop is R3, but also finds the MAC address
 to place on the packet to send it to R3.
+
+.. admonition:: Hands-On Exercise
+
+   To see IP forwarding and ARP up close, try the :ref:`Build a Router
+   <mininet-routing>` exercise of the :ref:`Mininet Tutorial
+   <mininet>`, where a program you run moves packets from one
+   interface to another.

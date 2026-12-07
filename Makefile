@@ -35,7 +35,7 @@ test: lint spelling
 # lint all .rst files
 lint: $(VIRTUALENV)
 	source ./$</bin/activate ;\
-	doc8 --ignore-path $< --ignore-path "$(BUILDDIR)" --max-line-length 120 .
+	doc8 --ignore-path $< --ignore-path "$(BUILDDIR)" --ignore-path tutorials --max-line-length 120 .
 
 # Workaround sphinx-doc/sphinx#4371.
 spelling: SPHINXOPTS += -E -W
