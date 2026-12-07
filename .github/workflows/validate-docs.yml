@@ -10,6 +10,8 @@ jobs:
       - run: echo "🔎 The name of your branch is ${{ github.ref }} and your repository is ${{ github.repository }}."
       - name: Check out repo
         uses: actions/checkout@v6
+        with:
+          submodules: true
       - name: Validate source
         run: make lint
       - name: Build html
