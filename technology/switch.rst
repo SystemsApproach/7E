@@ -84,6 +84,10 @@ in the lookup table).
 .. _fig-fib:
 .. figure:: technology/figures/fib.png
     :width: 250px
+    :alt: A box marked "control plane" contains the text RIB and "routing
+          algorithm". Below it, another box marked "data plane"
+          contains "FIB" and "forwarding logic". A line runs between
+          the two boxes labeled "interface for installing forwarding rules".
     :align: center
 
     Packet switches are divided into two planes: the *Control Plane*
@@ -176,6 +180,9 @@ necessary header fields into its internal registers for processing.
 .. _fig-softswitch:
 .. figure:: technology/figures/softswitch.png
    :width: 350px
+   :alt: A box contains a set of smaller boxes: CPU, Main Memory,
+         PCIe, and four NICs. Arrows connect the CPU to Memory, Memory
+         to PCIe, and PCIe to each NIC.
    :align: center
 
    A general-purpose processor used as a software
@@ -256,6 +263,10 @@ historically dominated the industry.
 .. _fig-baremetal:
 .. figure:: technology/figures/baremetal.png
    :width: 500px
+   :alt: A box contains three other boxes, labeled CPU (Control),
+         Network Processing Unit, and 48x40G SFP+ (Ports 1-48). The
+         NPU in turn has three boxes within it: TCAM (patterns to
+         match), Forwarding Pipeline, and SRAM (packet buffers).
    :align: center
 
    Bare-metal switch using a Network Processing Unit.
@@ -373,6 +384,10 @@ to write flow rules that match specific UDP or TCP port numbers.
 .. _fig-headers:
 .. figure:: technology/figures/headers.png
     :width: 600px
+    :alt: A header diagram consisting of labeled segments of a
+          rectangle. The leftmost segment is the ETH header; next is
+          the IP header; next is the TCP/UDP header; on the right is
+          the payload.
     :align: center
 
     Example header fields matched in original OpenFlow specification.
@@ -408,6 +423,11 @@ transmission.
 .. _fig-pipeline:
 .. figure:: technology/figures/pipeline.png
     :width: 550px
+    :alt: A rectangle represents the OpenFlow pipeline. Packets enter
+          from the left and are processed in tables. Arrows between adjacent
+          tables are labeled "Action Set". The rightmost box is
+          labeled "execute action set" and an arrow indicates packets
+          leaving the pipeline.
     :align: center
 
     Simple schematic of an OpenFlow forwarding pipeline.
@@ -467,6 +487,10 @@ challenge in :ref:`Chapter 10 <ch-10>`, but with respect to switch design,
 .. _fig-nbi:
 .. figure:: technology/figures/nbi.png
     :width: 450px
+    :alt: A block diagram of a Switch OS. It includes a northbound
+          interface, a hardware abstraction layer, and a set of
+          control plane modules. The switch forwarding hardware is
+          below it; operations and management tools are above.
     :align: center
 
     A Switch OS running on the switch implements an NBI used by network

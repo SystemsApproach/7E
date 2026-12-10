@@ -232,6 +232,10 @@ more physical servers.
 .. _fig-service:
 .. figure:: applications/figures/service.png
     :width: 400px
+    :alt: A client process box connects to a load balancer box. Arrows
+          fan out from the load balancer to a set of server processes
+          on different servers. A box around the processes is labeled
+          "service".
     :align: center
 
     Client process sending a request to a scalable cloud service.
@@ -282,6 +286,9 @@ hops (server-leaf-spine-leaf-server in the inter-rack case).
 .. _fig-leaf-spine:
 .. figure:: applications/figures/leaf-spine.png
     :width: 500px
+    :alt: Two rows of switches are connected to each other by a mesh
+          of lines. Below each switch in the lower row is a set of
+          servers connected to that switch.
     :align: center
 
     Example of a leaf-spine switching fabric common to cloud
@@ -354,6 +361,10 @@ questions.
 .. _fig-structure:
 .. figure:: applications/figures/structure.png
     :width: 550px
+    :alt: Two users connect to nearby access networks. Each access
+          network connects to an IXP. Each IXP connects to some
+          backbone networks and cloud datacenters. The cloud
+          datacenters also connect to a private cloud backbone.
     :align: center
 
     Cloud datacenters are distributed throughout the globe, with a
