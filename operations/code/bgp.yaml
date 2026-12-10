@@ -5,7 +5,7 @@ bgp:
         state:
           neighbor-address: 192.0.2.1
           peer-as: 65002
-          session-state: ACTIVE
+          session-state: ESTABLISHED
           last-established: "2026-05-28T08:00:00Z"
           established-transitions: 4
           messages:

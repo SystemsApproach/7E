@@ -52,7 +52,7 @@ corresponding to a given schema.)
 
 This example shows variables associated with a given BGP neighbor;
 there are several things an operator needs to keep an eye on. Variable
-``session-state`` tells us the current BGP session is ``ACTIVE``,
+``session-state`` tells us the current BGP session is ``ESTABLISHED``,
 which is good, but seeing ``established-transitions`` increasing over
 time might be a sign that the neighbor is repeatedly failing and
 attempting to reconnect. Tracking changes in ``last-established`` is
