@@ -27,6 +27,11 @@ in :numref:`Figure %s <fig-spectrum>`.
 .. _fig-spectrum:
 .. figure:: technology/figures/spectrum.png
    :width: 650px
+   :alt: A set of boxes represent different named parts of the
+         electomagnetic spectrum, with radio starting at 10^4 Hz
+         followed by microwave, infrared, UV, X-Ray and Gamma
+         Rays. Below the picture are labels for different transmission
+         media such as Coax and Fiber Optics.
    :align: center
 
    Electromagnetic spectrum, with frequencies measured in Hertz (Hz).
@@ -125,6 +130,9 @@ particular sequence of bits (top).
 .. _fig-nrz:
 .. figure:: technology/figures/f02-04.png
    :width: 400px
+   :alt: A waveform that moves between high and low levels at regular
+         intervals with numbers above indicating the 1 and 0 bits in
+         the waveform.
    :align: center
 
    NRZ encoding of a bit stream.
@@ -181,6 +189,11 @@ receiver.
 .. _fig-encode-all:
 .. figure:: technology/figures/f02-05.png
    :width: 400px
+   :alt: Four waveforms stacked above each other. The top one is
+         labeled NRZ; below that is Clock signal (a square wave);
+         below that is a Manchester encoding; last is NRZI
+         encoding. Above all the waveforms are the values of the bits
+         being sent.
    :align: center
 
    Different encoding strategies.
@@ -500,6 +513,10 @@ front of positions 0 and 2 for the generator :math:`x^3 + x^2 + x^0`.
 .. _fig-crc-hard:
 .. figure:: technology/figures/f02-16.png
    :width: 350px
+   :alt: A message enters a shift register. An XOR gate is at the
+         left, then two boxes, then an XOR gate, and another box. The
+         output of the last box is connected back to the XOR gates by
+         arrows.
    :align: center
 
    CRC calculation using shift register.

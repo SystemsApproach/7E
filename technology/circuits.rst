@@ -67,6 +67,9 @@ much as 100 Gbps of data.
 .. _fig-roadm:
 .. figure:: technology/figures/roadm.png
    :width: 500px
+   :alt: Two switches are interconnected by an end-to-end optical
+         circuit, which passes through three octagons labeled
+         ROADM. Packets enter and leave the switches.
    :align: center
 
    Packet switches connected by a logical point-to-point circuit that
