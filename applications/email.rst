@@ -138,25 +138,26 @@ subtype is ``mixed``, which says that the message contains a set of
 independent data pieces in a specified order. Each piece then has its
 own header line that describes the type of that piece.
 
-The third piece is a way to encode the various data types so they can be
-shipped in an ASCII email message. The problem is that, for some data
-types (a JPEG image, for example), any given 8-bit byte in the image
-might contain one of 256 different values. Only a subset of these values
-is valid ASCII characters. It is important that email messages contain
-only ASCII, because they might pass through a number of intermediate
-systems (gateways, as described below) that assume all email is ASCII
-and would corrupt the message if it contained non-ASCII characters. To
-address this issue, MIME uses a straightforward encoding of binary data
-into the ASCII character set. The encoding is called ``base64``. The
-idea is to map every three bytes of the original binary data into four
-ASCII characters. This is done by grouping the binary data into 24-bit
-units and breaking each such unit into four 6-bit pieces. Each 6-bit
-piece maps onto one of 64 valid ASCII characters; for example, 0 maps
-onto A, 1 maps onto B, and so on. If you look at a message that has been
+The third piece is a way to encode the various data types so they can
+be shipped in an ASCII email message. The problem is that, for some
+data types (a JPEG image, for example), any given 8-bit byte in the
+image might contain one of 256 different values. Many of those values
+will not be ASCII characters, since ASCII uses only seven bits. It is
+important that email messages contain only 7-bit data, because they
+might pass through a number of intermediate systems that assume all
+email is ASCII (or, more precisely, they assume 7-bit data). Such systems might
+corrupt the message if it contained non-ASCII characters. To address this
+issue, MIME uses a straightforward encoding of binary data into the
+ASCII character set. The encoding is called ``base64``. The idea is to
+map every three bytes of the original binary data into four ASCII
+characters. This is done by grouping the binary data into 24-bit units
+and breaking each such unit into four 6-bit pieces. Each 6-bit piece
+maps onto one of 64 valid ASCII characters; for example, 0 maps onto
+A, 1 maps onto B, and so on. If you look at a message that has been
 encoded using the base64 encoding scheme, you’ll notice only the 52
-upper- and lowercase letters, the 10 digits 0 through 9, and the special
-characters + and /. These are the first 64 values in the ASCII character
-set.
+upper- and lowercase letters, the 10 digits 0 through 9, and the
+special characters + and /. These are the first 64 values in the ASCII
+character set.
 
 As an aside, to make reading mail as painless as possible for
 those who may be using text-only mail readers, a MIME message
