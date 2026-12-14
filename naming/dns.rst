@@ -90,7 +90,7 @@ educational institutions can register an ``.edu`` domain name. Over
 the last several years, the number of top-level domains (TLDs) has
 been greatly expanded, partly to deal with the demand for ``.com``
 domain names. The newer top-level domains include ``.biz``, ``.coop``,
-and ``.systems``. There are around 1500 TSDs at the time of writing.
+and ``.systems``. There are around 1500 TLDs at the time of writing.
 
 .. _sec-11-2-2:
 

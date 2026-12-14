@@ -296,7 +296,7 @@ LDAP is best understood by example, so we'll use our hypothetical
 search for a printer as the basis for a concrete query using
 ``ldapsearch``, a client command available on Linux. The following
 gives an example invocation, where the first line gives three command
-options: ``-h`` says which server to contact, ``-x`` says to use
+options: ``-H`` gives the URI of the server to contact, ``-x`` says to use
 simple authentication, and ``-b`` gives the base *distinguished name*
 for the search (an important concept we explain below). The second
 line gives the actual query; the ``&`` indicates that we want printers
@@ -306,7 +306,7 @@ specify the attributes we want returned for the matched devices.
 
  .. code::
 
-    ldapsearch -h ldap.princeton.edu -x -b "ou=Printers,dc=princeton,dc=edu" \
+    ldapsearch -H ldap://ldap.princeton.edu -x -b "ou=Printers,dc=princeton,dc=edu" \
        "(&(printer-location=CS-Building*)(printer-color=TRUE)(printer-duplex=TRUE))" \
        printer-name \
        printer-location \
