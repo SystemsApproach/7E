@@ -190,7 +190,7 @@ in time but instead tended to occur in clusters. Because packet
 arrivals from a certain connection are likely to arrive in bursts,
 this clustering of drops is likely to cause multiple drops in a single
 connection. This is not desirable, since only one drop per round-trip
-time is enough to cause a connection to reduce its window size,
+time is enough to cause a connection to reduce its sending rate,
 whereas multiple drops might cause it to slow down too much.
 
 As an example, suppose that we set ``MaxP`` to 0.02 and ``count`` is
