@@ -59,6 +59,9 @@ multi-tenant OS.)
 .. _fig-sdn:
 .. figure:: routing/figures/sdn.png
     :width: 500px
+    :alt: A set of switches in the data plane sit below a box marked
+          Network OS in the control plane. Above the OS are several
+          control app boxes.
     :align: center
 
     Network Operating System (NOS) hosting a set of control
@@ -139,6 +142,9 @@ four links as equivalent.
 .. _fig-ecmp:
 .. figure:: routing/figures/ecmp.png
     :width: 450px
+    :alt: A network with spine switches at the top layer connected to
+          leaf switches below, with servers and external routers
+          connected to the leaf switches.
     :align: center
 
     High availability through a combination of link bonding on servers
@@ -208,6 +214,10 @@ as being assigned to the rack served by the leaf pair.
 .. _fig-sr:
 .. figure:: routing/figures/sr.png
     :width: 550px
+    :alt: Two hosts are connected to leaf switches which in turn
+          connect to spine switches. Labels are pushed onto packets as
+          they move up to the spine and then removed as the packets
+          move down to the leaves.
     :align: center
 
     Example of Segment Routing being used to forward traffic between a
@@ -259,6 +269,8 @@ which works just like the equivalent field in IP for loop prevention.
 .. _fig-mpls:
 .. figure:: routing/figures/mpls.png
     :width: 350px
+    :alt: A header diagram shows the fields of an MPLS label header
+          attached to an IP header.
     :align: center
 
     MPLS label stack header on an IP packet.

@@ -92,6 +92,9 @@ own edge cost.
 .. _fig-graph-route:
 .. figure:: routing/figures/f03-28.png
    :width: 400px
+   :alt: A set of circles interconnected by lines, each of which has a
+         number next to it, creating a random graph of nodes and
+         links.
    :align: center
 
    Network represented as a graph.

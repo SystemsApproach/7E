@@ -100,6 +100,10 @@ eventually reaches all nodes.
 .. _fig-flood:
 .. figure:: routing/figures/f03-32.png
    :width: 500px
+   :alt: Four graphs show the progress of a link-state packet. In each
+         step, the packet is forwarded to the immediate neighbors of a
+         node that has received it,
+         until it has reached all nodes in the last step.
    :align: center
 
    Flooding of link-state packets: (a) LSP arrives at
@@ -244,6 +248,8 @@ The algorithm works as follows:
 .. _fig-lsroute:
 .. figure:: routing/figures/f03-33.png
    :width: 350px
+   :alt: Four circular nodes connected by links with numbered weights
+         to form a graph.
    :align: center
 
    Link-state routing: an example network.
@@ -426,6 +432,8 @@ basic link-state algorithm described above, including the following:
 .. _fig-ospf:
 .. figure:: routing/figures/f03-34.png
    :width: 400px
+   :alt: A packet header diagram that shows the fields of an OSPF
+         header.
    :align: center
 
    OSPF header format.
@@ -473,6 +481,8 @@ section.
 .. _fig-ospf-lsa:
 .. figure:: routing/figures/f03-35.png
    :width: 450px
+   :alt: A packet diagram that shows all the fields in an OSPF
+         link-state advertisement.
    :align: center
 
    OSPF link-state advertisement.

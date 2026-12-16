@@ -29,6 +29,8 @@ a loop.
 .. _fig-loops:
 .. figure:: routing/figures/loops.png
    :width: 500px
+   :alt: A network of seven switches interconnected by links, with
+         hosts connected to three of the switches.
    :align: center
 
    Switched Ethernet with loops.
@@ -72,6 +74,10 @@ right.
 .. _fig-graphs:
 .. figure:: routing/figures/graphs.png
    :width: 500px
+   :alt: On the left, a set of circles interconnected by links, with
+         some cycles in the topology. On the right, a set of links
+         have been removed so that there are no cycles, creating a
+         tree topology.
    :align: center
 
    Example of (a) a cyclic graph; (b) a corresponding spanning
@@ -132,6 +138,9 @@ identifiers to break a tie.
 .. _fig-tree:
 .. figure:: routing/figures/tree.png
    :width: 500px
+   :alt: A network of switches where some of the links have been
+         replaced by dotted lines to show that they are not part of
+         the spanning tree.
    :align: center
 
    Spanning tree with some ports not selected.

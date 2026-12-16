@@ -19,6 +19,8 @@ assigned an infinite cost.
 .. _fig-dvroute:
 .. figure:: routing/figures/f03-29.png
    :width: 400px
+   :alt: A graph consisting of seven circular nodes connected by
+         un-numbered links.
    :align: center
 
    Distance-vector routing: an example network.
@@ -351,6 +353,7 @@ prefixes.
 .. _fig-rip:
 .. figure:: routing/figures/f03-31.png
    :width: 300px
+   :alt: A packet diagram that shows all the fields in a RIPv2 packet.
    :align: center
 
    RIPv2 packet format.
