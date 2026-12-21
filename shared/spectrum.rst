@@ -62,6 +62,10 @@ receiver, who may also be moving.
 .. _fig-multipath:
 .. figure:: shared/figures/multipath.png
     :width: 600px
+    :alt: A picture of a cell tower, a person, and a set of objects
+          (car, building, tree) in the space between tower and
+          person. Lines are reflected off the objects to indicate the
+          multiple paths from tower to person.
     :align: center
 
     Signals propagate along multiple paths from transmitter to
@@ -98,6 +102,9 @@ network.
 .. _fig-coherence:
 .. figure:: shared/figures/coherence.png
     :width: 500px
+    :alt: A graph shows a set of pulses of different heights
+          representing the packets that are received via different
+          paths.
     :align: center
 
     Received data spread over time due to multipath
@@ -213,6 +220,10 @@ symbol.
 .. _fig-sched-grid:
 .. figure:: shared/figures/sched-grid.png
     :width: 600px
+    :alt: A rectangular grid of resource units. Along the y axis is
+          the label Frequency; on the x axis is Time (Symbols). One
+          resource unit is labeled with its height of 15 kHz and width
+          of one symbol.
     :align: center
 
     Spectrum abstractly represented by a 2-D grid of schedulable

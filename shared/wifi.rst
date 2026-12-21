@@ -56,6 +56,8 @@ than it first appears, as the following discussion illustrates.
 .. _fig-wifiHiddenNode:
 .. figure:: shared/figures/f02-30.png
    :width: 400px
+   :alt: Three nodes marked A, B and C. Circles are centered on A and
+         C, and they overlap in the region of B.
    :align: center
 
    The hidden node problem. Although A and C are hidden
@@ -73,6 +75,8 @@ neither A nor C is aware of this collision. A and C are said to be
 .. _fig-wifiExposedNode:
 .. figure:: shared/figures/f02-31.png
    :width: 325px
+   :alt: Four nodes marked A, B, C and D. Two circles are centered on
+         B and C; they overlap, but A and D are outside the region of overlap.
    :align: center
 
    The exposed node problem. Although B and C are exposed
@@ -162,6 +166,9 @@ with each AP typically on a different channel from its neighbors.
 .. _fig-wireless2:
 .. figure:: shared/figures/wireless2.png
    :width: 500px
+   :alt: An oval labeled Distribution System, with access points AP-1,
+         AP-2, and AP-3 connected to it. Circles show the coverage
+         areas of each access point.
    :align: center
 
    Access points connected to a distribution system.
@@ -207,6 +214,10 @@ distribution system.
 .. _fig-wireless3:
 .. figure:: shared/figures/wireless3.png
    :width: 500px
+   :alt: An oval labeled Distribution System, with access points AP-1,
+         AP-2, and AP-3 connected to it. Circles show the coverage
+         areas of each access point. A node C is shown moving from
+         one coverage circle to another.           
    :align: center
 
    Node mobility.
@@ -244,6 +255,7 @@ below.
 .. _fig-802.11-format:
 .. figure:: shared/figures/f02-34.png
    :width: 550px
+   :alt: A packet diagram showing the fields in an 802.11 frame.
    :align: center
 
    802.11 frame format.
@@ -329,6 +341,11 @@ methods*. For example, EAP-TLS is an EAP method based on TLS
 .. _fig-auth-server:
 .. figure:: shared/figures/auth-server.png
    :width: 500px
+   :alt: An access point and a wireless laptop on one side of a cloud,
+         and an authentication server on the other side of the
+         cloud. A line labeled Extensible Authentication Protocol runs
+         from the laptop to the access point then crosses the cloud to
+         the authentication server.
    :align: center
 
    Use of an Authentication Server in 802.11i.
@@ -413,6 +430,11 @@ information helps the scheduler make RU allocations.
 .. _fig-wifi-grid:
 .. figure:: shared/figures/wifi-grid.png
     :width: 600px
+    :alt: A rectangular grid of resource units. Along the y axis is
+          the label Frequency; on the x axis is Time (Symbols). One
+          resource unit is labeled with its height of 15 kHz and width
+          of one symbol. Groups of adjacent rectangles (resource
+          units) are shaded to indicate allocation to packets.
     :align: center
 
     Wi-Fi allocates RUs to complete packets on some subset of the
